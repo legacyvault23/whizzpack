@@ -5,7 +5,7 @@ excerpt: "Grow-your-own kits, botanical subscription boxes, and garden gift bran
 tags: ["cotton bags seed kits", "garden gift brand packaging India", "cotton bags grow your own kits", "branded cotton bags UK USA", "seed kit packaging supplier India", "OEKO-TEX cotton bags gift brands"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
-ogImage: "https://images.pexels.com/photos/4505456/pexels-photo-4505456.jpeg?auto=compress&cs=tinysrgb&w=1200"
+ogImage: "https://images.pexels.com/photos/3850478/pexels-photo-3850478.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 
 The grow-your-own category has expanded well beyond the traditional seed packet. US and UK brands now sell herb garden kits, botanical subscription boxes, seed advent calendars, and garden-themed gift sets that use cotton bags as the visible, touchable face of the product. For these brands, the cotton bag is not a commodity input. It is part of the premium experience that justifies a retail price point above a plain seed envelope.
@@ -14,7 +14,7 @@ Sourcing that bag factory-direct from India gives brands control over specificat
 
 This guide is for US and UK brands building seed kit, grow-your-own, and garden gift products who are sourcing cotton bags from India, or considering it for the first time.
 
-![Assorted cotton drawstring bags in natural fabric with seeds and botanical elements arranged as a garden gift set](https://images.pexels.com/photos/4505456/pexels-photo-4505456.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Two cotton drawstring bags, one blue and one natural cream, arranged on a marble surface representing the type of cotton pouches used in seed kits and garden gift sets](https://images.pexels.com/photos/3850478/pexels-photo-3850478.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *Consumer-facing seed kit packaging puts the cotton bag at the centre of the unboxing experience. Fabric quality, print clarity, and consistent sizing all affect how the product is perceived at the point of gift-opening.*
 
 ---
@@ -86,8 +86,8 @@ For a complete guide to print specification, our [custom printed cotton bags gui
 
 ## Certifications for Consumer-Facing Gift Products
 
-![Natural cotton fabric with certification hang tags representing OEKO-TEX and sustainable textile standards for consumer products](https://images.pexels.com/photos/6186811/pexels-photo-6186811.jpeg?auto=compress&cs=tinysrgb&w=1200)
-*Certification marks on consumer cotton bags communicate safety and sustainability claims that retail buyers and gift brand customers increasingly expect.*
+![Close-up of natural linen and cotton fabric texture representing the unbleached cotton material used in OEKO-TEX certified seed bags for consumer gift products](https://images.pexels.com/photos/7794365/pexels-photo-7794365.jpeg?auto=compress&cs=tinysrgb&w=1200)
+*The natural cotton fabric used in certified seed bags is tested across the full bill of materials: base fabric, dyes, threads, and printing inks. OEKO-TEX Standard 100 covers all of these components in the finished bag.*
 
 **OEKO-TEX Standard 100** is the certification most gift and seed kit brands need. It certifies that the finished bag has been tested and found free from harmful substances at levels that exceed legal requirements in the US and EU. This applies to the fabric, dyes, threads, and printing inks used in the finished bag.
 
