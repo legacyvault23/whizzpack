@@ -151,7 +151,7 @@ function SamplePopup() {
               <select name="product" style={{...inp, marginBottom:'20px', background:'#fff', color:'#1a1a2e', cursor:'pointer'}}>
                 <option value="Cotton Bags for Seeds">Cotton Bags for Seeds</option>
                 <option value="Corrugated Boxes">Corrugated Boxes</option>
-                <option value="Both Products">Both Products</option>
+                <option value="Pizza Boxes">Pizza Boxes</option>
               </select>
               <button
                 type="submit"

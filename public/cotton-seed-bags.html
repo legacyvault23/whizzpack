@@ -1842,7 +1842,7 @@ if(lenis)lenis.on('scroll',upd);else window.addEventListener('scroll',upd,{passi
         <select name="product" style="width:100%;padding:12px 14px;border:1.5px solid #E5E7EB;border-radius:8px;font-size:.9rem;font-family:inherit;outline:none;box-sizing:border-box;display:block;margin-bottom:20px;background:#fff;color:#1a1a2e;cursor:pointer;">
           <option value="Cotton Bags for Seeds" selected>Cotton Bags for Seeds</option>
           <option value="Corrugated Boxes">Corrugated Boxes</option>
-          <option value="Both Products">Both Products</option>
+          <option value="Pizza Boxes">Pizza Boxes</option>
         </select>
         <button type="submit" id="wz-ei-btn" style="width:100%;background:#F05A28;color:#fff;border:none;border-radius:8px;padding:14px;font-size:.95rem;font-weight:700;cursor:pointer;font-family:inherit;transition:opacity .2s;">Request Free Sample &rarr;</button>
         <p id="wz-ei-err" style="display:none;color:#F05A28;font-size:.8rem;margin:10px 0 0;text-align:center;">Something went wrong. Please try again.</p>
@@ -1889,7 +1889,7 @@ if(lenis)lenis.on('scroll',upd);else window.addEventListener('scroll',upd,{passi
     var fd=new FormData(form);
     btn.disabled=true;btn.textContent='Sending...';btn.style.opacity='0.72';
     if(err)err.style.display='none';
-    var eiProdMap={'Cotton Bags for Seeds':'cotton-bags','Corrugated Boxes':'corrugated-boxes','Both Products':'both'};
+    var eiProdMap={'Cotton Bags for Seeds':'cotton-bags','Corrugated Boxes':'corrugated-boxes','Pizza Boxes':'pizza-boxes'};
     var eiProd=fd.get('product')||'';
     var payload={
       name:fd.get('name')||'',
