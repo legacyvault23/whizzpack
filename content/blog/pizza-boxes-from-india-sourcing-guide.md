@@ -76,7 +76,7 @@ A reputable manufacturer will have these declarations available without hesitati
 Most pizza box orders are shipped by sea freight in 20-foot or 40-foot containers. Pizza boxes are bulky relative to their weight, so a container fills on volume before it fills on weight.
 
 
-![Cargo ship at sea transporting containerised packaging goods from India to western markets](https://images.unsplash.com/photo-1634055789731-c73fbbe3e0dc?w=1200&q=80&auto=format&fit=crop)
+![Container ship being loaded by cranes at a port, carrying containerised pizza boxes from India to US ports](https://images.pexels.com/photos/20581299/pexels-photo-20581299.jpeg?auto=compress&cs=tinysrgb&w=1200)
 **Nearest port for Rajkot-based manufacturers:** Mundra Port (INMUN) in Gujarat is the closest major port to Rajkot, approximately 130 km away. Mundra is one of India's busiest container ports with direct vessel services to US East Coast and West Coast ports.
 
 **Well-connected US destination ports from Mundra:**
