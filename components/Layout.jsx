@@ -144,8 +144,8 @@ export default function Layout({ children, title, description, canonical, schema
       </Head>
 
       {/* Google Analytics - deferred after page load to avoid blocking LCP */}
-      <Script strategy="afterInteractive" src="https://www.googletagmanager.com/gtag/js?id=G-W8N0CSLMYZ" />
-      <Script id="gtag-init" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-W8N0CSLMYZ');gtag('config','AW-16815403269');`}</Script>
+      <Script strategy="afterInteractive" src="https://www.googletagmanager.com/gtag/js?id=G-0KW5PPXL76" />
+      <Script id="gtag-init" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0KW5PPXL76');gtag('config','AW-16815403269');`}</Script>
 
       {/* Cursor */}
       <div id="csr"></div>
