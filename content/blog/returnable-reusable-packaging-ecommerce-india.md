@@ -79,6 +79,29 @@ The most common concern brands raise about reusable packaging is that reinforcin
 
 ---
 
+## Can Returnable Packaging Work for an E-Commerce Fulfilment Centre?
+
+Yes, but only for part of the flow. Returnable packaging works best in an e-commerce fulfilment centre when the box comes back to you through a predictable route: product returns, subscription swaps, rentals, and shipments between your own warehouses or stores. For one-way parcels to consumers, return rates are usually too low and too slow to justify a heavy reusable box.
+
+The practical setup for most brands is a mixed one:
+
+- **Heavy-duty reusable corrugated boxes** for warehouse-to-warehouse and warehouse-to-store transfers, where the same box makes many trips.
+- **Two-way mailer boxes** with a second adhesive strip, so a customer can send a return in the same box.
+- **Standard single-use boxes** for the rest of your consumer parcels.
+
+So returnable packaging is not only for B2B flows, but the B2B and returns side of a fulfilment centre is where it pays back first.
+
+## Returnable Packaging Suppliers in India
+
+India is a practical source for reusable corrugated packaging because double-wall and triple-wall board, heavy-duty RSC boxes, and two-way mailers are made at scale and cost less per unit than in the UK, US, or Canada. When you compare returnable packaging companies in India, ask each one for:
+
+- The board grade and burst or ECT rating, and how many trips the box is designed to survive.
+- Whether they can add a second tear strip and adhesive line for two-way mailers.
+- Sample boxes you can cycle through your own returns process before a bulk order.
+- Export paperwork for your country, including HS code and certificate of origin.
+
+Whizzpack makes reusable and two-way [corrugated boxes](/corrugated-boxes) at our factory in Rajkot and ships them to brands and fulfilment centres in the UK, US, Canada, and Australia.
+
 ## Getting Started: What to Ask a Manufacturer
 
 If you are moving from single-use to returnable or reinforced packaging, bring the following to your first conversation with a corrugated manufacturer:

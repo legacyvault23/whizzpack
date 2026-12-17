@@ -1,12 +1,17 @@
 ---
-title: "HTS Code 4819.20 for Corrugated Boxes: US Import Duty Rate and Tariff Guide"
+title: "4819.10.0040 vs 4819.20.0040: HTS Code for Corrugated Boxes and US Duty (2026)"
 date: "2026-10-02"
+updated: "2026-12-18"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
-tags: ["corrugated box HTS code USA", "HTS 4819 corrugated boxes", "corrugated box import duty USA", "corrugated boxes from India US import", "Section 301 tariffs packaging India"]
-excerpt: "Corrugated boxes from India import under HTS 4819.20 at 0% US duty - no Section 301 tariff applies to India. This guide covers the correct 10-digit HTS code for RSC and folding cartons, the current MFN duty rate, MPF and HMF fees, and the customs documentation a US importer receives from an Indian manufacturer."
+tags: ["corrugated box HTS code USA", "HTS 4819 corrugated boxes", "corrugated box import duty USA", "corrugated boxes from India US import", "Section 301 tariffs packaging India", "4819.10.0040", "4819.20.0040", "cardboard box hts code"]
+excerpt: "Corrugated boxes import into the US under HTS 4819.10 (4819.10.0040), not 4819.20, which covers non-corrugated folding cartons. The MFN duty is free, but Indian goods currently carry a 10% Section 301 duty. Codes, duty table, fees and paperwork for US importers."
 ogImage: "https://images.pexels.com/photos/1624694/pexels-photo-1624694.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
+
+> **Quick answer (updated December 2026):** Corrugated cardboard boxes classify under **HTS 4819.10** (most shipping cartons: **4819.10.0040**). **4819.20.0040** is for folding cartons of *non-corrugated* paperboard, such as cereal-style printed cartons. The MFN duty on both is **free**, but goods from India currently pay an additional **10% Section 301 duty** (in force since July 24, 2026), plus MPF and HMF fees. A US-India interim deal announced on December 14, 2026 refers to a 17% rate on eligible goods; check its final text with your customs broker before you book.
+>
+> **Importing corrugated boxes from India?** [Get a landed-cost quote from our Rajkot factory](/corrugated-boxes): box price, freight to your US port and duty, in one number.
 
 ![Shipping containers stacked at a port ready for export, representing the import process for corrugated boxes entering the United States from India](https://images.pexels.com/photos/1624694/pexels-photo-1624694.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
@@ -22,11 +27,12 @@ The specific subheading depends on the box type:
 
 | HTS Code | Description |
 |----------|-------------|
-| **4819.10.0040** | Folding cartons, boxes, and cases of noncorrugated paper or paperboard - NOT corrugated |
-| **4819.20.0020** | Folding cartons, boxes, and cases of corrugated paper or paperboard (most standard corrugated boxes) |
-| **4819.20.0040** | Other cartons, boxes, and cases of corrugated paper or paperboard |
+| **4819.10.0020** | Cartons, boxes and cases of corrugated paper or paperboard: sanitary food and beverage containers |
+| **4819.10.0040** | Cartons, boxes and cases of corrugated paper or paperboard: other (most RSC shipping cartons, mailer boxes, pizza boxes for transport) |
+| **4819.20.0020** | Folding cartons, boxes and cases of non-corrugated paper or paperboard: sanitary food and beverage containers |
+| **4819.20.0040** | Folding cartons, boxes and cases of non-corrugated paper or paperboard: other (printed retail cartons, not corrugated) |
 
-Most standard RSC corrugated boxes from India classify under **4819.20.0020** or **4819.20.0040**. Your customs broker will confirm the correct 10-digit HTS code based on the exact product description on the commercial invoice.
+**The simple rule:** if the board has a fluted (wavy) middle layer, it is corrugated and goes under **4819.10**. If it is a single flat sheet of paperboard, it goes under **4819.20**. Most standard RSC corrugated boxes from India classify under **4819.10.0040**. Your customs broker will confirm the correct 10-digit HTS code based on the exact product description on the commercial invoice.
 
 **Always confirm HTS classification with a licensed customs broker before importing.** HTS codes can change, and misclassification results in penalty duties or CBP (Customs and Border Protection) enforcement actions. For a complete walkthrough of the US import process from specification to customs clearance, see our [guide to importing corrugated boxes from India to the US](/blogs/importing-corrugated-boxes-from-india-to-usa).
 
@@ -34,11 +40,19 @@ Most standard RSC corrugated boxes from India classify under **4819.20.0020** or
 
 ## US Import Duty Rate for Corrugated Boxes from India
 
-The US MFN (Most Favoured Nation) duty rate for corrugated boxes under HTS 4819.20 is **free (0%)** for most subheadings.
+The US MFN (Most Favoured Nation) duty rate under both HTS 4819.10 and 4819.20 is **free (0%)**.
 
-India is a normal trade relations partner with the US and benefits from MFN tariff rates. **No Section 301 tariffs apply to India** - these are specific to China (and a small number of other countries). Corrugated boxes from India enter the US duty-free under standard MFN.
+However, MFN is not the whole bill in 2026:
 
-**Compare to China:** US Section 301 tariffs add 25% to the duty cost of most paper and packaging products from China, including corrugated boxes. A buyer switching from China to India on a $60,000 per container packaging spend saves approximately $15,000 per container in Section 301 tariffs alone.
+| Duty layer | Rate on corrugated boxes from India (December 2026) |
+|------------|------------------------------------------------------|
+| MFN duty (4819.10 / 4819.20) | Free |
+| Section 301 duty on Indian goods (since July 24, 2026) | 10% |
+| Interim US-India deal (announced December 14, 2026) | 17% on eligible goods, start date and product list to be confirmed |
+
+US tariff rules on India changed several times in 2025 and 2026, so ask your customs broker for the rate on your entry date before you confirm an order. We include an estimated duty line in every US quote.
+
+**Compare to China:** China-origin paper packaging has faced higher and longer-running Section 301 duties than India, so India often still lands cheaper per box once freight and duty are added. Compare landed cost, not just the factory price.
 
 **Other potential charges at US customs:**
 - **Merchandise Processing Fee (MPF):** 0.3464% of the declared customs value, with a minimum of $32.71 and a maximum of $634.62 per entry. This applies to all commercial imports including packaging from India.
@@ -49,8 +63,8 @@ India is a normal trade relations partner with the US and benefits from MFN tari
 
 <div style="background:linear-gradient(135deg,#0F1F4B 0%,#162a6b 100%);border-radius:12px;padding:28px 28px 24px;margin:36px 0;border-left:4px solid #F05A28">
   <p style="font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#F05A28;margin:0 0 8px">Source from India</p>
-  <h3 style="color:#fff;font-size:1.2rem;font-weight:800;margin:0 0 10px;line-height:1.3">Ready to import corrugated boxes at 0% US duty?</h3>
-  <p style="color:rgba(255,255,255,.75);font-size:.92rem;margin:0 0 20px;line-height:1.6">Whizzpack manufactures corrugated boxes in Rajkot, India and ships directly to US importers under HTS 4819.20 at 0% MFN duty. MOQ 5,000 units. Sample boxes air-shipped in 5 to 7 days.</p>
+  <h3 style="color:#fff;font-size:1.2rem;font-weight:800;margin:0 0 10px;line-height:1.3">Want a landed-cost quote for your US port?</h3>
+  <p style="color:rgba(255,255,255,.75);font-size:.92rem;margin:0 0 20px;line-height:1.6">Whizzpack manufactures corrugated boxes in Rajkot, India and ships directly to US importers under HTS 4819.10.0040, with duty and freight estimated in the quote. MOQ 5,000 units. Sample boxes air-shipped in 5 to 7 days.</p>
   <div style="display:flex;flex-wrap:wrap;gap:10px">
     <a href="/corrugated-boxes" style="display:inline-block;padding:11px 22px;background:#F05A28;color:#fff;border-radius:8px;font-weight:700;font-size:.9rem;text-decoration:none">Request samples</a>
     <a href="/corrugated-boxes" style="display:inline-block;padding:11px 22px;background:rgba(255,255,255,.12);color:#fff;border-radius:8px;font-weight:700;font-size:.9rem;text-decoration:none">Get a quote</a>
@@ -69,7 +83,7 @@ For a standard corrugated box import from India, CBP requires the following docu
 
 **Bill of Lading (Ocean):** The carrier's document of title. Specify whether you want an original bill of lading or a telex release (electronic surrender). Most US importers use telex release for speed.
 
-**Certificate of Origin:** A document certifying that the goods were manufactured in India. For a US import at 0% duty, a formal CO is not required to claim a tariff preference (there is no preference to claim at 0% MFN). However, CBP may request it to verify country of origin, and having it available is good practice.
+**Certificate of Origin:** A document certifying that the goods were manufactured in India. CBP uses country of origin to apply the correct India-specific duty, so keep the CO with every shipment.
 
 **Quality Test Certificate:** Not a CBP requirement, but essential for your own records. Request the ECT and/or burst strength test report for the specific board batch in your production order. Indian manufacturers exporting to the US routinely provide these.
 
@@ -107,11 +121,11 @@ A well-organised Indian corrugated box manufacturer will have exported to the US
 
 ![Corrugated boxes with shipping labels and fragile markings stacked ready for US customs clearance, showing the packing and labelling standards expected by CBP for Indian packaging imports](https://images.pexels.com/photos/6170154/pexels-photo-6170154.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
-## Cotton Bags from India: Same HTS Heading, Different Chapter
+## Cotton Bags from India: A Different HTS Chapter
 
 If you are also importing cotton bags for seeds from India alongside corrugated boxes, cotton bags classify under a completely different HTS chapter - Chapter 63 (other made-up textile articles, sets, worn clothing and worn textile articles, and rags). Specifically, cotton drawstring bags and similar fabric bags import under **6305.20.0000** (sacks and bags of a kind used for the packing of goods, of cotton).
 
-The duty rate on cotton bags from India under this heading is **3.6%** under MFN. There are no Section 301 tariffs on Indian cotton bags.
+The MFN duty rate under this heading is **6.3%**, and the India-specific duties described above apply on top. Confirm the total with your broker.
 
 For a combined shipment of corrugated boxes and cotton bags from the same Indian factory, each product type is declared separately under its own HTS code on the customs entry.
 

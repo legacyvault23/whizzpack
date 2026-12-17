@@ -5,9 +5,9 @@ import Link from 'next/link';
 
 const PAGES = {
   'rsc-boxes': {
-    title: 'RSC Corrugated Boxes from India | Regular Slotted Containers for USA & UK | Whizzpack',
-    description: 'Factory-direct RSC corrugated boxes from Rajkot, India. Single and double wall, all flute types, custom sizes. ISO certified exporter to USA, UK, and worldwide. MOQ 5,000 units.',
-    h1: 'Regular Slotted Corrugated Boxes (RSC)',
+    title: 'RSC Box Manufacturer India | RSC Cartons for USA & UK | Whizzpack',
+    description: 'RSC box manufacturer in Rajkot, India. Regular slotted cartons (FEFCO 0201) in single and double wall, 23 to 48 ECT, custom sizes. MOQ 5,000 per size.',
+    h1: 'RSC Box Manufacturer: Regular Slotted Corrugated Boxes (RSC)',
     subtitle: 'The most versatile corrugated box style for export shipping - manufactured factory-direct from Rajkot, India',
     tag: 'RSC Boxes',
     ogImage: 'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1200&auto=format&fit=crop&q=80',

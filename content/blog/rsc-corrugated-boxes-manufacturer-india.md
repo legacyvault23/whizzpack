@@ -10,7 +10,7 @@ ogImage: "https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?aut
 
 ![Rows of flat-cut regular slotted cartons on a factory production line in India, ready for folding and export to US and UK buyers](https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
-The RSC (Regular Slotted Carton) is the most widely used corrugated box format globally - the familiar box where all four top and bottom flaps meet at the centre when closed. If you are buying corrugated boxes in bulk from India for US or UK import, RSC is almost certainly the format you need. This guide covers RSC construction, how to specify one correctly for Indian manufacture, and what factory-direct supply looks like from Gujarat.
+The RSC (Regular Slotted Carton) is the most widely used corrugated box format globally - the familiar box where all four top and bottom flaps meet at the centre when closed. If you are buying corrugated boxes in bulk from India for US or UK import, RSC is almost certainly the format you need. For specs, sizes and a quote from an RSC box manufacturer, see our [RSC boxes page](/corrugated-boxes/rsc-boxes). This guide covers RSC construction, how to specify one correctly for Indian manufacture, and what factory-direct supply looks like from Gujarat.
 
 ---
 

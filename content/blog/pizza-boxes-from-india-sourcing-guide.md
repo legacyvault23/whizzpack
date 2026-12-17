@@ -138,4 +138,4 @@ For broader box sourcing beyond pizza, see our guides on [cardboard shipping box
 
 ---
 
-*Whizzpack is a factory-direct packaging manufacturer in Rajkot, India, supplying corrugated boxes and Cotton Bags for Seeds to importers across the US and UK. We do not act as a broker or trading company. Every order is produced in our own facility.*
+*Whizzpack is a factory-direct packaging manufacturer in Rajkot, India, supplying corrugated boxes and Cotton Bags for Seeds to importers across the US and UK. We do not act as a broker or trading company. Every order is produced in our own facility, including our [custom pizza boxes from India](/pizza-boxes).*

@@ -129,7 +129,7 @@ export default function BlogPost({ frontmatter, contentHtml, navHtml, footerHtml
     "headline": frontmatter.title,
     "description": frontmatter.excerpt,
     "datePublished": frontmatter.date,
-    "dateModified": frontmatter.date,
+    "dateModified": frontmatter.updated || frontmatter.date,
     "image": { "@type": "ImageObject", "url": ogImage, "width": 1200, "height": 630 },
     "author": {
       "@type": "Person",

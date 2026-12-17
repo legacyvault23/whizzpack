@@ -8,7 +8,7 @@ excerpt: "For pizza chains and QSR operators, the box is a branded asset that go
 ogImage: "https://images.pexels.com/photos/4393021/pexels-photo-4393021.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 
-For a single-location pizzeria, the box is a container. For a pizza chain or QSR operator running ten, fifty, or five hundred locations, the box is a media channel. It carries the brand into every delivery bag, every car, and every kitchen table. The logo, the colour, the feel of the board, and whether the box holds up under heat and grease for thirty minutes are all things customers notice, even if they would not say so.
+For a single-location pizzeria, the box is a container. (If you are comparing suppliers, see our [custom pizza boxes from India](/pizza-boxes) range.) For a pizza chain or QSR operator running ten, fifty, or five hundred locations, the box is a media channel. It carries the brand into every delivery bag, every car, and every kitchen table. The logo, the colour, the feel of the board, and whether the box holds up under heat and grease for thirty minutes are all things customers notice, even if they would not say so.
 
 What many operators running multiple locations have found is that their current box supplier works fine for reorders, but becomes a constraint the moment they want to customise. The domestic distributor either cannot do it, requires a large minimum order that does not make sense for a single location, or quotes a per-unit price that makes the numbers not work across a fifty-location rollout.
 

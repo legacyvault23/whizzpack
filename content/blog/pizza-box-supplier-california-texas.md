@@ -10,7 +10,7 @@ ogImage: "https://images.unsplash.com/photo-1630466913899-31fb06c6110e?w=1200&au
 
 California and Texas together account for more pizzerias, delivery orders, and franchise locations than any other two states in the country. For an operator or distributor in Los Angeles, the Bay Area, Houston, or Dallas-Fort Worth, pizza boxes are a weekly consumable with a direct line to margin. That is why a growing number of buyers in both states skip the domestic distributor layer and buy containers of boxes factory-direct.
 
-Whizzpack manufactures corrugated pizza boxes in Rajkot, India, and delivers to pizzerias, regional chains, and food service distributors across California and Texas. We are not a local warehouse. We are the factory, and we ship by container to the port nearest you, so you get factory pricing with a delivery route built around your city.
+Whizzpack manufactures [custom pizza boxes from India](/pizza-boxes) at our corrugated box factory in Rajkot, and delivers to pizzerias, regional chains, and food service distributors across California and Texas. We are not a local warehouse. We are the factory, and we ship by container to the port nearest you, so you get factory pricing with a delivery route built around your city.
 
 This guide covers how that works for each major metro, the box sizes local operators actually use, and the rules that apply in each state.
 

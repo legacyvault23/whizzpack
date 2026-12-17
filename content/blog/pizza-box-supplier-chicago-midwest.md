@@ -10,7 +10,7 @@ ogImage: "https://images.pexels.com/photos/20581299/pexels-photo-20581299.jpeg?a
 
 The Midwest has some of the most distinctive pizza styles in the US, and each one needs a different box. Chicago deep dish needs extra depth. Chicago tavern style, cut into squares, is wide and thin. Detroit style is rectangular and deep. St. Louis style is thin and round. A distributor serving Chicago or Detroit cannot get by on a standard round box range.
 
-Illinois is also one of the largest pizza markets in the country by volume, and Chicago is the main distribution hub for the whole region. That makes Chicago the natural landing point for container orders of pizza boxes that then move out to Wisconsin, Indiana, Michigan, Missouri, and Minnesota.
+Illinois is also one of the largest pizza markets in the country by volume, and Chicago is the main distribution hub for the whole region. That makes Chicago the natural landing point for container orders of [custom pizza boxes from India](/pizza-boxes) that then move out to Wisconsin, Indiana, Michigan, Missouri, and Minnesota.
 
 Whizzpack manufactures corrugated pizza boxes in Rajkot, India, and delivers to pizzerias, regional chains, and food service distributors across Chicago and the Midwest. We are the factory, not a local warehouse, and because we make boxes to your drawing, custom depths and rectangular formats cost no more to produce than a standard round box.
 

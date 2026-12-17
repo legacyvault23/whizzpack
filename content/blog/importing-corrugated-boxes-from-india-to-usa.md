@@ -45,10 +45,11 @@ Before contacting any manufacturer, prepare the following:
 
 Corrugated boxes from India import into the US under HTS heading 4819. The most common subheadings are:
 
-- **4819.20.0020** - Folding cartons of corrugated paper or paperboard (most standard RSC boxes)
-- **4819.20.0040** - Other cartons and cases of corrugated paper or paperboard
+- **4819.10.0040** - Cartons, boxes and cases of corrugated paper or paperboard (most standard RSC boxes)
+- **4819.10.0020** - Corrugated sanitary food and beverage containers
+- **4819.20** - Folding cartons of non-corrugated paperboard (not corrugated boxes)
 
-The US MFN (Most Favoured Nation) duty rate under 4819.20 is **0%** for India. No Section 301 tariffs apply to India - these are specific to China. This means corrugated boxes from India clear US customs duty-free under standard MFN.
+The US MFN (Most Favoured Nation) duty rate under 4819.10 is **free**, but goods from India have carried a 10% Section 301 duty since July 24, 2026, and a US-India interim deal announced on December 14, 2026 refers to a 17% rate on eligible goods. Confirm the rate for your entry date with your customs broker. Our [HTS and duty guide](/blogs/corrugated-box-import-duty-us-hts-code) has the full breakdown.
 
 Additional charges at customs that US importers should budget for:
 
@@ -200,7 +201,7 @@ Sea freight from Mundra (Gujarat) to US East Coast ports is 22-28 days. Add 20-2
 
 **Are there import duties on corrugated boxes from India?**
 
-The US MFN duty rate for corrugated boxes (HTS 4819.20) is 0%. No Section 301 tariffs apply to India. The only mandatory import fees are the Merchandise Processing Fee (0.3464% of customs value) and Harbor Maintenance Fee (0.125%).
+The US MFN duty rate for corrugated boxes (HTS 4819.10) is free. Goods from India currently also pay a 10% Section 301 duty (since July 24, 2026), plus the Merchandise Processing Fee (0.3464% of customs value) and Harbor Maintenance Fee (0.125%). Check the current rate with your broker, as the December 2026 US-India deal may change it.
 
 **Can I get FSC-certified corrugated boxes from India?**
 

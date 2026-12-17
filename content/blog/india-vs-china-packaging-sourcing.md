@@ -16,15 +16,15 @@ This is a practical comparison for buyers already familiar with overseas sourcin
 
 ---
 
-## The Tariff Picture: This Is Where India Wins Clearly
+## The Tariff Picture: India vs China Corrugated Boxes (Updated December 2026)
 
 The most significant structural difference between India and China as a packaging source for US buyers is the tariff environment.
 
 **China:** US Section 301 tariffs (imposed from 2018 onwards) apply a 25% additional duty on most paper and packaging products from China, including corrugated cardboard boxes (HTS 4819.10). These tariffs remain in effect as of 2026. A buyer importing corrugated boxes from China pays the MFN duty rate plus the Section 301 surcharge, materially increasing the landed cost.
 
-**India:** India faces no Section 301 tariffs. Corrugated boxes from India enter the US under the standard MFN duty rate only. There are no anti-dumping duties or special measures on Indian corrugated packaging.
+**India:** The MFN duty on corrugated boxes (HTS 4819.10) is free, but since July 24, 2026 goods from India carry a 10% Section 301 duty. A US-India interim deal announced on December 14, 2026 refers to a 17% rate on eligible goods, so confirm the rate for your entry date with your customs broker. See our [US HTS and duty guide](/blogs/corrugated-box-import-duty-us-hts-code) for the full breakdown.
 
-**The practical difference:** On a $50,000 USD container order, a 25% Section 301 tariff adds $12,500 in duty costs. For buyers currently absorbing this on Chinese-sourced packaging, India's tariff-free status alone may justify the switch, even if the ex-works price from India is slightly higher.
+**The practical difference:** Compare landed cost per box, not just the factory price. China-origin paper packaging has carried Section 301 duties since 2018, so for many US buyers India still lands cheaper once duty and freight are added, but the gap is smaller than it was before 2026.
 
 **UK buyers:** No Section 301 equivalent exists in the UK. Both India and China access the UK market under 0% MFN for corrugated boxes (commodity code 4819.10). UK buyers do not face the same tariff differentiation, so for UK importers, the comparison is purely on cost, quality, and lead time - not tariffs.
 
@@ -39,10 +39,10 @@ As a general guide for standard single-wall RSC corrugated boxes:
 | Variable | India | China |
 |----------|-------|-------|
 | Ex-works price (before freight/duty) | Similar to China or 5 to 10% higher | Reference benchmark |
-| Section 301 tariff surcharge (US buyers) | 0% | +25% |
+| Section 301 tariff surcharge (US buyers) | 10% (since July 2026) | +25% |
 | Sea freight to US East Coast | Slightly longer voyage; similar cost | Shorter voyage from South China |
 | Sea freight to UK (Felixstowe) | 18 to 22 days, competitive rates | 25 to 30 days, competitive rates |
-| Landed cost after US tariffs | Typically 15 to 20% lower than China | Includes 25% Section 301 |
+| Landed cost after US tariffs | Often lower than China; compare per box | Includes 25% Section 301 |
 
 For UK buyers where tariffs are not a factor, Chinese and Indian pricing is broadly comparable on standard grades. India has a slight edge on cotton-based packaging products (muslin bags, cotton seed bags) where local raw material availability is more favourable.
 

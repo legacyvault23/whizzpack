@@ -10,7 +10,7 @@ ogImage: "https://images.unsplash.com/photo-1634055789731-c73fbbe3e0dc?w=1200&au
 
 New York City has more pizzerias per square mile than anywhere else in the country, and the surrounding metro (Long Island, Westchester, northern New Jersey) adds thousands more. Florida, meanwhile, is one of the fastest growing pizza markets in the US, driven by population growth, tourism, and franchise expansion in Miami, Orlando, and Tampa.
 
-Both markets buy pizza boxes in very large volumes. Both are also well served by East Coast container ports, which makes factory-direct sourcing practical for distributors, regional chains, and multi-location independents.
+Both markets buy pizza boxes in very large volumes. Both are also well served by East Coast container ports, which makes factory-direct sourcing of [custom pizza boxes from India](/pizza-boxes) practical for distributors, regional chains, and multi-location independents.
 
 Whizzpack manufactures corrugated pizza boxes in Rajkot, India, and delivers to buyers across New York, New Jersey, Pennsylvania, and Florida. We are the factory, not a local reseller. We ship by container to the port nearest you, so you buy at factory price with a delivery route planned for your city.
 
