@@ -356,6 +356,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
 .animl.on{opacity:1;transform:none}
 .animr{opacity:0;transform:translateX(34px);transition:opacity .65s ease,transform .65s ease}
 .animr.on{opacity:1;transform:none}
+@media(max-width:768px){.animr{transform:translateY(24px)}}
 .anims{opacity:0;transform:scale(.82);transition:opacity .5s ease,transform .5s cubic-bezier(.34,1.56,.64,1)}
 .anims.on{opacity:1;transform:none}
 .pc:nth-child(2),.ic:nth-child(2),.wc:nth-child(2),.tc2:nth-child(2),.pstep:nth-child(2),.titem:nth-child(2),.finn>div:nth-child(2),.fs:nth-child(2),.mbt li:nth-child(2){transition-delay:.09s}
@@ -456,6 +457,7 @@ nav .logo-img{height:46px}
           <li><a href="corrugated-boxes">&#128230; Corrugated Boxes</a></li>
           <li><a href="pizza-boxes">&#127829; Pizza Boxes</a></li>
           <li><a href="cotton-seed-bags">&#127807; Cotton Bags for Seeds</a></li>
+          <li><a href="/cotton-dust-bags">&#128092; Cotton Dust Bags and Pouches</a></li>
         </ul>
       </li>
       <li><a href="/#about">About</a></li><li><a href="/#ind">Industries</a></li>
@@ -473,6 +475,7 @@ nav .logo-img{height:46px}
       <a href="/corrugated-boxes" class="mlink">&#128230; Corrugated Boxes</a>
       <a href="/pizza-boxes" class="mlink">&#127829; Pizza Boxes</a>
       <a href="/cotton-seed-bags" class="mlink">&#127807; Cotton Bags for Seeds</a>
+      <a href="/cotton-dust-bags" class="mlink">&#128092; Cotton Dust Bags and Pouches</a>
     </div>
   </div>
   <a href="/#about" class="mlink">About</a>
@@ -696,7 +699,7 @@ nav .logo-img{height:46px}
       <h2 class="anim">Deep Dives by Box Type</h2>
       <p class="sub anim">Full specifications, use cases, and sourcing guides for our three most popular corrugated box categories.</p>
     </div>
-    <div class="anim" style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px">
+    <div class="anim" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px;margin-top:44px">
       <a href="/corrugated-boxes/rsc-boxes" style="display:flex;flex-direction:column;background:#f7f8fb;border:1.5px solid #e4e9f0;border-radius:16px;padding:32px 26px 28px;text-decoration:none;transition:box-shadow .2s,transform .2s,border-color .2s" onmouseover="this.style.boxShadow='0 12px 32px rgba(15,31,75,.12)';this.style.transform='translateY(-4px)';this.style.borderColor='#F05A28'" onmouseout="this.style.boxShadow='none';this.style.transform='none';this.style.borderColor='#e4e9f0'">
         <div style="width:48px;height:48px;border-radius:12px;background:rgba(240,90,40,.1);display:flex;align-items:center;justify-content:center;margin-bottom:18px">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F05A28" stroke-width="1.8"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M3 8l9-5 9 5"/><path d="M12 8v13"/></svg>
@@ -1377,9 +1380,13 @@ nav .logo-img{height:46px}
                 <input type="radio" id="pc-box" name="product_category" value="Corrugated Boxes" required>
                 <span>&#128230; Corrugated Boxes</span>
               </label>
+              <label class="prod-toggle" for="pc-pizza">
+                <input type="radio" id="pc-pizza" name="product_category" value="Pizza Boxes">
+                <span>&#127829; Pizza Boxes</span>
+              </label>
               <label class="prod-toggle" for="pc-bag">
-                <input type="radio" id="pc-bag" name="product_category" value="Cotton Bags for Seeds">
-                <span>&#127807; Cotton Bags for Seeds</span>
+                <input type="radio" id="pc-bag" name="product_category" value="Cotton Bags">
+                <span>&#127807; Cotton Bags</span>
               </label>
             </div>
             <p id="prod-err" style="display:none;color:#F05A28;font-size:.83rem;margin-top:6px;font-weight:500">Please select at least one product to continue.</p>
@@ -1389,20 +1396,24 @@ nav .logo-img{height:46px}
             <!-- Common fields -->
             <div class="fg"><label for="nm">Full Name</label><input type="text" id="nm" name="name" placeholder="John Smith" required autocomplete="name"></div>
             <div class="fg"><label for="co">Company Name</label><input type="text" id="co" name="company" placeholder="Acme Imports Ltd" required autocomplete="organization"></div>
-            <div class="fg"><label for="cy">Country</label><select id="cy" name="country" required><option value="">Select country</option><option>United States</option><option>United Kingdom</option><option>Canada</option><option>Australia</option><option>Germany</option><option>France</option><option>Other</option></select></div>
+            <div class="fg"><label for="cy">Country</label><select id="cy" name="country" required><option value="">Select country</option><option>United States</option><option>United Kingdom</option><option>Australia</option><option>Canada</option><option>France</option><option>Germany</option><option>Italy</option><option>Spain</option><option>Netherlands</option><option>Belgium</option><option>Ireland</option><option>Denmark</option><option>Sweden</option><option>United Arab Emirates</option><option>New Zealand</option><option>Other</option></select></div>
             <div class="fg"><label for="em">Business Email</label><input type="email" id="em" name="email" placeholder="john@company.com" required autocomplete="email"></div>
             <div class="fg"><label for="ph">Phone / WhatsApp</label><input type="tel" id="ph" name="phone" placeholder="+1 555 000 0000" autocomplete="tel"></div>
 
             <!-- Corrugated Boxes fields -->
-            <div class="fg pf-box" style="display:none"><label for="pt">Box Type Required</label><select id="pt" name="box_type"><option value="">Select box type</option><option>Regular Slotted Carton (RSC)</option><option>Die-Cut Boxes</option><option>Telescoping Boxes</option><option>Double Wall Corrugated</option><option>Triple Wall Corrugated</option><option>Custom Printed Boxes</option><option>Not sure, need guidance</option></select></div>
-            <div class="fg pf-box" style="display:none"><label for="pr">Print Preference</label><select id="pr" name="print_preference"><option value="">Select print option</option><option>Unbranded</option><option>Single Colour</option><option>Full Colour CMYK</option><option>Not decided yet</option></select></div>
+            <div class="fg pf-box" style="display:none"><label for="pt">Box Type Required</label><select id="pt" name="box_type"><option value="">Select box type</option><option>Regular Slotted Carton (RSC)</option><option>Die-Cut Boxes</option><option>E-commerce Mailer Boxes</option><option>Telescoping Boxes</option><option>Double Wall Corrugated</option><option>Triple Wall Corrugated</option><option>Custom Printed Boxes</option><option>Not sure, need guidance</option></select></div>
 
-            <!-- Cotton Bag for Seeds fields -->
-            <div class="fg pf-bag" style="display:none"><label for="bt">Bag Type</label><select id="bt" name="bag_type"><option value="">Select bag type</option><option>Drawstring Cotton Pouch (up to 2 lb)</option><option>Printed Cotton Muslin Bag (up to 5 lb)</option><option>Medium Cotton Bag for Seeds (5-10 lb)</option><option>Heavy Cotton Sack (25-50 lb)</option><option>Extra Heavy Bulk Sack (50-100 lb)</option><option>Not sure, need guidance</option></select></div>
-            <div class="fg pf-bag" style="display:none"><label for="st">Seed Type</label><input type="text" id="st" name="seed_type" placeholder="e.g. Chia, Hemp, Sunflower..."></div>
+            <!-- Pizza Boxes fields -->
+            <div class="fg pf-pizza" style="display:none"><label for="pz">Pizza Box Size</label><select id="pz" name="pizza_size"><option value="">Select size</option><option>7 inch</option><option>8 inch</option><option>9 inch</option><option>10 inch</option><option>12 inch</option><option>14 inch</option><option>16 inch</option><option>Several sizes</option><option>Custom size</option></select></div>
+            <div class="fg pf-box pf-pizza" style="display:none"><label for="pr">Print Preference</label><select id="pr" name="print_preference"><option value="">Select print option</option><option>Unbranded</option><option>Single Colour</option><option>Full Colour CMYK</option><option>Not decided yet</option></select></div>
+
+            <!-- Cotton Bags fields -->
+            <div class="fg pf-bag" style="display:none"><label for="bt">Bag Type</label><select id="bt" name="bag_type"><option value="">Select bag type</option><option>Drawstring Pouch</option><option>Dust Bag (shoes, handbags)</option><option>Gift or Jewellery Pouch</option><option>Bedding or Homeware Bag</option><option>Printed Muslin Bag (up to 5 lb)</option><option>Medium Cotton Bag (5-10 lb)</option><option>Heavy Cotton Sack (25-50 lb)</option><option>Extra Heavy Bulk Sack (50-100 lb)</option><option>Not sure, need guidance</option></select></div>
+            <div class="fg pf-bag" style="display:none"><label for="st">What Will It Hold?</label><input type="text" id="st" name="bag_contents" placeholder="e.g. shoes, seeds, candles"></div>
             <div class="fg pf-bag" style="display:none"><label for="fw">Fabric Weight</label><select id="fw" name="fabric_weight"><option value="">Select weight</option><option>4 oz - Light / Retail</option><option>6-8 oz - Standard</option><option>10-12 oz - Heavy / Farm</option><option>14 oz - Bulk Sack</option><option>Not sure</option></select></div>
 
             <!-- Shared -->
+            <div class="fg pf-shared" style="display:none"><label for="sz">Size (standard or custom)</label><input type="text" id="sz" name="custom_size" placeholder="Length x width x height, cm or inches"></div>
             <div class="fg pf-shared" style="display:none"><label for="qt">Quantity Required</label><input type="text" id="qt" name="quantity" placeholder="e.g. 10,000 units"></div>
             <div class="fg full"><label for="msg">Additional Requirements</label><textarea id="msg" name="message" placeholder="Tell us about your requirements, dimensions, destination port, or anything else we should know..."></textarea></div>
           </div>
@@ -1463,6 +1474,9 @@ nav .logo-img{height:46px}
           <li><a href="cotton-seed-bags">Drawstring Pouches</a></li>
           <li><a href="cotton-seed-bags">Cotton Muslin Bags</a></li>
           <li><a href="cotton-seed-bags">Heavy Cotton Sacks</a></li>
+          <li><a href="/cotton-dust-bags">Dust Bags and Pouches</a></li>
+          <li><a href="/cotton-bags-europe">Cotton Bags for Europe</a></li>
+          <li><a href="/packaging-australia">Packaging for Australia</a></li>
         </ul>
       </div>
       <div class="fc anim"><h4>Company</h4><ul><li><a href="/#fac">Our Factory</a></li><li><a href="/#about">About</a></li><li><a href="/#ind">Industries</a></li><li><a href="/#proc">How It Works</a></li><li><a href="/#testi">Testimonials</a></li><li><a href="/blogs">Blogs</a></li><li><a href="/#contact">Get a Quote</a></li><li><a href="/#contact">Request a Sample</a></li></ul></div>
@@ -1602,11 +1616,16 @@ if(lenis)lenis.on('scroll',upd);else window.addEventListener('scroll',upd,{passi
   function toggleFields(){
     var sel=document.querySelector('input[name="product_category"]:checked');
     var val=sel?sel.value:'';
-    document.querySelectorAll('.pf-box').forEach(function(el){el.style.display=val==='Corrugated Boxes'?'':'none';});
-    document.querySelectorAll('.pf-bag').forEach(function(el){el.style.display=val==='Cotton Bags for Seeds'?'':'none';});
+    document.querySelectorAll('.pf-box,.pf-pizza,.pf-bag').forEach(function(el){
+      var show=(val==='Corrugated Boxes'&&el.classList.contains('pf-box'))||(val==='Pizza Boxes'&&el.classList.contains('pf-pizza'))||(val==='Cotton Bags'&&el.classList.contains('pf-bag'));
+      el.style.display=show?'':'none';
+    });
     document.querySelectorAll('.pf-shared').forEach(function(el){el.style.display=val?'':'none';});
   }
   radios.forEach(function(r){r.addEventListener('change',toggleFields);});
+  // Links such as /?product=cotton#contact open the form with the product already chosen
+  var pre={boxes:'pc-box',pizza:'pc-pizza',cotton:'pc-bag'}[new URLSearchParams(location.search).get('product')];
+  if(pre&&document.getElementById(pre)){document.getElementById(pre).checked=true;toggleFields();}
 })();
 
 // 15. FORM - sends to 3 inboxes via Formsubmit.co
@@ -1629,38 +1648,39 @@ if(lenis)lenis.on('scroll',upd);else window.addEventListener('scroll',upd,{passi
     var fe=document.getElementById('fe');
     var fs=document.getElementById('fs');
     if(fe)fe.style.display='none';
-    if(btn){btn.disabled=true;btn.textContent='Sending...';}
+    if(btn){btn.disabled=true;btn.textContent='Sending, please wait...';}
 
     var fd=new FormData(form);
     var cat=fd.get('product_category')||'';
-    var productMap={'Cotton Bags for Seeds':'cotton-bags','Corrugated Boxes':'corrugated-boxes'};
-    var extra=[];
-    var qt=fd.get('quantity')||'';if(qt)extra.push('Quantity: '+qt);
-    if(cat==='Corrugated Boxes'){
-      var bxt=fd.get('box_type')||'',pp=fd.get('print_preference')||'';
-      if(bxt)extra.push('Box Type: '+bxt);if(pp)extra.push('Print Preference: '+pp);
-    }
-    if(cat==='Cotton Bags for Seeds'){
-      var bgt=fd.get('bag_type')||'',st=fd.get('seed_type')||'',fw=fd.get('fabric_weight')||'';
-      if(bgt)extra.push('Bag Type: '+bgt);if(st)extra.push('Seed Type: '+st);if(fw)extra.push('Fabric Weight: '+fw);
-    }
-    var baseMsg=fd.get('message')||'';
+    var isBag=cat==='Cotton Bags',isPizza=cat==='Pizza Boxes';
+    function val(n){return (fd.get(n)||'').trim();}
+    var notes=[];
+    if(val('custom_size'))notes.push('Size: '+val('custom_size'));
+    if(isBag&&val('bag_contents'))notes.push('To hold: '+val('bag_contents'));
+    if(val('message'))notes.push(val('message'));
     var payload={
-      name:fd.get('name')||'',
-      email:fd.get('email')||'',
-      company:fd.get('company')||'',
-      country:fd.get('country')||'',
-      phone:fd.get('phone')||'',
-      product:productMap[cat]||'corrugated-boxes',
-      message:baseMsg+(extra.length?'\n'+extra.join('\n'):'')
+      name:val('name'),
+      email:val('email'),
+      company:val('company'),
+      country:val('country'),
+      phone:val('phone'),
+      product:isBag?'cotton-bags':'corrugated-boxes',
+      quantity:val('quantity'),
+      boxType:isBag?'':(isPizza?'Pizza box'+(val('pizza_size')?', '+val('pizza_size'):''):val('box_type')),
+      printPreference:isBag?'':val('print_preference'),
+      bagType:isBag?val('bag_type'):'',
+      fabricWeight:isBag?val('fabric_weight'):'',
+      message:notes.join('\n')
     };
 
     fetch('/api/wp-inquiry',{
+      keepalive:true,
       method:'POST',
       headers:{'Content-Type':'application/json'},
       body:JSON.stringify(payload)
     })
-    .then(function(){
+    .then(function(r){
+      if(!r.ok)throw new Error('HTTP '+r.status);
       window.location.href='/thank-you';
     })
     .catch(function(err){

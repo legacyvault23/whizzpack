@@ -231,7 +231,7 @@ These terms come up repeatedly in manufacturer communications. Knowing them save
 
 Whizzpack manufactures RSC corrugated boxes in C flute, BC double wall, and B flute at our factory in Rajkot, Gujarat. We export factory-direct to US brands and Amazon FBA sellers, with ECT and burst strength test certificates supplied with every production batch.
 
-To request a quote or samples, [contact us](/contact) with your internal dimensions, flute type, annual volume estimate, and delivery port. We will respond with a landed-cost estimate and arrange samples before any production commitment.
+To request a quote or samples, [contact us](/#contact) with your internal dimensions, flute type, annual volume estimate, and delivery port. We will respond with a landed-cost estimate and arrange samples before any production commitment.
 
 ## FAQ
 

@@ -153,7 +153,7 @@ When requesting a quote for toy or games corrugated packaging from an Indian man
 - Annual volume estimate and seasonal peaks (toy sales are highly seasonal)
 - Delivery port and required delivery date
 
-A complete RFQ eliminates most of the back-and-forth and results in an accurate landed-cost quote on the first request. [Contact Whizzpack](/contact) to discuss your toy packaging requirements and request a sample.
+A complete RFQ eliminates most of the back-and-forth and results in an accurate landed-cost quote on the first request. [Contact Whizzpack](/#contact) to discuss your toy packaging requirements and request a sample.
 
 ## FAQ
 

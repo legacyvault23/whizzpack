@@ -437,7 +437,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
 
 /* RESPONSIVE */
 @media(max-width:900px){
-  .hi,.cinn,.fgi{grid-template-columns:1fr}
+  .hi,.cinn,.fgi{grid-template-columns:minmax(0,1fr)}
   .pizza-slideshow{margin:0 auto;width:300px;height:280px}
   .pgrid,.wgrid{grid-template-columns:1fr 1fr}
   .qgrid{grid-template-columns:1fr 1fr}
@@ -457,6 +457,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
   .hst{flex-wrap:wrap;gap:16px}
   #cta-band{padding:56px 0}
   .fgvisual{grid-template-columns:1fr}
+  .fcard.full{grid-column:auto}
   .fcard.full{flex-direction:column;text-align:center}
   .stable th,.stable td{padding:10px 14px;font-size:.78rem}
 }
@@ -485,6 +486,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
           <li><a href="/corrugated-boxes">&#128230; Corrugated Boxes</a></li>
           <li><a href="/pizza-boxes">&#127829; Pizza Boxes</a></li>
           <li><a href="/cotton-seed-bags">&#127807; Cotton Bags for Seeds</a></li>
+          <li><a href="/cotton-dust-bags">&#128092; Cotton Dust Bags and Pouches</a></li>
         </ul>
       </li>
       <li><a href="/about">About</a></li><li><a href="/#ind">Industries</a></li>
@@ -502,6 +504,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
       <a href="/corrugated-boxes" class="mlink">&#128230; Corrugated Boxes</a>
       <a href="/pizza-boxes" class="mlink">&#127829; Pizza Boxes</a>
       <a href="/cotton-seed-bags" class="mlink">&#127807; Cotton Bags for Seeds</a>
+      <a href="/cotton-dust-bags" class="mlink">&#128092; Cotton Dust Bags and Pouches</a>
     </div>
   </div>
   <a href="/about" class="mlink">About</a>
@@ -913,8 +916,8 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
         <thead><tr><th>What you need to know</th><th>Details</th></tr></thead>
         <tbody>
           <tr><td>Sizes</td><td>7, 8, 9, 10, 12, 14 and 16 inch rounds, plus Detroit and Sicilian rectangles and deep dish depths</td></tr>
-          <tr><td>US ports we ship to</td><td>Los Angeles / Long Beach, Oakland, Houston, New York / New Jersey, Savannah, Miami and Chicago (by rail)</td></tr>
-          <tr><td>Food safety</td><td>Food-grade board for paper in food contact (FDA 21 CFR Part 176), PFAS-free coatings on request, written declarations supplied</td></tr>
+          <tr><td>US ports we ship to</td><td>All major US ports, from Mundra or Nhava Sheva. These include Los Angeles / Long Beach, Oakland, Houston, New York / New Jersey, Savannah and Miami, plus Chicago by rail</td></tr>
+          <tr><td>Food safety</td><td>Food-grade board for paper in food contact (FDA 21 CFR Part 176), PFAS-free, with written proof supplied</td></tr>
           <tr><td>Customs code</td><td>Corrugated pizza boxes clear under HTS 4819.10. See our <a href="/blogs/corrugated-box-import-duty-us-hts-code">US duty and HTS guide</a></td></tr>
           <tr><td>Lead time</td><td>15 to 20 working days production, then ocean transit to your port</td></tr>
         </tbody>
@@ -932,8 +935,8 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
           <tr><td>Minimum order</td><td>5,000 boxes per size, printed or plain</td></tr>
           <tr><td>Container quantity</td><td>About 15,000 to 25,000 boxes in a 40 ft container, depending on size. About half that in a 20 ft</td></tr>
           <tr><td>US duty today</td><td>No standard duty, plus 10% Section 301 duty on goods from India (December 2026). A higher rate has been proposed, so we confirm the current rate with every quote</td></tr>
-          <tr><td>Proof of origin</td><td>Made at our factory in Rajkot, India. Certificate of origin supplied with every shipment</td></tr>
-          <tr><td>Order to US port</td><td>Usually 6 to 10 weeks, including production and ocean transit from Mundra</td></tr>
+          <tr><td>Proof of origin</td><td>Board from Indian mills, boxes made at our factory in Rajkot, India. Certificate of origin supplied with every shipment</td></tr>
+          <tr><td>Order to US port</td><td>Usually 6 to 10 weeks, including production and ocean transit from Mundra or Nhava Sheva</td></tr>
         </tbody>
       </table>
     </div>
@@ -1106,7 +1109,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
           <h3 style="color:var(--navy);font-size:1.1rem;font-weight:800;margin-bottom:8px">Sample Request Received</h3>
           <p style="color:var(--gray);font-size:.87rem">We will confirm your sample and shipping details within 24 hours.</p>
         </div>
-        <form id="sampleForm" action="https://formspree.io/f/xdoqkgyw" method="POST" novalidate>
+        <form id="sampleForm" novalidate>
           <input type="hidden" name="enquiry_type" value="SAMPLE REQUEST">
           <div class="fgrid" style="grid-template-columns:1fr">
             <div class="fg"><label for="smpName">Your Name *</label><input type="text" id="smpName" name="name" placeholder="Name" required></div>
@@ -1159,7 +1162,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
         <span class="stag">Get a Quote</span>
         <h2>Get Your Pizza Box Quote</h2>
         <p>Tell us your box size, quantity, print requirements and destination. We respond within 24 hours with a detailed quotation and sample timeline.</p>
-        <form id="enqForm" action="https://formspree.io/f/xdoqkgyw" method="POST" novalidate>
+        <form id="enqForm" novalidate>
           <div class="fgrid">
             <div class="fg"><label for="name">Your Name *</label><input type="text" id="name" name="name" placeholder="Name" required></div>
             <div class="fg"><label for="email">Email Address *</label><input type="email" id="email" name="email" placeholder="email@company.com" required></div>
@@ -1452,6 +1455,8 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
         <ul>
           <li><a href="/corrugated-boxes">Corrugated Boxes</a></li>
           <li><a href="/cotton-seed-bags">Cotton Seed Bags</a></li>
+          <li><a href="/cotton-dust-bags">Dust Bags and Pouches</a></li>
+          <li><a href="/packaging-australia">Packaging for Australia</a></li>
           <li><a href="/pizza-boxes">Pizza Boxes</a></li>
           <li><a href="/corrugated-boxes#products">Box Types</a></li>
         </ul>
@@ -1581,6 +1586,45 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
     upd();
   })();
 
+  /* All three forms on this page go to the same place as the other quote forms */
+  function sendEnquiry(form){
+    var fd=new FormData(form);
+    function val(n){return (fd.get(n)||'').trim();}
+    var size=val('boxsize')||val('box_size'),notes=[];
+    if(val('enquiry_type'))notes.push(val('enquiry_type'));
+    if(val('customSize'))notes.push('Size: '+val('customSize'));
+    if(val('message'))notes.push(val('message'));
+    return fetch('/api/wp-inquiry',{
+      keepalive:true,
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({
+        name:val('name'),email:val('email'),company:val('company'),country:val('country'),
+        product:'corrugated-boxes',quantity:val('qty'),
+        boxType:'Pizza box'+(size?', '+size:''),
+        message:notes.join('\n')
+      })
+    });
+  }
+
+  /* Free sample form */
+  (function(){
+    var form=document.getElementById('sampleForm');
+    if(!form)return;
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(!form.reportValidity())return;
+      var btn=form.querySelector('.smp-submit');
+      btn.textContent='Sending, please wait...';btn.disabled=true;
+      function fail(){btn.textContent='Not sent. Please try again or email contact@whizzpack.in';btn.disabled=false;}
+      sendEnquiry(form).then(function(r){
+        if(!r.ok)return fail();
+        form.style.display='none';
+        document.getElementById('smpSuccess').style.display='block';
+      }).catch(fail);
+    });
+  })();
+
   /* Exit intent popup */
   (function(){
     if(sessionStorage.getItem('ei_shown'))return;
@@ -1602,9 +1646,10 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')hide();});
     form.addEventListener('submit',function(e){
       e.preventDefault();
+      if(!form.reportValidity())return;
       var btn=form.querySelector('.ei-submit');
-      btn.textContent='Sending...';btn.disabled=true;
-      fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
+      btn.textContent='Sending, please wait...';btn.disabled=true;
+      sendEnquiry(form)
         .then(function(r){
           if(r.ok){form.hidden=true;document.getElementById('eiSuccess').hidden=false;}
           else{btn.textContent='Send Me a Free Sample →';btn.disabled=false;}
@@ -1618,9 +1663,13 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
   if(form){
     form.addEventListener('submit',function(e){
       e.preventDefault();
-      var fd=new FormData(form);
-      fetch(form.action,{method:'POST',body:fd,headers:{'Accept':'application/json'}})
+      if(!form.reportValidity())return;
+      var btn=form.querySelector('button[type="submit"]'),label=btn.innerHTML;
+      btn.disabled=true;btn.textContent='Sending, please wait...';
+      function done(){btn.disabled=false;btn.innerHTML=label;}
+      sendEnquiry(form)
         .then(function(r){
+          done();
           if(r.ok){
             msg.style.display='block';
             msg.style.background='rgba(26,107,58,.08)';
@@ -1637,6 +1686,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
             msg.textContent='Something went wrong. Please email contact@whizzpack.in directly.';
           }
         }).catch(function(){
+          done();
           msg.style.display='block';
           msg.style.background='rgba(220,38,38,.06)';
           msg.style.border='1px solid rgba(220,38,38,.2)';
@@ -1721,7 +1771,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
       <h3>You're in - check your inbox</h3>
       <p>We will confirm your sample and shipping details within 24 hours.</p>
     </div>
-    <form id="eiForm" action="https://formspree.io/f/xdoqkgyw" method="POST" novalidate>
+    <form id="eiForm" novalidate>
       <input type="hidden" name="enquiry_type" value="SAMPLE REQUEST - EXIT INTENT">
       <div class="ei-fields">
         <div class="fg"><label for="eiName">Your Name *</label><input type="text" id="eiName" name="name" placeholder="Name" required></div>

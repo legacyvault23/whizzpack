@@ -45,6 +45,8 @@ The term "muslin" covers a range of weights and weave densities. When ordering w
 
 ### Retail Gift Bags and Jewellery Pouches
 
+For finished sizes by product and a method to work out your own, see our [cotton dust bags and pouches](/cotton-dust-bags) page.
+
 **Use:** retail packaging for jewellery, crystals, candles, skincare, artisan products
 
 **Specification:**

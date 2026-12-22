@@ -127,7 +127,7 @@ When requesting a quote from an Indian corrugated box manufacturer, include:
 - Annual volume estimate and order frequency
 - Delivery port (Felixstowe for UK, Los Angeles, New York, or Houston for US)
 
-A well-specified RFQ saves 2-3 rounds of clarification and gets you an accurate landed-cost quote faster. [Contact Whizzpack](/contact) for a free sample and quotation.
+A well-specified RFQ saves 2-3 rounds of clarification and gets you an accurate landed-cost quote faster. [Contact Whizzpack](/#contact) for a free sample and quotation.
 
 ## FAQ
 

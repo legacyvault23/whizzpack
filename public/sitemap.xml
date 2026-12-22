@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.whizzpack.in/</loc>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.whizzpack.in/"/>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://www.whizzpack.in/corrugated-boxes</loc>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.whizzpack.in/corrugated-boxes"/>
@@ -59,7 +59,7 @@
   </url>
   <url>
     <loc>https://www.whizzpack.in/cotton-seed-bags</loc>
-    <lastmod>2026-08-30</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.whizzpack.in/cotton-seed-bags"/>
@@ -464,5 +464,23 @@
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.whizzpack.in/cotton-dust-bags</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.whizzpack.in/cotton-bags-europe</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.whizzpack.in/packaging-australia</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

@@ -153,14 +153,40 @@ Ask your Indian manufacturer for their FSC licence number. Verify it at [info.fs
 
 ---
 
+## What UK Importers Pay: India Compared with Other Suppliers
+
+The UK imported about US$352 million of corrugated boxes in 2025. This table shows the average import value per kilogram for the main suppliers:
+
+| Supplier | UK imports, 2025 | Average per kg |
+|---|---|---|
+| China | US$83.7m | US$4.82 |
+| Türkiye | US$51.2m | US$1.34 |
+| Poland | US$41.2m | US$2.63 |
+| Germany | US$35.8m | US$3.47 |
+| Netherlands | US$35.0m | US$1.86 |
+| Ireland | US$27.5m | US$1.78 |
+| India | US$7.1m | US$2.24 |
+
+*Source: UK trade data for code 481910 reported to [UN Comtrade](https://comtradeplus.un.org/), full year 2025.*
+
+**How to read it:** the averages mix plain shipping cartons with printed retail boxes, so they show the type of box each country sells as much as its price level.
+
+- **Plain cartons in large volumes:** Türkiye, Ireland and the Netherlands average less per kilogram than India and are closer. Get a quote from them too.
+- **Printed and custom boxes:** India averages less than half of China's value per kilogram. This is where an Indian quote is most worth comparing.
+- **Total cost:** a corrugated box is light for its size, so freight per box matters more than freight per kilogram. Compare delivered prices to your warehouse, not factory prices.
+
+India is still a small supplier to the UK. HMRC figures show UK imports of these boxes from India at £4.2 million in January to October 2026, down from £4.7 million in the same months of 2025.
+
+---
+
 ## UK Commodity Code for Corrugated Boxes
 
 
-Corrugated cardboard boxes imported from India enter the UK under **commodity code 4819.10.10** (cartons, boxes and cases of corrugated paper or paperboard) in the UK Global Trade Tariff. This is the code your customs broker will use on the import declaration.
+Corrugated cardboard boxes imported from India enter the UK under **commodity code 4819 10 00 00** (cartons, boxes and cases of corrugated paper or paperboard) in the UK Global Trade Tariff. This is the code your customs broker will use on the import declaration.
 
-The current **UK MFN import duty rate** for corrugated cardboard boxes (4819.10.10) is **0%**. No anti-dumping duties, safeguard measures, or preferential tariff complications apply to corrugated packaging from India at the time of writing. UK VAT at 20% applies at the point of import and is reclaimable by VAT-registered businesses in the standard way.
+The current **UK MFN import duty rate** for corrugated cardboard boxes (4819 10 00 00) is **0%**. No anti-dumping duties, safeguard measures, or preferential tariff complications apply to corrugated packaging from India at the time of writing. UK VAT at 20% applies at the point of import and is reclaimable by VAT-registered businesses in the standard way.
 
-**Confirming the current rate:** Use the [UK Trade Tariff tool](https://www.trade-tariff.service.gov.uk) and enter commodity code 4819.10.10 to confirm the current rate before placing an order. Duty rates can change with UK Global Tariff reviews.
+**Confirming the current rate:** Use the [UK Trade Tariff tool](https://www.trade-tariff.service.gov.uk) and enter commodity code 4819 10 00 00 to confirm the current rate before placing an order. Duty rates can change with UK Global Tariff reviews.
 
 ## How UK Customs Entry Works (HMRC Process)
 
@@ -168,7 +194,7 @@ The current **UK MFN import duty rate** for corrugated cardboard boxes (4819.10.
 UK import declarations are submitted through HMRC's Customs Declaration Service (CDS). Most UK importers use a customs broker or freight forwarder who handles CDS submissions as part of their service. The process for a corrugated box shipment from India:
 
 1. The Indian exporter provides the commercial invoice, packing list, bill of lading, and certificate of origin (Form A or equivalent, if any preferential rate applied - at 0% MFN there is no preferential benefit to claim, but the certificate of origin establishes the country of origin for statistical and any future duty purposes).
-2. Your customs broker submits an import declaration on CDS declaring: commodity code 4819.10.10, customs value (invoice value + freight + insurance at CIF arrival port), country of origin (India), and import VAT.
+2. Your customs broker submits an import declaration on CDS declaring: commodity code 4819 10 00 00, customs value (invoice value + freight + insurance at CIF arrival port), country of origin (India), and import VAT.
 3. HMRC issues a C88 import entry acceptance. Goods are released on a risk-based basis - most paper and board shipments are not physically inspected.
 4. Import VAT appears on your C79 certificate, which supports the VAT reclaim on your quarterly return.
 
@@ -230,7 +256,7 @@ Minimum order at Whizzpack is 5,000 units per SKU. At this quantity, an FCL (ful
 
 Whizzpack makes boxes to UK specs (mm sizing, UK retailer shelf-ready formats and Felixstowe or Southampton delivery) at our factory in Rajkot, Gujarat, for UK brands, retailers and e-commerce businesses. FSC-certified board is available on request.
 
-To request a quote or samples, [contact us](/contact) with:
+To request a quote or samples, [contact us](/#contact) with:
 - Internal dimensions (L x W x H in mm)
 - Flute type and board grade (or product weight and application)
 - Print specification

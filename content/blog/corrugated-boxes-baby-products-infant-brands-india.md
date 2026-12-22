@@ -170,4 +170,4 @@ Baby product brands that source corrugated packaging from India can achieve mean
 
 Whizzpack works with UK and US baby brands at every stage of the specification process, from initial brief through sample approval to full production. Our minimum order quantity of 5,000 units is achievable for brands at the growth stage, and our FSC chain-of-custody certification and water-based ink capability mean the compliance boxes are ticked from day one.
 
-[Contact Whizzpack](/contact) to discuss your baby product packaging requirements, request samples, or receive a detailed quotation. We respond to all enquiries within one working day.
+[Contact Whizzpack](/#contact) to discuss your baby product packaging requirements, request samples, or receive a detailed quotation. We respond to all enquiries within one working day.

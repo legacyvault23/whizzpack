@@ -198,7 +198,7 @@ When requesting a quotation for geological sample bags from an Indian manufactur
 - Delivery port: specify Australian port (Melbourne, Brisbane, Perth) or UK/US equivalent
 - Certification required: OEKO-TEX, ISO 9001, other
 
-A clear specification upfront reduces sample round-trip time. [Contact Whizzpack](/contact) to discuss your geological sampling bag requirements and request a sample.
+A clear specification upfront reduces sample round-trip time. [Contact Whizzpack](/#contact) to discuss your geological sampling bag requirements and request a sample.
 
 ## FAQ
 
