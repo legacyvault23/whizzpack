@@ -125,7 +125,7 @@ A well-organised Indian corrugated box manufacturer will have exported to the US
 
 If you are also importing cotton bags for seeds from India alongside corrugated boxes, cotton bags classify under a completely different HTS chapter - Chapter 63 (other made-up textile articles, sets, worn clothing and worn textile articles, and rags). Specifically, cotton drawstring bags and similar fabric bags import under **6305.20.0000** (sacks and bags of a kind used for the packing of goods, of cotton).
 
-The MFN duty rate under this heading is **6.3%**, and the India-specific duties described above apply on top. Confirm the total with your broker.
+The general (MFN) duty rate under HTS 6305.20.00.00 is **6.2%** (USITC Harmonized Tariff Schedule), and the India-specific duties described above apply on top. Confirm the total with your broker.
 
 For a combined shipment of corrugated boxes and cotton bags from the same Indian factory, each product type is declared separately under its own HTS code on the customs entry.
 
