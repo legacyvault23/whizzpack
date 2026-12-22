@@ -54,7 +54,7 @@ The US MFN (Most Favoured Nation) duty rate under 4819.10 is **free**, but goods
 
 Additional charges at customs that US importers should budget for:
 
-- **Merchandise Processing Fee (MPF):** 0.3464% of customs value, minimum $32.71 per entry
+- **Merchandise Processing Fee (MPF):** 0.3464% of customs value, minimum $34.58 per formal entry (from October 1, 2026)
 - **Harbor Maintenance Fee (HMF):** 0.125% of customs value for ocean freight entries
 - **ISF (Importer Security Filing):** A flat fee charged by your customs broker, typically $25-50 per shipment
 

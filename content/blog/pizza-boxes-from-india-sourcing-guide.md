@@ -123,6 +123,8 @@ Importing directly from India for the first time involves a few first-time steps
 
 **Expect that rate to change.** The US has proposed raising the rate on Indian goods to as much as 25 percent, or 17 percent under a trade deal with India. An interim deal was announced on December 14, 2026, but no start date has been published. Ask your customs broker for the rate on your entry date before you confirm an order, and see our [US duty and HTS code guide](/blogs/corrugated-box-import-duty-us-hts-code) for the other customs fees.
 
+**Buying from China, Malaysia or Turkey today?** The US is investigating pizza boxes from those three countries for dumping, and extra deposits could start in early 2027. India is not named in the case. Our [guide to the pizza box anti-dumping case](/blogs/pizza-box-anti-dumping-duty-china-turkey-malaysia) covers the dates and the box sizes affected.
+
 **Inspection.** You can arrange a third-party pre-shipment inspection (PSI) at the factory before goods are loaded. For a first order, this is worth doing. Companies like SGS, Bureau Veritas, and Intertek offer this service and will check dimensions, print quality, and board strength against your specification.
 
 **Buffer stock.** Because transit times are 3 to 6 weeks, you will need to maintain more inventory than you would if buying domestically. Work backwards from your weekly consumption to calculate how many weeks of stock you need to hold.

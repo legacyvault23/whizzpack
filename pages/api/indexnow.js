@@ -27,6 +27,7 @@ const ALL_URLS = [
   'https://www.whizzpack.in/blogs',
   'https://www.whizzpack.in/blogs/eco-friendly-packaging-from-india',
   'https://www.whizzpack.in/blogs/pizza-boxes-from-india-sourcing-guide',
+  'https://www.whizzpack.in/blogs/pizza-box-anti-dumping-duty-china-turkey-malaysia',
   'https://www.whizzpack.in/blogs/single-wall-vs-double-wall-corrugated-boxes',
   'https://www.whizzpack.in/blogs/drawstring-cotton-seed-bags-guide',
   'https://www.whizzpack.in/blogs/sourcing-cotton-seed-bags-from-india',

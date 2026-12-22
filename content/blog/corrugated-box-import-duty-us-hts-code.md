@@ -1,7 +1,7 @@
 ---
 title: "4819.10.0040 vs 4819.20.0040: HTS Code for Corrugated Boxes and US Duty (2026)"
 date: "2026-10-02"
-updated: "2026-12-18"
+updated: "2026-12-22"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["corrugated box HTS code USA", "HTS 4819 corrugated boxes", "corrugated box import duty USA", "corrugated boxes from India US import", "Section 301 tariffs packaging India", "4819.10.0040", "4819.20.0040", "cardboard box hts code"]
@@ -9,7 +9,7 @@ excerpt: "Corrugated boxes import into the US under HTS 4819.10 (4819.10.0040), 
 ogImage: "https://images.pexels.com/photos/1624694/pexels-photo-1624694.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 
-> **Quick answer (updated December 2026):** Corrugated cardboard boxes classify under **HTS 4819.10** (most shipping cartons: **4819.10.0040**). **4819.20.0040** is for folding cartons of *non-corrugated* paperboard, such as cereal-style printed cartons. The MFN duty on both is **free**, but goods from India currently pay an additional **10% Section 301 duty** (in force since July 24, 2026), plus MPF and HMF fees. A US-India interim deal announced on December 14, 2026 refers to a 17% rate on eligible goods; check its final text with your customs broker before you book.
+> **Quick answer (updated December 2026):** Corrugated cardboard boxes classify under **HTS 4819.10** (most shipping cartons: **4819.10.0040**). **4819.20.0040** is for folding cartons of *non-corrugated* paperboard, such as cereal-style printed cartons. The MFN duty on both is **free**, but goods from India currently pay an additional **10% Section 301 duty** (in force since July 24, 2026), plus MPF and HMF fees. The US has proposed raising that to as much as 25%, or 17% under the interim US-India deal announced on December 14, 2026. No start date has been published, so check the rate with your customs broker before you book.
 >
 > **Importing corrugated boxes from India?** [Get a landed-cost quote from our Rajkot factory](/corrugated-boxes): box price, freight to your US port and duty, in one number.
 
@@ -27,8 +27,8 @@ The specific subheading depends on the box type:
 
 | HTS Code | Description |
 |----------|-------------|
-| **4819.10.0020** | Cartons, boxes and cases of corrugated paper or paperboard: sanitary food and beverage containers |
-| **4819.10.0040** | Cartons, boxes and cases of corrugated paper or paperboard: other (most RSC shipping cartons, mailer boxes, pizza boxes for transport) |
+| **4819.10.0020** | Cartons, boxes and cases of corrugated paper or paperboard: sanitary food and beverage containers (pizza boxes usually enter here) |
+| **4819.10.0040** | Cartons, boxes and cases of corrugated paper or paperboard: other (most RSC shipping cartons and mailer boxes) |
 | **4819.20.0020** | Folding cartons, boxes and cases of non-corrugated paper or paperboard: sanitary food and beverage containers |
 | **4819.20.0040** | Folding cartons, boxes and cases of non-corrugated paper or paperboard: other (printed retail cartons, not corrugated) |
 
@@ -48,14 +48,16 @@ However, MFN is not the whole bill in 2026:
 |------------|------------------------------------------------------|
 | MFN duty (4819.10 / 4819.20) | Free |
 | Section 301 duty on Indian goods (since July 24, 2026) | 10% |
-| Interim US-India deal (announced December 14, 2026) | 17% on eligible goods, start date and product list to be confirmed |
+| Proposed new rate on Indian goods (not in force) | Up to 25%, or 17% under the interim US-India deal announced December 14, 2026. No start date published |
 
 US tariff rules on India changed several times in 2025 and 2026, so ask your customs broker for the rate on your entry date before you confirm an order. We include an estimated duty line in every US quote.
 
-**Compare to China:** China-origin paper packaging has faced higher and longer-running Section 301 duties than India, so India often still lands cheaper per box once freight and duty are added. Compare landed cost, not just the factory price.
+**Compare to China:** Corrugated boxes from China pay 37.5% in total (25% from the 2018-19 tariffs plus 12.5% since July 2026), against 10% for India. That does not make India cheaper on every order, because Chinese boxes start from a lower average price. On 2025 US import averages, with today's duty added, corrugated boxes land at about $2.87 per kg from China and $2.99 per kg from India. Compare landed cost for your own box, using our [India vs China sourcing comparison](/blogs/india-vs-china-packaging-sourcing).
+
+**Buying pizza boxes?** The US is also investigating corrugated pizza boxes from China, Malaysia and Turkey for dumping, and extra deposits could start in early 2027. India is not named in that case. See our [guide to the pizza box anti-dumping case](/blogs/pizza-box-anti-dumping-duty-china-turkey-malaysia).
 
 **Other potential charges at US customs:**
-- **Merchandise Processing Fee (MPF):** 0.3464% of the declared customs value, with a minimum of $32.71 and a maximum of $634.62 per entry. This applies to all commercial imports including packaging from India.
+- **Merchandise Processing Fee (MPF):** 0.3464% of the declared customs value, with a minimum of $34.58 and a maximum of $670.86 per formal entry (rates from October 1, 2026). This applies to all commercial imports including packaging from India.
 - **Harbor Maintenance Fee (HMF):** 0.125% of the customs value for shipments arriving at US ports. Applies to ocean freight shipments.
 - **US federal excise tax:** Does not apply to corrugated boxes.
 
@@ -101,7 +103,7 @@ US import entries are filed through ACE (Automated Commercial Environment), CBP'
 
 **ISF (Importer Security Filing):** For ocean freight, you or your customs broker must file an ISF (also called "10+2") at least 24 hours before the vessel departs India. Your broker handles this routinely, but confirm it is included in their service.
 
-**Importer of Record:** The US entity that imports the goods and is responsible for customs compliance. This must be a US entity with a valid Employer Identification Number (EIN) or CBP-assigned importer number.
+**Importer of Record:** The company that imports the goods and is responsible for customs compliance. This is usually the US buyer, using an Employer Identification Number (EIN) or a CBP-assigned importer number. A foreign company can also act as importer of record if it has a US agent and a customs bond.
 
 ---
 
