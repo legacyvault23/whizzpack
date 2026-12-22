@@ -1,6 +1,7 @@
 ---
 title: "Importing Corrugated Boxes from India to the US: Duties, Lead Times and What to Expect"
 date: "2026-11-13"
+updated: "2026-12-22"
 author: "Jash B."
 authorBio: "Jash leads export sales at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for UK and US food and retail brands."
 tags:
@@ -182,6 +183,49 @@ For a full breakdown of Amazon FBA corrugated specifications from India, see our
 **Not verifying test certificates.** Request ECT and burst strength test reports for every production batch. Reputable manufacturers supply these routinely.
 
 ---
+
+## Don't Overlook Moisture Resistance
+
+
+One thing UK and US buyers regularly miss: if your boxes will be stored in humid conditions, or shipped to humid climates, standard kraft liner may not be sufficient. Moisture weakens board strength over time.
+
+If this applies to your use case, ask specifically about moisture-resistant board grades or wax-coated options. A good manufacturer will flag this for you, but only if you give them enough context about your storage and shipping conditions.
+
+## Setting Up for Repeat Orders
+
+
+Your first order from a new supplier will require more communication and longer lead time than subsequent ones. That's normal. Use it to document everything: exact dimensions, board grade, flute type, print files, finish, so that repeat orders can be confirmed against a clear specification sheet.
+
+Importers who struggle with Indian suppliers typically skipped this documentation step early on. The solution is clarity at the start, not switching suppliers.
+
+If your requirements include cotton bags alongside corrugated boxes, see our guide on [sourcing Cotton Bags for Seeds from India](/blogs/sourcing-cotton-seed-bags-from-india) for the same practical approach applied to fabric packaging.
+
+## Trade Glossary: Corrugated Box Terms for Importers
+
+
+These terms come up repeatedly in manufacturer communications. Knowing them saves time and reduces the risk of specification errors.
+
+**BCT (Box Compression Test)**: Measures the maximum load a filled, sealed box can withstand under vertical pressure before it collapses. Directly relevant to warehouse stacking capacity. Higher BCT means more boxes can be stacked safely.
+
+**ECT (Edge Crush Test)**: Measures the ability of the corrugated medium to resist crushing when pressure is applied to the fluted edge. Expressed in lb/in or kN/m. A more practical indicator of stacking strength than Mullen for most modern shipping applications.
+
+**FEFCO**: The European Federation of Corrugated Board Manufacturers. Their code system (for example, FEFCO 0201 for a Regular Slotted Carton) is internationally recognised and provides an unambiguous way to specify box styles across language barriers.
+
+**GSM (Grams per Square Metre)**: The weight of paper or board per square metre of surface area. Used to specify both liner and fluting medium weights in corrugated construction. Higher GSM means heavier and generally stronger material.
+
+**Mullen Test (Bursting Strength Test)**: Measures the pressure a corrugated panel can withstand before it ruptures. Expressed in PSI (pounds per square inch) or kPa. More relevant for boxes that face puncture risk during transit than for warehouse stacking.
+
+**RSC (Regular Slotted Carton)**: The most common corrugated box style worldwide, referenced under FEFCO code 0201. All four flaps are of equal length and meet at the centre of the top and bottom faces when closed.
+
+**Single-wall corrugated**: One layer of fluted medium sandwiched between two flat liner sheets. The standard construction for most shipping applications.
+
+**Double-wall corrugated**: Two layers of fluted medium with three liners. Significantly stronger than single-wall; used for heavy goods, long-distance shipping, or items requiring extra protection.
+
+**Triple-wall corrugated**: Three fluted layers with four liners. Used for extremely heavy industrial goods or bulk export applications where rigid box strength is critical.
+
+**Die-cut box**: A box produced using a custom-made cutting die, enabling non-rectangular shapes, custom windows, or integrated display features. Higher tooling cost than slotted designs but more flexibility for retail packaging.
+
+**Ply**: A layer. A three-ply box has one fluted medium between two liners. A five-ply box is double-wall. Seven-ply is triple-wall.
 
 ## Getting a Quote from Whizzpack
 

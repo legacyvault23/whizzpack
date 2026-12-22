@@ -10,7 +10,7 @@ ogImage: "https://images.unsplash.com/photo-1553413077-190dd305871c?w=1200&auto=
 
 Sustainability is no longer a differentiator for most importers -- it is a baseline requirement. Retailers, distributors, and end consumers in the US and UK increasingly expect packaging that is recyclable, responsibly sourced, or certified. For buyers who source packaging from India, the good news is that the options are genuinely strong. The less obvious news is that not every supplier will volunteer the right information unless you ask.
 
-This guide covers what eco-friendly packaging from India actually looks like, which certifications matter, and how to evaluate a supplier's sustainability claims before committing to an order. If you're still in the early stages of evaluating Indian suppliers, our [guide to sourcing packaging from India](/blogs/why-import-packaging-from-india) covers the broader vetting process first.
+This guide covers what eco-friendly packaging from India actually looks like, which certifications matter, and how to evaluate a supplier's sustainability claims before committing to an order. If you're still in the early stages of evaluating Indian suppliers, our [guide to sourcing packaging from India](/blogs/packaging-supplier-india-moq-lead-times) covers the broader vetting process first.
 
 ![Stacked brown corrugated boxes in a bright warehouse ready for sustainable packaging dispatch](https://images.unsplash.com/photo-1553413077-190dd305871c?w=900&auto=format&fit=crop&q=80)
 *Corrugated cardboard is one of the most recycled materials in the world. The key is verifying the recycled content percentage and the source of the raw fibre.*
@@ -112,7 +112,7 @@ Eco-certified materials can add 5-10 days to sampling lead times versus standard
 
 Standard lead time for production runs -- corrugated boxes or cotton bags -- remains 25-35 days sea freight to the US East Coast and 18-22 days to UK ports once production is complete.
 
-For product-specific details, see our full guides on [importing corrugated boxes from India](/blogs/how-to-import-corrugated-boxes-from-india) and [sourcing Cotton Bags for Seeds from India](/blogs/cotton-seed-bags-sourcing-guide-usa-uk).
+For product-specific details, see our full guides on [importing corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa) and [sourcing Cotton Bags for Seeds from India](/blogs/sourcing-cotton-seed-bags-from-india).
 
 [Request samples or ask about certified material options](/cotton-seed-bags)
 

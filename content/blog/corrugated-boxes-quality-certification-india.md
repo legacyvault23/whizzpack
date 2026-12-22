@@ -138,4 +138,4 @@ Despite best efforts, quality issues do occur. When boxes arrive from India and 
 
 Whizzpack provides burst strength, ECT, and GSM test certificates with every production order, tested at our Rajkot factory using BIS-standard methods. Physical samples are available by air freight before production. To discuss specifications or request a quote, visit our [corrugated boxes page](/corrugated-boxes) or contact [contact@whizzpack.in](mailto:contact@whizzpack.in).
 
-For the complete sample process, see our [corrugated box sample guide](/blogs/corrugated-box-sample-from-india). For the import process end-to-end, see our [guide to importing corrugated boxes from India](/blogs/how-to-import-corrugated-boxes-from-india).
+For the complete sample process, see our [corrugated box sample guide](/blogs/corrugated-box-sample-from-india). For the import process end-to-end, see our [guide to importing corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).

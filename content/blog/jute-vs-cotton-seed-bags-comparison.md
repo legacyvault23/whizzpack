@@ -210,7 +210,7 @@ For cotton: OEKO-TEX Standard 100 (tests for harmful substances in the finished 
 
 ## Making the Decision
 
-For most seed companies and agricultural operations supplying the US or UK market, cotton is the right choice - primarily because of OEKO-TEX availability, better moisture management, and superior retail aesthetics. UK buyers can find market-specific guidance on certifications, port logistics, and customs in our [Cotton Bags for Seeds UK buyers guide](/blogs/cotton-seed-bags-uk-buyers-guide).
+For most seed companies and agricultural operations supplying the US or UK market, cotton is the right choice - primarily because of OEKO-TEX availability, better moisture management, and superior retail aesthetics. UK buyers can find market-specific guidance on certifications, port logistics, and customs in our [Cotton Bags for Seeds UK buyers guide](/blogs/importing-cotton-bags-seeds-uk-customs).
 
 Jute remains the right choice for high-volume, short-term commodity seed handling where load capacity and unit cost are the primary criteria, and where chemical treatment standards are less stringent.
 

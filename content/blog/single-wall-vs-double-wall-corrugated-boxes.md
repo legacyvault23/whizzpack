@@ -88,7 +88,7 @@ When you import corrugated boxes directly from an Indian factory, the specificat
 
 A capable manufacturer will ask for your product weight, dimensions, stacking plan, and destination, then recommend a construction and board grade with samples to verify before the production run. At Whizzpack we manufacture single wall, double wall, and triple wall corrugated boxes from 3-ply to 7-ply at our factory in Rajkot, Gujarat, and ship export orders to the US and UK with full documentation. We also produce [custom cotton bags for seeds](/cotton-seed-bags) from the same facility for buyers sourcing multiple packaging lines from a single Indian factory.
 
-If you are earlier in the process and still comparing sourcing options, our guides on [how to import corrugated boxes from India](/blogs/how-to-import-corrugated-boxes-from-india) and [why import packaging from India](/blogs/why-import-packaging-from-india) walk through the full process from specification to delivery.
+If you are earlier in the process and still comparing sourcing options, our guides on [how to import corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa) and [why import packaging from India](/blogs/packaging-supplier-india-moq-lead-times) walk through the full process from specification to delivery.
 
 ![Fully loaded container ship at sea showing the transit conditions export boxes endure](https://images.unsplash.com/photo-1605745341112-85968b19335b?w=900&auto=format&fit=crop&q=80)
 *Export transit is the single biggest factor that pushes a specification from single wall to double wall.*

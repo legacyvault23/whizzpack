@@ -133,4 +133,4 @@ For a combined shipment of corrugated boxes and cotton bags from the same Indian
 
 Whizzpack exports corrugated boxes and Cotton Bags for Seeds from our factory in Rajkot, Gujarat to US importers with a complete customs documentation package: commercial invoice, packing list, bill of lading, certificate of origin, and ECT/burst strength test certificates. To request a quote or discuss your specification, visit our [corrugated boxes page](/corrugated-boxes) or contact [contact@whizzpack.in](mailto:contact@whizzpack.in).
 
-For the complete India import process, see our [step-by-step guide to importing corrugated boxes from India](/blogs/how-to-import-corrugated-boxes-from-india).
+For the complete India import process, see our [step-by-step guide to importing corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).

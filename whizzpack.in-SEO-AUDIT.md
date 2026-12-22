@@ -165,9 +165,9 @@ None remaining after this audit session.
 | https://www.whizzpack.in/corrugated-boxes | Yes | 0.9 |
 | https://www.whizzpack.in/cotton-seed-bags | Yes | 0.9 |
 | https://www.whizzpack.in/blogs | **Now added** | 0.7 |
-| /blogs/why-import-packaging-from-india | **Now added** | 0.6 |
-| /blogs/how-to-import-corrugated-boxes-from-india | **Now added** | 0.6 |
-| /blogs/cotton-seed-bags-sourcing-guide-usa-uk | **Now added** | 0.6 |
+| /blogs/packaging-supplier-india-moq-lead-times | **Now added** | 0.6 |
+| /blogs/importing-corrugated-boxes-from-india-to-usa | **Now added** | 0.6 |
+| /blogs/sourcing-cotton-seed-bags-from-india | **Now added** | 0.6 |
 
 ---
 

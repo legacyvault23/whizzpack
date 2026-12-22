@@ -2,6 +2,7 @@
 title: "Custom Printed Corrugated Boxes from India: Complete Buyer's Guide for E-Commerce Brands"
 excerpt: "Planning to source custom printed corrugated boxes from India? This guide covers print methods, eco-certifications, MOQ considerations, and how to choose the right manufacturer for your e-commerce brand."
 date: "2026-08-13"
+updated: "2026-12-22"
 tags: ["corrugated boxes", "custom packaging", "e-commerce packaging", "India sourcing", "sustainable packaging"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
@@ -171,6 +172,41 @@ Here is a quick checklist for vetting a potential supplier:
 
 ---
 
+## What You Need to Prepare: Artwork Requirements
+
+
+Getting your logo onto a box requires artwork in the right format. Prepare these before you approach a manufacturer:
+
+
+![Custom-printed corrugated shipping box with brand logo showing flexographic print quality](https://images.pexels.com/photos/28316095/pexels-photo-28316095.jpeg?auto=compress&cs=tinysrgb&w=1200)
+**Vector artwork.** Your logo should be supplied as a vector file (AI, EPS, SVG, or vector PDF). Vector art scales to any size without losing sharpness. A photo or screenshot of your logo cannot be used directly for plate making.
+
+**Pantone (PMS) colour references.** Flexo printing works with specific ink colours. If brand colour accuracy matters to you, provide Pantone codes rather than approximate descriptions. If you only have RGB or HEX values, the factory can convert them, but confirm the match on a physical sample.
+
+**Print placement plan.** Decide which panels carry the logo and which carry handling marks, barcodes, or product information. A standard approach is the logo on the two large side panels, with shipping marks on the end panels.
+
+**Any compliance content.** Country of origin marking, recycling symbols, retailer-specific codes, and safety warnings should be finalised before plates are made, because plate changes after production mean new plate costs.
+
+A good manufacturer will send you a dieline (the flattened technical drawing of your box) with your artwork placed on it for approval before anything is manufactured. Review this carefully. What you approve on the dieline is what prints.
+
+![Forklift moving finished cartons through a production warehouse after printing](https://images.unsplash.com/photo-1616401784845-180882ba9ba8?w=900&auto=format&fit=crop&q=80)
+*Flexographic plates are a one-time setup. Once made, repeat orders print your branding identically every time.*
+
+## Common Mistakes to Avoid
+
+
+After years of producing custom printed boxes for export buyers, the same avoidable issues come up repeatedly:
+
+**Approving artwork without a dieline review.** Logos placed too close to fold lines get creased. Elements that cross panel edges misalign. Always review placement on the dieline, not just the flat logo.
+
+**Specifying too many colours for the job.** Every flexo colour is a separate plate and a separate press station. A two-colour design executed well looks better than a four-colour design that added cost without adding impact.
+
+**Ignoring the board colour.** Ink on brown kraft board looks different than ink on white board. Dark logos print well on kraft. Light or vibrant branding may need a white top liner. Ask for printed samples on the actual board you are ordering.
+
+**Forgetting the inside.** Printing the inside of the box is possible and increasingly popular for unboxing experiences, but it must be specified upfront because it affects the production process.
+
+**No repeat-order plan.** If you expect to reorder, tell the factory. They will store your plates and dieline, making repeat production faster and identical to the first run.
+
 ## Getting Started with Whizzpack
 
 Whizzpack is a Surat-based corrugated packaging exporter with experience shipping custom printed boxes to buyers in the UK, USA, Canada, and the EU. We work with e-commerce brands, food companies, subscription box operators, and retail chains.
@@ -184,4 +220,4 @@ Our standard offering:
 
 To discuss your requirements, visit [whizzpack.in/corrugated-boxes](https://www.whizzpack.in/corrugated-boxes) or explore our [blog for more sourcing guides](https://www.whizzpack.in/blogs).
 
-You may also be interested in our guide on [importing corrugated boxes from India](https://www.whizzpack.in/blogs/how-to-import-corrugated-boxes-from-india), or our comparison of [single wall vs double wall corrugated boxes](https://www.whizzpack.in/blogs/single-wall-vs-double-wall-corrugated-boxes).
+You may also be interested in our guide on [importing corrugated boxes from India](https://www.whizzpack.in/blogs/importing-corrugated-boxes-from-india-to-usa), or our comparison of [single wall vs double wall corrugated boxes](https://www.whizzpack.in/blogs/single-wall-vs-double-wall-corrugated-boxes).

@@ -5,14 +5,9 @@ import Link from 'next/link';
 import { getAllPosts } from '../../lib/posts';
 
 const AUTHOR_POSTS = [
-  'why-import-packaging-from-india',
-  'how-to-import-corrugated-boxes-from-india',
-  'cotton-seed-bags-sourcing-guide-usa-uk',
   'eco-friendly-packaging-from-india',
   'pizza-boxes-from-india-sourcing-guide',
   'single-wall-vs-double-wall-corrugated-boxes',
-  'custom-printed-boxes-with-logo-buyers-guide',
-  'cardboard-shipping-boxes-bulk-guide',
   'drawstring-cotton-seed-bags-guide',
   'sourcing-cotton-seed-bags-from-india',
   'bulk-cotton-seed-bags-commercial-farms',

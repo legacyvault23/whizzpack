@@ -124,7 +124,7 @@ If you need branded corrugated boxes with multi-colour printing, the flute and l
 
 For unprinted or one-colour printed export boxes, liner colour and surface quality don't matter. For retail-ready branded corrugated packaging, specify white-top liner and B-flute if print quality is a priority.
 
-See our guide on [custom printed corrugated boxes with logo](/blogs/custom-printed-boxes-with-logo-buyers-guide) for full detail on print specifications.
+See our guide on [custom printed corrugated boxes with logo](/blogs/custom-printed-corrugated-boxes-ecommerce-guide) for full detail on print specifications.
 
 ---
 
@@ -174,6 +174,6 @@ Each number represents the GSM of one paper layer, listed outer liner, medium, i
 
 India produces corrugated boxes to international quality standards, with manufacturing concentrated in Gujarat (Ahmedabad, Surat), Maharashtra (Mumbai, Pune), and the Delhi NCR region. Factory-direct supply from Indian manufacturers typically offers 30–50% cost savings versus buying domestically in the USA or UK, even after freight costs.
 
-For a complete walkthrough of the import process  -  documentation, lead times, quality checks, and supplier evaluation  -  see our guide on [how to import corrugated boxes from India](/blogs/how-to-import-corrugated-boxes-from-india).
+For a complete walkthrough of the import process  -  documentation, lead times, quality checks, and supplier evaluation  -  see our guide on [how to import corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).
 
 Whizzpack manufactures corrugated boxes in India in all grades and sizes for export to the USA, UK, and Europe. We also supply [custom cotton bags for seeds](/cotton-seed-bags) for buyers sourcing packaging and seed storage products from a single Indian factory. For detailed specification guides by box type, see our pages on [RSC corrugated boxes](/corrugated-boxes/rsc-boxes), [double wall corrugated boxes](/corrugated-boxes/double-wall), and [custom printed corrugated boxes](/corrugated-boxes/custom-printed). Contact us at [contact@whizzpack.in](mailto:contact@whizzpack.in) or visit our [corrugated boxes page](/corrugated-boxes) to request a quote.

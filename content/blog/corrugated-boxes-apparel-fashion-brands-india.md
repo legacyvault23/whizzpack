@@ -62,7 +62,7 @@ Fashion brands have higher print quality expectations than most corrugated buyer
 
 **Interior print** - Printing the inside of a mailer box is available from most Indian suppliers. Brand messaging, a repeating pattern, a solid colour interior, or a thank-you note printed directly into the box is a differentiator at modest cost per unit compared to inserting a separate printed card.
 
-For a complete breakdown of print specifications and what to include in a print brief, our [custom-printed boxes buyer's guide](/blogs/custom-printed-boxes-with-logo-buyers-guide) covers file preparation, colour profiles, and the sample approval workflow.
+For a complete breakdown of print specifications and what to include in a print brief, our [custom-printed boxes buyer's guide](/blogs/custom-printed-corrugated-boxes-ecommerce-guide) covers file preparation, colour profiles, and the sample approval workflow.
 
 ---
 

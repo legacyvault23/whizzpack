@@ -74,7 +74,7 @@ The corrugated outer carton is a brand asset in the candle and fragrance categor
 
 At Whizzpack, we offer flexographic printing in 1 to 4 Pantone-matched colours as standard. Water-based inks are used throughout, maintaining recyclability and meeting food-adjacent safety standards. For premium retail finishes, litho-lamination applies a printed paper layer to the outer face of the corrugated board, achieving print quality comparable to folding carton.
 
-Brand elements commonly printed on candle secondary packaging include the logo, brand colour, fragrance name, collection identity, barcode, and retailer-specific compliance information. Regulatory requirements for product labelling - country of origin, importer details - are also printed directly on the outer carton in most retail programmes. A full guide to the custom printing process is in our [custom printed boxes buyer's guide](/blogs/custom-printed-boxes-with-logo-buyers-guide).
+Brand elements commonly printed on candle secondary packaging include the logo, brand colour, fragrance name, collection identity, barcode, and retailer-specific compliance information. Regulatory requirements for product labelling - country of origin, importer details - are also printed directly on the outer carton in most retail programmes. A full guide to the custom printing process is in our [custom printed boxes buyer's guide](/blogs/custom-printed-corrugated-boxes-ecommerce-guide).
 
 ## Eco-Friendly Credentials for Candle and Fragrance Brands
 
@@ -98,7 +98,7 @@ For candle and fragrance brands that have reached the volume where direct import
 
 **Production.** Standard production for a full container runs 18 to 28 working days from approved sample. Orders involving litho-lamination require an additional 5 to 7 working days.
 
-**Freight.** Ocean freight from Mundra Port to US East Coast runs 20 to 28 days. UK ports (Felixstowe, Southampton) run 20 to 25 days. Export documentation is prepared by our team. A complete walkthrough of the import process is in our guide on [how to import corrugated boxes from India](/blogs/how-to-import-corrugated-boxes-from-india).
+**Freight.** Ocean freight from Mundra Port to US East Coast runs 20 to 28 days. UK ports (Felixstowe, Southampton) run 20 to 25 days. Export documentation is prepared by our team. A complete walkthrough of the import process is in our guide on [how to import corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).
 
 **Ongoing supply.** After the first successful container, most candle brands establish a rolling order schedule. With seasonal peaks in the fragrance category - Christmas, Mother's Day, Valentine's Day - forward planning 12 to 16 weeks ahead for seasonal carton orders is standard practice.
 

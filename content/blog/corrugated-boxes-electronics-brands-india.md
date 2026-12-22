@@ -76,7 +76,7 @@ Electronics brands typically have higher print quality expectations than most co
 
 **Interior print** - Printing the inside of a mailer box is available from most Indian suppliers. A brand colour, repeating pattern, or printed message on the interior of an electronics unboxing box is a visible differentiator that costs little per unit relative to its brand impact.
 
-For a complete specification guide covering file preparation, colour profiles, and the sample approval workflow, our [custom-printed boxes buyer's guide](/blogs/custom-printed-boxes-with-logo-buyers-guide) covers everything a brand needs before sending a print brief to an Indian manufacturer.
+For a complete specification guide covering file preparation, colour profiles, and the sample approval workflow, our [custom-printed boxes buyer's guide](/blogs/custom-printed-corrugated-boxes-ecommerce-guide) covers everything a brand needs before sending a print brief to an Indian manufacturer.
 
 ---
 

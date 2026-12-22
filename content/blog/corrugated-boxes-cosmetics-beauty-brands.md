@@ -117,7 +117,7 @@ India has a large corrugated packaging manufacturing sector with strong export c
 
 Typical lead times for custom orders from India: 25-35 working days for production after artwork approval, plus 18-25 days sea freight to UK or EU ports.
 
-For a comprehensive guide to the import process, including documentation, incoterms, and customs duty, see [how to import corrugated boxes from India](/blogs/how-to-import-corrugated-boxes-from-india).
+For a comprehensive guide to the import process, including documentation, incoterms, and customs duty, see [how to import corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).
 
 ## What to Look For in a Cosmetics Packaging Supplier
 

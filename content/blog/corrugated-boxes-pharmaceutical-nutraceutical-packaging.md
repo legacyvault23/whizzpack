@@ -86,7 +86,7 @@ Brand consistency is non-negotiable in the supplement category. Regulatory requi
 
 At Whizzpack, we offer flexographic printing in 1 to 4 Pantone-matched colours as standard, with litho-laminated options for premium retail finishes. Water-based inks are used across all print formats, maintaining recyclability and meeting food-adjacent safety standards.
 
-For supplement brands that need to update labelling - regulatory updates, reformulations, new market launches - our tooling system allows die-line modifications without full retooling costs on established SKUs. A detailed breakdown of the custom printing process is in our [custom printed boxes buyer's guide](/blogs/custom-printed-boxes-with-logo-buyers-guide).
+For supplement brands that need to update labelling - regulatory updates, reformulations, new market launches - our tooling system allows die-line modifications without full retooling costs on established SKUs. A detailed breakdown of the custom printing process is in our [custom printed boxes buyer's guide](/blogs/custom-printed-corrugated-boxes-ecommerce-guide).
 
 ![Eco-friendly corrugated box with recycle symbol - sustainable pharmaceutical secondary packaging](https://images.pexels.com/photos/10418013/pexels-photo-10418013.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
@@ -112,7 +112,7 @@ For supplement brands that have reached a volume where direct import from a corr
 
 **Production order.** Standard production for a full container of corrugated boxes runs 18 to 28 working days from approved sample, depending on complexity and print specification.
 
-**Freight and clearance.** Ocean freight from Mundra or JNPT (Mumbai) to US East Coast ports averages 20 to 28 days. West Coast ports are similar. UK ports (Felixstowe, Southampton) run 20 to 25 days. Customs documentation - commercial invoice, packing list, bill of lading, certificate of origin - is prepared by our export team. A full walkthrough of the import process is in our guide on [how to import corrugated boxes from India](/blogs/how-to-import-corrugated-boxes-from-india).
+**Freight and clearance.** Ocean freight from Mundra or JNPT (Mumbai) to US East Coast ports averages 20 to 28 days. West Coast ports are similar. UK ports (Felixstowe, Southampton) run 20 to 25 days. Customs documentation - commercial invoice, packing list, bill of lading, certificate of origin - is prepared by our export team. A full walkthrough of the import process is in our guide on [how to import corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).
 
 **Ongoing supply.** After the first successful container, most supplement brands set up a rolling order cycle - typically one container every 4 to 8 weeks depending on consumption rate. The economics improve as volume grows and freight rates are optimised per container.
 

@@ -1,6 +1,7 @@
 ---
 title: "Packaging Supplier in India: MOQ, Lead Times, and Factory-Direct Buying"
 date: "2026-10-02"
+updated: "2026-12-22"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["packaging supplier India", "India packaging MOQ", "packaging from India USA UK", "factory direct packaging India", "India packaging lead times"]
@@ -134,4 +135,35 @@ Whizzpack manufactures corrugated boxes and cotton bags for seeds at our factory
 
 To discuss MOQ, lead time, and specifications for your product range, visit our [corrugated boxes page](/corrugated-boxes) or [cotton bags for seeds page](/cotton-seed-bags), or contact [contact@whizzpack.in](mailto:contact@whizzpack.in).
 
-For the full import process, see our [step-by-step guide to importing corrugated boxes from India](/blogs/how-to-import-corrugated-boxes-from-india).
+For the full import process, see our [step-by-step guide to importing corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).
+
+## Common Mistakes to Avoid
+
+
+**Leaving specifications vague**: General orders produce inconsistent results. Document dimensions, tolerances, board grade, flute type, print colours, and finish in writing before production starts. For cotton bags, specify GSM, weave type, closure style, and certifications required.
+
+**Skipping sample approval**: Always get a physical sample approved in writing before releasing a production order. This step protects both parties and eliminates the most common source of disputes.
+
+**Skipping third-party inspection**: For any significant order, hiring a local inspection agency in India - SGS, Bureau Veritas, Intertek - to check goods at the factory before loading is money well spent. This catches problems before they travel 10,000 miles.
+
+**Choosing on price alone**: The cheapest quote rarely produces the best outcome. Factor in communication quality, sample turnaround speed, test documentation availability, and export experience when evaluating suppliers.
+
+**No buffer in your inventory planning**: Shipping schedules shift. Container availability varies. Port congestion is unpredictable. Build a 2 to 4 week buffer into your lead time planning, especially around Indian public holidays (Diwali) and peak Q4 shipping periods.
+
+**Not confirming Incoterms in writing**: Indian manufacturers default to different Incoterms depending on their experience. Confirm whether the quoted price is FOB (you arrange freight), CIF (supplier arranges freight to destination port), or DDP (fully landed). Each has a different risk and cost allocation.
+
+**Ordering without a clear repeat plan**: The setup cost for a new specification - tooling, die cutting, plate production for printing - amortises across multiple orders. Importers who know they will repeat an order regularly get more supplier attention and better economics than one-time buyers.
+
+## Getting Started: The Low-Risk First Step
+
+
+The lowest-risk way to validate an Indian packaging supplier is a sample order. Most established exporters will produce samples in your specification and air-ship them within a week, with no obligation attached to the production order.
+
+A sample run lets you verify:
+- Board quality and burst strength under your hands, not a data sheet
+- Print colour accuracy against your Pantone references
+- Dimensional accuracy against your specification
+- Packaging and transit quality (the sample box itself is shipped by air - if it survives that handling, sea freight is typically kinder)
+
+For buyers in the UK, our [guide to importing corrugated boxes to the UK](/blogs/corrugated-boxes-india-for-uk-businesses) covers UK port logistics, customs duties, and EPR compliance in detail. For buyers already comfortable with the decision and ready to structure a quote request, our [corrugated box quote guide](/blogs/corrugated-box-quote-india-what-to-know) explains exactly what specification inputs to prepare.
+

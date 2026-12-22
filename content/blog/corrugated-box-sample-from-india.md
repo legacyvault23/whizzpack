@@ -149,4 +149,4 @@ If a factory is slow to respond, cannot provide test data, or sends a sample tha
 
 Whizzpack produces corrugated box samples from our factory in Rajkot, Gujarat for importers in the US and UK. We send physical samples by air freight with ECT and burst strength test certificates, and a dimensioned flat-cut drawing. Production lead time is 18 to 25 working days from sample approval. To request a sample, visit our [corrugated boxes page](/corrugated-boxes) or contact us at [contact@whizzpack.in](mailto:contact@whizzpack.in) with your dimensions, board specification, and destination.
 
-For the complete import process from sample to container delivery, see our [guide to importing corrugated boxes from India](/blogs/how-to-import-corrugated-boxes-from-india).
+For the complete import process from sample to container delivery, see our [guide to importing corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).

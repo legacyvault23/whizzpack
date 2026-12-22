@@ -1,6 +1,7 @@
 ﻿---
 title: "GOTS vs OEKO-TEX for Cotton Seed Bags: Which Certification You Actually Need"
 date: "2026-08-30"
+updated: "2026-12-22"
 excerpt: "GOTS certifies the entire organic supply chain from farm to finished bag. OEKO-TEX Standard 100 certifies the finished bag is free from harmful substances. Most retail seed brands need OEKO-TEX - not GOTS. Here is how to tell which applies to your product and what to ask your supplier."
 tags: ["GOTS cotton bags seeds", "OEKO-TEX cotton bags seeds", "organic cotton bag certification UK USA", "GOTS seed packaging India", "OEKO-TEX seed packaging", "certified cotton bags seeds"]
 author: "Jash B."
@@ -157,6 +158,34 @@ If your primary concern is organic provenance and supply chain integrity: specif
 If your primary concern is consumer safety and harmful substance limits: specify OEKO-TEX Standard 100.
 
 If you need to satisfy an organic certification body's packaging requirements: check with your certifier which standard they recognise before specifying either one.
+
+## OEKO-TEX Product Classes: Which One Applies?
+
+
+OEKO-TEX Standard 100 divides products into four classes based on intended use:
+
+| Class | Description | Relevant for |
+|-------|-------------|-------------|
+| Class I | Products for babies and toddlers | Not typical for seed bags |
+| **Class II** | **Products with direct skin contact** | **Most retail seed bags - customers handle the bag directly** |
+| Class III | Products without direct skin contact | Inner linings, bulk seed bags not handled by consumers |
+| Class IV | Decoration materials | Not applicable to seed bags |
+
+Most retail-facing cotton seed bags should be certified to **OEKO-TEX Standard 100 Class II**. When requesting a sample or quote from an Indian manufacturer, specify "OEKO-TEX Standard 100 Class II certified" rather than just "OEKO-TEX certified" - the class matters for the certification document you receive.
+
+## Verifying a Supplier's OEKO-TEX Certificate
+
+
+OEKO-TEX certificates are publicly verifiable at [oeko-tex.com/en/apply-here/certificate-database](https://www.oeko-tex.com). Every valid certificate has a unique number. Enter the certificate number on the OEKO-TEX website to confirm:
+
+- The certificate is current (not expired)
+- The company named on the certificate matches your supplier
+- The certified product categories include cotton bags or comparable textile bags
+- The product class is Class II (or higher)
+
+Do not accept a certificate that does not match on any of these checks. A certificate from a different company, or one that only covers yarn or fabric (not finished bags), does not make your finished bags OEKO-TEX compliant.
+
+Also verify that the certificate covers the production facility where your bags will actually be made. Some Indian trading companies present certificates from a facility they buy from, while actually sourcing from a different manufacturer. A factory-direct supplier's certificate names their own facility.
 
 ## Frequently Asked Questions
 

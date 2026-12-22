@@ -1,6 +1,7 @@
 ---
 title: "Corrugated Boxes from India for UK Businesses: What to Specify, What to Expect"
 date: "2026-11-13"
+updated: "2026-12-22"
 author: "Jash B."
 authorBio: "Jash leads export sales at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for UK and US food and retail brands."
 tags:
@@ -124,14 +125,6 @@ Repeat orders with confirmed specification and artwork typically run 6-9 weeks f
 
 ---
 
-## UK Import Duty and Customs
-
-Corrugated boxes from India import into the UK under commodity code **4819.10.10** at a **0% UK MFN duty rate**. No anti-dumping duties apply to India. UK VAT at 20% applies at import and is fully reclaimable by VAT-registered businesses via the C79 certificate.
-
-For detailed UK customs procedures, commodity code confirmation, and UK EPR obligations, see our [complete UK import guide for corrugated boxes](/blogs/corrugated-boxes-uk-import-guide).
-
----
-
 ## Requesting Samples
 
 For UK buyers placing a first order from India, samples are essential. The sample process from an established Indian manufacturer:
@@ -160,6 +153,59 @@ Ask your Indian manufacturer for their FSC licence number. Verify it at [info.fs
 
 ---
 
+## UK Commodity Code for Corrugated Boxes
+
+
+Corrugated cardboard boxes imported from India enter the UK under **commodity code 4819.10.10** (cartons, boxes and cases of corrugated paper or paperboard) in the UK Global Trade Tariff. This is the code your customs broker will use on the import declaration.
+
+The current **UK MFN import duty rate** for corrugated cardboard boxes (4819.10.10) is **0%**. No anti-dumping duties, safeguard measures, or preferential tariff complications apply to corrugated packaging from India at the time of writing. UK VAT at 20% applies at the point of import and is reclaimable by VAT-registered businesses in the standard way.
+
+**Confirming the current rate:** Use the [UK Trade Tariff tool](https://www.trade-tariff.service.gov.uk) and enter commodity code 4819.10.10 to confirm the current rate before placing an order. Duty rates can change with UK Global Tariff reviews.
+
+## How UK Customs Entry Works (HMRC Process)
+
+
+UK import declarations are submitted through HMRC's Customs Declaration Service (CDS). Most UK importers use a customs broker or freight forwarder who handles CDS submissions as part of their service. The process for a corrugated box shipment from India:
+
+1. The Indian exporter provides the commercial invoice, packing list, bill of lading, and certificate of origin (Form A or equivalent, if any preferential rate applied - at 0% MFN there is no preferential benefit to claim, but the certificate of origin establishes the country of origin for statistical and any future duty purposes).
+2. Your customs broker submits an import declaration on CDS declaring: commodity code 4819.10.10, customs value (invoice value + freight + insurance at CIF arrival port), country of origin (India), and import VAT.
+3. HMRC issues a C88 import entry acceptance. Goods are released on a risk-based basis - most paper and board shipments are not physically inspected.
+4. Import VAT appears on your C79 certificate, which supports the VAT reclaim on your quarterly return.
+
+**Documents to request from your Indian supplier:** commercial invoice (stating unit price, total value, currency), packing list (carton count, gross weight, net weight), bill of lading (original or telex release), and a packing specification confirming board grade and recycled content (required for UK EPR reporting).
+
+![Stacked corrugated boxes in a warehouse ready for export to UK importers](https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=900&auto=format&fit=crop&q=80)
+*Factory-direct corrugated boxes from India allow UK importers to control specification and reduce per-unit costs at volume.*
+
+## UK Port Logistics: What to Know
+
+
+Three UK ports handle most corrugated box container traffic from India:
+
+**Felixstowe (GBFXT)** is the UK's busiest container port and the default destination for most shipments from Mundra and JNPT. Direct vessel services from Mundra to Felixstowe run on weekly schedules with transit times of 18 to 22 days. From Felixstowe, road haulage connects efficiently to the Midlands, London, and the North.
+
+**Southampton (GBSOU)** is an alternative for buyers in the South of England or those needing competitive berth availability. Transit times from Mundra are similar to Felixstowe.
+
+**London Gateway (GBLGP)** is the DP World terminal east of London. It connects well for buyers distributing into Greater London and the Home Counties, and its Inland Rail Terminal links to major distribution hubs.
+
+For most UK buyers, Felixstowe is the default unless there is a specific geographic or forwarder reason to use an alternative.
+
+**Incoterms for first orders:** FOB (Free on Board) at Mundra is the most common starting point. Your UK freight forwarder handles the ocean freight booking, UK customs clearance, and inland delivery. A UK customs broker familiar with paper and board imports will handle the entry efficiently.
+
+## UK Packaging Waste Regulations and EPR
+
+
+The UK Packaging Extended Producer Responsibility (EPR) scheme requires businesses that place packaging on the UK market to register as a packaging producer if they meet certain thresholds. The scheme calculates an obligation fee based on the weight and type of packaging material placed on the market.
+
+Corrugated cardboard is classified as a recyclable material with an established end-of-life recovery infrastructure. Boxes sourced from India are treated the same as domestically produced boxes under EPR - what matters is the material and its recyclability, not where it was manufactured.
+
+To support EPR reporting, ask your Indian supplier for:
+- Recycled content percentage in the board specification
+- Material composition data sheet (liner GSM, fluting GSM, virgin vs recycled fibre)
+- FSC or PEFC chain-of-custody documentation (where applicable)
+
+A manufacturer who has supplied UK buyers before will have these documents prepared. They are standard export documentation for compliance-focused markets. UK buyers sourcing corrugated secondary packaging for snack food or ambient FMCG retail brands will find the full checklist of FSC, recycled content, and EPR documentation requirements covered in our [guide to corrugated boxes for snack food brands](/blogs/corrugated-boxes-snack-food-brands-india).
+
 ## Common First-Order Questions from UK Buyers
 
 **Do Indian boxes meet UK retailer compliance requirements?**
@@ -172,7 +218,7 @@ Yes, if you specify the correct box dimensions to fit the 1200 x 1000mm UK palle
 
 **Can I mix corrugated boxes and cotton bags in one shipment from India?**
 
-Yes. Whizzpack manufactures both corrugated boxes and cotton seed bags at our Rajkot facility. UK buyers sourcing both products can combine them in a single FCL container shipment, reducing per-unit freight cost. See our [cotton bags from India guide](/blogs/cotton-seed-bags-wholesale-supplier-india) for specifications.
+Yes. Whizzpack manufactures both corrugated boxes and cotton seed bags at our Rajkot facility. UK buyers sourcing both products can combine them in a single FCL container shipment, reducing per-unit freight cost. See our [cotton bags from India guide](/blogs/sourcing-cotton-seed-bags-from-india) for specifications.
 
 **What is the minimum order quantity for UK buyers?**
 

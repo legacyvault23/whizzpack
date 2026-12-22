@@ -134,7 +134,7 @@ We handle custom specifications including printed and unprinted boxes, B-flute a
 
 If you are evaluating Indian suppliers for pizza box imports, we are happy to provide samples, share our export documentation, and discuss your volume and timeline. Visit our [pizza boxes page](/pizza-boxes) to see the full range of formats, sizes, grease-resistant liner options, and custom print specifications we offer, or reach us through the [contact form](/pizza-boxes#contact) to request a sample.
 
-For broader box sourcing beyond pizza, see our guides on [cardboard shipping boxes in bulk](/blogs/cardboard-shipping-boxes-bulk-guide) and [custom printed boxes with your logo](/blogs/custom-printed-boxes-with-logo-buyers-guide).
+For broader box sourcing beyond pizza, see our guides on [cardboard shipping boxes in bulk](/blogs/bulk-corrugated-boxes-usa-supplier-india) and [custom printed boxes with your logo](/blogs/custom-printed-corrugated-boxes-ecommerce-guide).
 
 ---
 

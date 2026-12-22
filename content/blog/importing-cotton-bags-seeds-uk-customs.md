@@ -1,8 +1,9 @@
 ﻿---
 title: "Importing Cotton Bags for Seeds to the UK: Commodity Codes, Duty Rates and Customs Process"
 date: "2026-08-30"
-excerpt: "UK seed brands importing cotton bags from India face a straightforward customs process once you know the commodity code, the applicable duty rate under DCTS, and what documents your supplier must provide. This guide covers the complete UK customs process."
-tags: ["importing cotton bags seeds UK", "UK customs cotton bags India", "cotton bag import duty UK", "UK commodity code cotton bags seeds", "DCTS cotton bags UK import", "UK seed packaging import India"]
+updated: "2026-12-22"
+excerpt: "UK seed brands importing cotton bags from India face a straightforward customs process once you know the commodity code, the 0% duty rate under the UK-India trade agreement, and what documents your supplier must provide. This guide covers the complete UK customs process."
+tags: ["importing cotton bags seeds UK", "UK customs cotton bags India", "cotton bag import duty UK", "UK commodity code cotton bags seeds", "UK India trade agreement cotton bags duty", "UK seed packaging import India"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 ogImage: "https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=1200&q=80&auto=format&fit=crop"
@@ -31,24 +32,19 @@ If you are importing cotton bags combined with other packaging materials in the 
 
 ---
 
-## UK Import Duty and the Developing Countries Trading Scheme (DCTS)
+## UK Import Duty: 0% for India Under the UK-India Trade Agreement
 
-Under the UK Global Tariff, the standard (MFN) duty rate for cotton bags classified under 6305 20 00 is approximately 9.6%. However, India qualifies for preferential tariff treatment under the UK's Developing Countries Trading Scheme (DCTS), which replaced the UK's Generalised Scheme of Preferences after Brexit.
+The full UK commodity code for woven cotton packing bags is **6305 20 00 90** (knitted cotton bags use 6305 20 00 10). Under the UK Global Tariff, the standard rate on this code is **6%**, and that is what cotton bags from China pay.
 
-Under the DCTS Enhanced Preferences framework, which India benefits from, the duty rate for most textile goods including cotton bags is significantly reduced compared to the MFN rate. For many textile categories, DCTS brings the rate to 0%.
+Since the UK-India Comprehensive Economic and Trade Agreement came into force on **15 July 2026**, cotton bags of Indian origin enter the UK at **0%**, as listed for India on the UK Trade Tariff. Before July 2026, Indian goods used the Developing Countries Trading Scheme (DCTS) Standard Preferences, which on this code meant 4.8%, so the agreement removed the last of the duty.
 
-**How to access the DCTS preferential rate:**
+**How to claim the 0% rate:**
 
-Your supplier in India must provide a certificate of origin confirming the goods qualify under DCTS. The standard origin document for UK DCTS is a GSP certificate of origin (Form A) or, for shipments from established exporters, a Registered Exporter (REX) statement of origin on the commercial invoice.
+- The bags must meet the agreement's rules of origin. Cotton bags cut and sewn in India from Indian fabric qualify; ask your supplier to confirm where the fabric is woven.
+- Your supplier provides an origin declaration in the form the agreement requires, and your customs broker enters the UK-India preference on the import declaration.
+- Without valid proof of origin, HMRC charges the standard 6%.
 
-Your customs broker will enter the DCTS preference code on the import declaration to claim the preferential rate. Without the correct origin document from your supplier, you will be charged the full MFN duty rate.
-
-**Practical note:** Duty rates and DCTS coverage are subject to change. Always verify the current applicable rate using the UK Government's Trade Tariff tool at trade-tariff.service.gov.uk before placing an order, and confirm the DCTS status with your customs broker at the time of import.
-
-![Container ship laden with colourful shipping containers arriving at a major UK port, representing the sea freight route from India for cotton bags](https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=1200&q=80&auto=format&fit=crop)
-*Sea freight from Indian ports (Mundra, JNPT, Hazira) to UK ports (Felixstowe, Southampton) takes approximately 22 to 28 days. Most UK-bound shipments route through Felixstowe, the UK's largest container port.*
-
----
+**Practical note:** Check the current rate for your exact code on the UK Trade Tariff (trade-tariff.service.gov.uk) before ordering, and confirm the origin paperwork format with your broker on your first shipment.
 
 ## EORI Number: Your UK Import Identity
 
@@ -76,8 +72,8 @@ Itemised list of what is in each carton or pallet: dimensions, gross weight, net
 **Bill of lading (sea freight) or air waybill**
 Issued by the shipping line or air freight carrier. Confirms the goods were received for shipment and is a title document for the cargo.
 
-**Certificate of origin (Form A or REX statement)**
-Required to claim DCTS preferential duty. Form A is issued by the Indian Export Promotion Council or Chamber of Commerce; a REX statement is a self-declaration by an Indian exporter registered in the REX system. Your supplier should know which they hold.
+**Proof of origin**
+Required to claim the 0% UK-India preference. Your supplier issues the origin declaration required by the UK-India trade agreement; your broker will confirm the exact format.
 
 **Packing declaration / composition certificate**
 Confirms the fibre content of the bags (100% cotton) and any finishing treatments. Required if you are making claims about certification (OEKO-TEX, GOTS) at customs.
@@ -97,7 +93,7 @@ UK customs clearance is managed through the UK Customs Declaration Service (CDS)
 
 2. You appoint a licensed customs broker (also called a freight forwarder with customs clearance capability) to represent you at UK customs. Most freight forwarders offer customs clearance as part of their service. Expect to brief them with the document set above.
 
-3. Your broker submits an import declaration to CDS, classifying the goods under the correct commodity code, declaring the customs value, and claiming the DCTS preferential duty rate if applicable.
+3. Your broker submits an import declaration to CDS, classifying the goods under the correct commodity code, declaring the customs value, and claiming the UK-India preferential rate.
 
 4. Customs either accepts the declaration immediately (most routine commercial imports clear without examination) or selects the goods for documentary examination or physical inspection. Physical examinations are relatively uncommon for straightforward textile imports with complete documentation.
 
@@ -157,11 +153,39 @@ Broker costs are typically a few hundred pounds per declaration - a small fracti
 
 ---
 
+## Lead Times for UK Buyers
+
+
+A typical first order timeline from inquiry to UK warehouse:
+
+- Specification discussion and sample request: 5-7 working days
+- Sample production: 5-10 working days (longer for GOTS-certified samples)
+- Air freight of sample to UK: 5-7 working days
+- Sample review and specification sign-off: your internal time
+- Production of full order: 20-30 working days
+- Sea freight Mundra to Felixstowe: 18-22 days
+- UK customs clearance and inland delivery: 2-5 working days
+
+Allow 12-14 weeks for a first order. Eco-certified materials (GOTS, OCS) may add 5-8 days to production, as the manufacturer may need to pre-order certified inputs. For a full stage-by-stage breakdown of the import timeline covering both corrugated boxes and cotton bags, our [India packaging lead times guide](/blogs/india-packaging-lead-times-shipping-guide) details realistic figures for each step from enquiry through warehouse delivery.
+
+Repeat orders, once specification is fixed, typically run 8-10 weeks from purchase order to delivery.
+
+## Questions to Ask Before Ordering
+
+
+1. Do you hold a current GOTS or OCS certificate? Can you share the certificate number for verification?
+2. Is your OEKO-TEX Standard 100 certification current, and which product categories does it cover?
+3. What fabric weights and weave types do you manufacture in-house?
+4. Can you produce a physical sample before the full production run?
+5. What is your minimum order quantity per specification?
+6. What documentation comes with each shipment (material data sheet, packing list, certificate of origin)?
+7. Have you exported cotton bags to UK buyers before?
+
 ## Checklist: What to Confirm Before Your First UK Import
 
 - UK EORI number registered with HMRC
-- UK commodity code confirmed for your specific product (6305 20 00 for cotton bags)
-- Current DCTS duty rate verified on the UK Trade Tariff tool
+- UK commodity code confirmed for your specific product (6305 20 00 90 for woven cotton bags)
+- Current UK-India preferential rate verified on the UK Trade Tariff tool
 - Customs broker appointed with India textile import experience
 - Supplier confirmed to provide: commercial invoice, packing list, bill of lading, Form A or REX statement of origin, and any certification documents
 - Sea freight transit time factored into your delivery planning (22 to 28 days from Gujarat ports to Felixstowe)

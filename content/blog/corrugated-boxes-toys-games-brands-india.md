@@ -70,7 +70,7 @@ Toy retail packaging is one of the most print-intensive categories in corrugated
 
 **Spot colours** matter in toy packaging more than in most categories. Brand colours for major toy IP (licensed character products, franchise games) are often specified as Pantone references and must match across production runs and between carton and inner packaging. Confirm with your manufacturer that they can hold tight colour tolerances on spot colours across runs.
 
-**Finish options:** Water-based varnish over print provides a degree of scuff resistance and a subtle sheen. Matt laminate is used for premium toy and collector item packaging. Gloss laminate is common for character-branded toys. Note that laminate finishes affect recyclability - if your retail buyer requires "fully recyclable" packaging, specify water-based varnish or no coating. For a full guide to custom print options and what to specify, see our [custom printed boxes buyer's guide](/blogs/custom-printed-boxes-with-logo-buyers-guide).
+**Finish options:** Water-based varnish over print provides a degree of scuff resistance and a subtle sheen. Matt laminate is used for premium toy and collector item packaging. Gloss laminate is common for character-branded toys. Note that laminate finishes affect recyclability - if your retail buyer requires "fully recyclable" packaging, specify water-based varnish or no coating. For a full guide to custom print options and what to specify, see our [custom printed boxes buyer's guide](/blogs/custom-printed-corrugated-boxes-ecommerce-guide).
 
 ![Two young children sitting together on the floor playing with colorful wooden stacking blocks](https://images.pexels.com/photos/3661452/pexels-photo-3661452.jpeg?auto=compress&cs=tinysrgb&w=1200)
 

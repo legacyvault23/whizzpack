@@ -2,6 +2,7 @@
 title: "Heavy-Duty Corrugated Boxes from India: Double Wall, Triple Wall and What to Specify"
 excerpt: "Not every shipment fits in a standard single-wall box. If you are sourcing heavy-duty corrugated boxes from India, this guide covers double-wall and triple-wall construction, burst strength ratings, ECT values, and exactly what to specify to an Indian manufacturer for industrial and export applications."
 date: "2026-07-28"
+updated: "2026-12-22"
 tags: ["heavy duty corrugated boxes", "triple wall boxes", "export packaging", "industrial boxes", "corrugated boxes India"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
@@ -138,7 +139,7 @@ Heavy-duty corrugated boxes used for export frequently carry:
 
 Flexo printing in one to two colours is standard and cost-effective at scale. For branded heavy-duty packaging, colour printing is achievable but adds cost; many exporters opt for printed labels or stencilled text for the cost-sensitive industrial packaging category.
 
-See our guide on [custom printed corrugated boxes](/blogs/custom-printed-boxes-with-logo-buyers-guide) for full detail on print specifications and options.
+See our guide on [custom printed corrugated boxes](/blogs/custom-printed-corrugated-boxes-ecommerce-guide) for full detail on print specifications and options.
 
 ---
 
@@ -158,6 +159,38 @@ India is a cost-effective source for heavy-duty corrugated boxes, with manufactu
 *Burst strength testing is a standard quality check for every production batch of heavy-duty corrugated board*
 
 ---
+
+## Double Wall Flute Combinations from Indian Manufacturers
+
+
+The flute combination determines the performance characteristics of double wall board. Indian manufacturers produce four main double wall configurations:
+
+**BC double wall (most common for export):** B flute (3mm) as the inner layer, C flute (4mm) as the outer layer. Combined thickness approximately 7mm. BC double wall provides good compression strength from the C outer layer and better puncture resistance and print surface from the B inner layer. This is the workhorse of India's heavy-duty export packaging - most double wall boxes ordered by US and UK buyers are BC specification.
+
+**CC double wall:** Two C flute layers. Provides maximum cushioning and top-to-bottom compression strength. Used for fragile goods or products where shock absorption is the primary requirement. Slightly less stiff than BC, which limits print quality on the outer surface.
+
+**BB double wall:** Two B flute layers. Very stiff, good puncture resistance, but less cushioning than BC or CC. Used when panel rigidity and print quality are priorities over cushioning - common for display packaging or retail-ready heavy goods.
+
+**AA double wall:** Two A flute layers (5mm each). Maximum cushioning and compression strength. Used for the heaviest industrial goods where protection from impact over long transit is the primary concern. Larger combined thickness than BC means higher per-box freight weight and cube cost.
+
+## BCT (Box Compression Test) Requirements
+
+
+The BCT is the most useful strength specification for double wall boxes in sea freight export. It measures the maximum vertical load a filled, sealed box can withstand before collapsing.
+
+**Why BCT matters for sea freight:** In a loaded container, bottom-row boxes carry the cumulative weight of all boxes stacked above them. A double wall box rated at a low BCT will collapse under this load before the container reaches port.
+
+**Target BCT values by application:**
+
+| Application | Recommended BCT |
+|-------------|----------------|
+| Goods 15 to 25 kg, standard stacking | 800 to 1,200 kg |
+| Goods 25 to 40 kg, high stacking | 1,200 to 1,800 kg |
+| Industrial goods, maximum stacking | 1,800 to 2,500 kg |
+
+**How BCT is calculated:** BCT is determined by box dimensions, board grade (GSM), and flute configuration. A shorter, squarer box has a higher BCT than a tall, narrow box at the same board specification. When you request a quote for double wall boxes from India, provide your stacking requirement (boxes high on a pallet) along with product weight, and a capable manufacturer will specify the board grade needed to achieve the required BCT.
+
+![Stack of corrugated boxes against a clean white wall showing the structural integrity and export-ready finish of double wall corrugated boxes manufactured in India](https://images.pexels.com/photos/4816480/pexels-photo-4816480.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 ## Frequently Asked Questions
 
@@ -206,6 +239,6 @@ Providing this specification upfront eliminates back-and-forth and allows manufa
 
 Whizzpack manufactures heavy-duty corrugated boxes from India in single-wall, double-wall, and triple-wall constructions for export to the USA, UK, and Europe. Factory-direct supply with full quality documentation including burst strength test certificates. We also manufacture [custom cotton bags for seeds](/cotton-seed-bags) for UK seed companies and US organic farms, so buyers sourcing multiple product lines can consolidate to a single supplier in Rajkot.
 
-For a comprehensive guide to importing corrugated boxes from India including documentation, lead times, and supplier evaluation, see our [complete importer's guide to corrugated boxes from India](/blogs/how-to-import-corrugated-boxes-from-india).
+For a comprehensive guide to importing corrugated boxes from India including documentation, lead times, and supplier evaluation, see our [complete importer's guide to corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).
 
 For detailed specifications, BCT ratings, and use cases for our double wall range, see our [double wall corrugated boxes page](/corrugated-boxes/double-wall). Contact us at [contact@whizzpack.in](mailto:contact@whizzpack.in) or visit our [corrugated boxes page](/corrugated-boxes) to request a quote.

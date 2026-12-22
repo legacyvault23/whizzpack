@@ -143,4 +143,4 @@ The most effective way to evaluate Indian corrugated box sourcing is to run a pa
 
 Whizzpack manufactures corrugated boxes from our factory in Rajkot, Gujarat. We supply US and UK importers directly with no broker margin. Visit our [corrugated boxes page](/corrugated-boxes) or contact [contact@whizzpack.in](mailto:contact@whizzpack.in) to start a specification conversation and request samples.
 
-For more detail on the India import process, see our [complete guide to importing corrugated boxes from India](/blogs/how-to-import-corrugated-boxes-from-india).
+For more detail on the India import process, see our [complete guide to importing corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).

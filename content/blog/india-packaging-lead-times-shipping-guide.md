@@ -155,7 +155,7 @@ These are typical direct or one-transshipment routings. Services with multiple t
 - Standard clearance: 1 to 3 business days for packaging goods
 - Delivery from port to warehouse: 1 to 3 days
 
-For UK-specific detail on port options, customs duty rates, and EPR compliance documentation for both corrugated boxes and cotton bags, see our [corrugated boxes UK import guide](/blogs/corrugated-boxes-uk-import-guide) and [Cotton Bags for Seeds UK buyers guide](/blogs/cotton-seed-bags-uk-buyers-guide).
+For UK-specific detail on port options, customs duty rates, and EPR compliance documentation for both corrugated boxes and cotton bags, see our [corrugated boxes UK import guide](/blogs/corrugated-boxes-india-for-uk-businesses) and [Cotton Bags for Seeds UK buyers guide](/blogs/importing-cotton-bags-seeds-uk-customs).
 
 **Total destination handling:** 7 to 14 days from vessel arrival to goods in warehouse.
 
@@ -203,9 +203,9 @@ For the vast majority of packaging sourcing from India, sea freight via FCL (Ful
 
 ## Further Reading
 
-- [How to import corrugated boxes from India: Complete importer guide](/blogs/how-to-import-corrugated-boxes-from-india)
-- [Cotton Bags for Seeds sourcing guide for USA and UK buyers](/blogs/cotton-seed-bags-sourcing-guide-usa-uk)
-- [Why import packaging from India](/blogs/why-import-packaging-from-india)
+- [How to import corrugated boxes from India: Complete importer guide](/blogs/importing-corrugated-boxes-from-india-to-usa)
+- [Cotton Bags for Seeds sourcing guide for USA and UK buyers](/blogs/sourcing-cotton-seed-bags-from-india)
+- [Why import packaging from India](/blogs/packaging-supplier-india-moq-lead-times)
 
 ---
 

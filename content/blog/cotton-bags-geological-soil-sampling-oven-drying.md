@@ -140,7 +140,7 @@ The drawstring closure is the most practical option for programmes that use the 
 
 Cotton's breathability is a functional advantage in soil sampling, not just a physical property. During transport from a drill site to the laboratory - which in remote Australian exploration can take hours or days - the cotton fabric allows some natural drying to begin, which reduces the risk of mould growth in organic-rich samples and prevents condensation inside the bag.
 
-This same breathability is why [cotton's moisture-permeable structure](/blogs/cotton-bags-seeds-germination-breathability-guide) is valued across applications from seed storage to soil sampling: the fabric allows air exchange without allowing the contents to spill.
+This same breathability is why [cotton's moisture-permeable structure](/blogs/cotton-bags-vs-plastic-bags-seed-storage) is valued across applications from seed storage to soil sampling: the fabric allows air exchange without allowing the contents to spill.
 
 For very wet samples or samples from below the water table, some programmes double-bag - placing the cotton bag inside a sealed plastic bag for transport to prevent moisture loss, then removing the plastic bag at the laboratory before oven drying. This gives the best of both materials.
 

@@ -143,4 +143,4 @@ Whizzpack manufactures RSC corrugated boxes at our factory in Rajkot, Gujarat fo
 
 To request a quote or samples, visit our [corrugated boxes page](/corrugated-boxes) or our [RSC boxes page](/corrugated-boxes/rsc-boxes). Contact us at [contact@whizzpack.in](mailto:contact@whizzpack.in) with your dimensions, board specification, and delivery destination.
 
-For more on the import process from India, see our [complete guide to importing corrugated boxes from India](/blogs/how-to-import-corrugated-boxes-from-india). US buyers will find step-by-step coverage of HTS codes, customs clearance, and lead time planning in our [guide to importing corrugated boxes from India to the US](/blogs/importing-corrugated-boxes-from-india-to-usa).
+For more on the import process from India, see our [complete guide to importing corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa). US buyers will find step-by-step coverage of HTS codes, customs clearance, and lead time planning in our [guide to importing corrugated boxes from India to the US](/blogs/importing-corrugated-boxes-from-india-to-usa).

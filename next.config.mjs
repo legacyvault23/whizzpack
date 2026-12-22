@@ -37,6 +37,19 @@ const nextConfig = {
       { source: '/portal', destination: '/portal/dashboard', permanent: false },
       { source: '/blog', destination: '/blogs', permanent: true },
       { source: '/blog/:slug*', destination: '/blogs/:slug*', permanent: true },
+      // Merged duplicate blog posts (2026-12-22)
+      { source: '/blogs/cotton-seed-bags-sourcing-guide-usa-uk', destination: '/blogs/sourcing-cotton-seed-bags-from-india', permanent: true },
+      { source: '/blogs/cotton-seed-bags-wholesale-supplier-india', destination: '/blogs/sourcing-cotton-seed-bags-from-india', permanent: true },
+      { source: '/blogs/cotton-seed-bags-uk-buyers-guide', destination: '/blogs/importing-cotton-bags-seeds-uk-customs', permanent: true },
+      { source: '/blogs/custom-printed-cotton-seed-bags-moq', destination: '/blogs/custom-printed-cotton-seed-bags-retail-brands', permanent: true },
+      { source: '/blogs/cotton-bags-seeds-germination-breathability-guide', destination: '/blogs/cotton-bags-vs-plastic-bags-seed-storage', permanent: true },
+      { source: '/blogs/oeko-tex-cotton-seed-bags-india', destination: '/blogs/gots-vs-oeko-tex-cotton-bags-seeds', permanent: true },
+      { source: '/blogs/why-import-packaging-from-india', destination: '/blogs/packaging-supplier-india-moq-lead-times', permanent: true },
+      { source: '/blogs/custom-printed-boxes-with-logo-buyers-guide', destination: '/blogs/custom-printed-corrugated-boxes-ecommerce-guide', permanent: true },
+      { source: '/blogs/cardboard-shipping-boxes-bulk-guide', destination: '/blogs/bulk-corrugated-boxes-usa-supplier-india', permanent: true },
+      { source: '/blogs/how-to-import-corrugated-boxes-from-india', destination: '/blogs/importing-corrugated-boxes-from-india-to-usa', permanent: true },
+      { source: '/blogs/corrugated-boxes-uk-import-guide', destination: '/blogs/corrugated-boxes-india-for-uk-businesses', permanent: true },
+      { source: '/blogs/double-wall-corrugated-boxes-india-supplier', destination: '/blogs/heavy-duty-corrugated-boxes-export-shipping', permanent: true },
       // Redirect WordPress-style search URLs (e.g. from Google Ads ValueTrack templates)
       {
         source: '/',

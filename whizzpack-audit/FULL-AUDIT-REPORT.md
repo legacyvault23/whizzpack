@@ -323,9 +323,9 @@ With nav/footer now fixed, the full three-path funnel is restored. Monitor in GS
 | /cotton-seed-bags | Product | ✅ | Product + Breadcrumb | 70 chars ⚠️ |
 | /privacy-policy | Utility | ✅ | None (OK) | 27 chars ✅ |
 | /blogs | Blog index | ✅ | None | 36 chars ✅ |
-| /blogs/why-import-packaging-from-india | Blog post | ✅ | BlogPosting | 88 chars ⚠️ |
-| /blogs/how-to-import-corrugated-boxes-from-india | Blog post | ✅ | BlogPosting | 80 chars ⚠️ |
-| /blogs/cotton-seed-bags-sourcing-guide-usa-uk | Blog post | ✅ | BlogPosting | 95 chars ⚠️ |
+| /blogs/packaging-supplier-india-moq-lead-times | Blog post | ✅ | BlogPosting | 88 chars ⚠️ |
+| /blogs/importing-corrugated-boxes-from-india-to-usa | Blog post | ✅ | BlogPosting | 80 chars ⚠️ |
+| /blogs/sourcing-cotton-seed-bags-from-india | Blog post | ✅ | BlogPosting | 95 chars ⚠️ |
 | /blogs/eco-friendly-packaging-from-india | Blog post | ✅ | BlogPosting | 83 chars ⚠️ |
 
 ---

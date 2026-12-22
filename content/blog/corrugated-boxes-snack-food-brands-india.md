@@ -12,7 +12,7 @@ The snack food category has one of the most demanding secondary packaging briefs
 
 Corrugated secondary packaging is the workhorse of that supply chain. It is the transit outer that protects product in shipping, the shelf-ready display case that determines how product lands on the retail fixture, and the branded shipper box that DTC snack brands use to create an unboxing moment at the doorstep. For UK and US snack food brands looking to reduce packaging costs without reducing quality, India has become a serious sourcing option.
 
-This guide covers what snack food brands actually need to specify when sourcing corrugated boxes from India, which certifications matter for retail buyers and UK EPR compliance, and what to expect on MOQ, lead times, and quality assurance. If you are still deciding whether to source packaging from India at all, our [guide to importing corrugated boxes from India](/blogs/how-to-import-corrugated-boxes-from-india) covers the broader vetting process first.
+This guide covers what snack food brands actually need to specify when sourcing corrugated boxes from India, which certifications matter for retail buyers and UK EPR compliance, and what to expect on MOQ, lead times, and quality assurance. If you are still deciding whether to source packaging from India at all, our [guide to importing corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa) covers the broader vetting process first.
 
 ![Freshly baked pastries and confectionery representing the snack and dry food category that relies on corrugated secondary packaging for retail distribution and DTC shipping](https://images.pexels.com/photos/3338681/pexels-photo-3338681.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *Biscuits, pastries, protein bars, granola, crisps and dried snacks are all ambient food formats that use corrugated secondary packaging for wholesale distribution and e-commerce fulfilment.*
@@ -105,7 +105,7 @@ Both options add cost and lead time but are appropriate for premium retail range
 
 For DTC snack brands, the shipper box is the unboxing experience. Custom-printed single-wall corrugated boxes with full-colour or spot-colour exterior print, combined with a kraft or white liner interior, are the most common format. Box styles include RSC (most economical), mailer-style with tuck-in lid (better opening experience), and die-cut display boxes.
 
-For guidance on custom print specifications including artwork requirements and the press proofing process, our [custom-printed corrugated boxes guide](/blogs/custom-printed-boxes-with-logo-buyers-guide) covers the process from artwork to delivery.
+For guidance on custom print specifications including artwork requirements and the press proofing process, our [custom-printed corrugated boxes guide](/blogs/custom-printed-corrugated-boxes-ecommerce-guide) covers the process from artwork to delivery.
 
 ---
 
@@ -130,7 +130,7 @@ Any new specification should go through a sampling step before full production. 
 
 ### UK Import Duty
 
-Corrugated boxes imported from India to the UK attract a specific import duty rate. Our [UK corrugated box import guide](/blogs/corrugated-boxes-uk-import-guide) covers HTS codes, UK tariff rates, and landed cost calculations before placing an order.
+Corrugated boxes imported from India to the UK attract a specific import duty rate. Our [UK corrugated box import guide](/blogs/corrugated-boxes-india-for-uk-businesses) covers HTS codes, UK tariff rates, and landed cost calculations before placing an order.
 
 ![A large FMCG warehouse with palletised corrugated packaging products stacked on racking, representing the distribution infrastructure that snack food brands use to move secondary-packaged goods to retail and e-commerce channels](https://images.pexels.com/photos/4481326/pexels-photo-4481326.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *FMCG distribution warehouses stack palletised corrugated secondary packaging through multiple levels of racking. Board grade, compression strength, and stacking performance are key specifications for snack food brands planning for ambient warehouse storage.*
