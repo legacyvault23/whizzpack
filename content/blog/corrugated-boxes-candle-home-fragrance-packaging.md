@@ -72,7 +72,7 @@ Choosing the right flute type determines the protection level, print quality, an
 
 The corrugated outer carton is a brand asset in the candle and fragrance category, not just a functional packaging component. Retail buyers from lifestyle chains evaluate secondary packaging aesthetics as part of their range review process.
 
-At Whizzpack, we offer flexographic printing in 1 to 4 Pantone-matched colours as standard. Water-based inks are used throughout, maintaining recyclability and meeting food-adjacent safety standards. For premium retail finishes, litho-lamination applies a printed paper layer to the outer face of the corrugated board, achieving print quality comparable to folding carton.
+Candle boxes need print that survives warm warehouses and handling: water-based inks on a matt varnish resist scuffing better than gloss on kraft. For gift sets sold in premium retail, litho-lamination gives near folding-carton print quality on a corrugated box strong enough for glass jars.
 
 Brand elements commonly printed on candle secondary packaging include the logo, brand colour, fragrance name, collection identity, barcode, and retailer-specific compliance information. Regulatory requirements for product labelling - country of origin, importer details - are also printed directly on the outer carton in most retail programmes. A full guide to the custom printing process is in our [custom printed boxes buyer's guide](/blogs/custom-printed-corrugated-boxes-ecommerce-guide).
 
@@ -82,7 +82,7 @@ The candle and home fragrance consumer is typically motivated by wellbeing, qual
 
 Corrugated board is well positioned here. FSC-certified board is available from Whizzpack with chain-of-custody documentation for brands making explicit FSC claims. Unbleached kraft liner avoids chlorine bleaching chemicals. Water-based inks eliminate solvent emissions. And corrugated board is fully recyclable in standard household collection.
 
-For brands in the natural or organic segment, corrugated secondary packaging made from recycled content liner or virgin kraft with water-based inks aligns naturally with the product story. Our broader approach to [eco-friendly packaging from India](/blogs/eco-friendly-packaging-from-india) covers FSC and sustainable material options across our full product range.
+Candle and fragrance brands increasingly sell on plastic-free packaging, so the box often carries the sustainability claim. Pairing kraft board with paper tape and corrugated dividers instead of foam keeps the whole pack kerbside recyclable. See [eco-friendly packaging from India](/blogs/eco-friendly-packaging-from-india) for material options.
 
 Biodegradability is also a relevant claim in this consumer segment. Standard corrugated board without PE coating breaks down under composting conditions, which is a meaningful sustainability credential for candle brands with a strong environmental identity.
 
@@ -98,7 +98,7 @@ For candle and fragrance brands that have reached the volume where direct import
 
 **Production.** Standard production for a full container runs 18 to 28 working days from approved sample. Orders involving litho-lamination require an additional 5 to 7 working days.
 
-**Freight.** Ocean freight from Mundra Port to US East Coast runs 20 to 28 days. UK ports (Felixstowe, Southampton) run 20 to 25 days. Export documentation is prepared by our team. A complete walkthrough of the import process is in our guide on [how to import corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).
+**Freight.** Ship candles by sea outside peak summer where possible: container temperatures can soften soy and paraffin wax. Sea freight from Mundra runs about 20 to 28 days to the US East Coast and 20 to 25 days to Felixstowe or Southampton. See our [US import guide](/blogs/importing-corrugated-boxes-from-india-to-usa) for the full process.
 
 **Ongoing supply.** After the first successful container, most candle brands establish a rolling order schedule. With seasonal peaks in the fragrance category - Christmas, Mother's Day, Valentine's Day - forward planning 12 to 16 weeks ahead for seasonal carton orders is standard practice.
 

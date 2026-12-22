@@ -149,7 +149,7 @@ Minimum order at Whizzpack is 5,000 units per SKU. This applies to custom-dimens
 
 **How long does it take to receive corrugated boxes from India?**
 
-Production lead time is 18-28 days. Sea freight from Rajkot (via Mundra or JNPT) to Felixstowe takes approximately 21-24 days. Total lead time from approved artwork to UK delivery is typically 6-8 weeks.
+Pet food cartons are heavy for their size, so plan lead time around testing as well as production: allow a week for compression testing on the first sample, then about 18 to 28 days of production and 21 to 24 days of sea freight to Felixstowe.
 
 **Can Indian corrugated boxes carry the FSC label?**
 

@@ -50,7 +50,7 @@ Indian corrugated manufacturers supply two main print processes:
 
 **Litho laminate** applies offset-printed paper to the outer liner before box conversion. The result is photo-quality print on corrugated: sharp images, smooth gradients, and the option for embossed or foil elements. Premium tea brands using their boxes as retail display or gifting elements typically specify litho laminate for their outer cartons.
 
-For buyers new to custom corrugated printing from India, our [custom printed corrugated boxes guide for e-commerce brands](/blogs/custom-printed-corrugated-boxes-ecommerce-guide) covers artwork preparation, colour matching, and print file requirements in detail.
+Tea and coffee artwork often includes origin maps, roast or grade codes and certification marks (Fairtrade, Rainforest Alliance, organic). Check each logo owner's minimum size rules before sending artwork; our [custom printed corrugated boxes guide](/blogs/custom-printed-corrugated-boxes-ecommerce-guide) covers file preparation.
 
 ## Certifications That Matter for Tea and Coffee Packaging
 
@@ -84,13 +84,15 @@ Before confirming a production run for tea or coffee packaging, ask these questi
 
 Standard production lead times from an Indian corrugated manufacturer to UK or US port run 35 to 45 days from approved artwork and confirmed order. This includes:
 
-- 7 to 10 days for plate making and pre-production approval
-- 10 to 15 days for the production run
-- 20 to 28 days sea freight transit
+- Plate making and approval: about 7 to 10 days, shorter on reorders because plates are reused
+- Production: about 10 to 15 days
+- Sea freight: about 20 to 28 days
+
+For seasonal blends and holiday gift tins, place the order at least 10 weeks before the box needs to be at your packing site.
 
 The minimum order quantity for custom corrugated boxes from India varies by factory and box complexity. E flute custom print cartons typically require a minimum of 5,000 units per SKU. B or C flute wholesale cases can often run from 2,000 units.
 
-For brands with multiple SKUs, different tea varieties or coffee origin lines each needing their own box, Indian factories will sometimes combine SKUs in a single production run to help buyers reach minimum quantities more efficiently across the full range.
+Tea and coffee ranges often share one box size across many origins or blends. Using one die and changing only the print plate per variety keeps tooling cost down, and lets you combine varieties to reach the minimum order quantity.
 
 ## Frequently Asked Questions
 
@@ -126,7 +128,7 @@ For tea and coffee brands, three factors make India the right sourcing decision:
 
 **Export infrastructure** - Major Indian corrugated exporters have established logistics relationships with freight forwarders on the India-UK and India-US lanes. Buyers can receive door-to-door FCL pricing without managing freight themselves.
 
-Whizzpack manufactures corrugated boxes for food and beverage brands from Rajkot, Gujarat, with factory-direct export to the USA, UK, and Europe. We supply custom-printed RSC boxes, die-cut mailer boxes, and display-ready retail cartons across B, C, and E flute grades with FSC-certified board and food-contact compliance.
+Whizzpack makes corrugated shipper and retail boxes for tea and coffee brands in Rajkot, Gujarat, with food-contact board available for boxes that hold product directly.
 
 **Request a sample pack or bulk quote:** [contact@whizzpack.in](mailto:contact@whizzpack.in)
 
