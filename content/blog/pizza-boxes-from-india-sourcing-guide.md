@@ -1,6 +1,7 @@
 ﻿---
 title: "Pizza Boxes from India: Sourcing Guide for US Pizzerias and Distributors"
 date: "2026-07-15"
+updated: "2026-12-22"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["pizza boxes", "pizza packaging", "corrugated boxes India", "food packaging import", "wholesale pizza boxes", "USA import"]
@@ -118,7 +119,9 @@ A manufacturer who has exported to the US before will answer all of these withou
 
 Importing directly from India for the first time involves a few first-time steps that are worth planning for.
 
-**Customs entry.** You will need a US customs broker to clear your shipment. The HS code for corrugated paper boxes is 4819.10. The duty rate for corrugated boxes imported from India is currently 0 percent under normal trade relations.
+**Customs entry.** You will need a US customs broker to clear your shipment. The HS code for corrugated paper boxes is 4819.10. The standard US duty on that code is free, but since July 24, 2026 goods from India also carry a **10 percent Section 301 duty**, so budget for 10 percent of the customs value.
+
+**Expect that rate to change.** The US has proposed raising the rate on Indian goods to as much as 25 percent, or 17 percent under a trade deal with India. An interim deal was announced on December 14, 2026, but no start date has been published. Ask your customs broker for the rate on your entry date before you confirm an order, and see our [US duty and HTS code guide](/blogs/corrugated-box-import-duty-us-hts-code) for the other customs fees.
 
 **Inspection.** You can arrange a third-party pre-shipment inspection (PSI) at the factory before goods are loaded. For a first order, this is worth doing. Companies like SGS, Bureau Veritas, and Intertek offer this service and will check dimensions, print quality, and board strength against your specification.
 

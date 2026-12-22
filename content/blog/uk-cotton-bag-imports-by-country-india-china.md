@@ -4,7 +4,7 @@ date: "2026-12-22"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["UK cotton bag imports", "cotton bags India vs China UK", "UK import data cotton bags", "6305 20 cotton bags UK", "cotton seed bags UK supplier", "UK India trade agreement cotton bags"]
-excerpt: "India supplied 27% of the cotton packing bags the UK imported in 2025, level with China and up from 18% a year earlier. Here is what the official trade data shows on supplier countries, price per kilo and duty, and how UK seed brands can use it."
+excerpt: "India drew level with China in UK cotton packing bag imports in 2025, but direct shipments from China pulled ahead again in 2026. Here is what the official data to October 2026 shows on supplier countries, price per kilo and duty, and how UK buyers can use it."
 ogImage: "https://www.whizzpack.in/cotton-bags/bulk-sack.webp"
 ---
 
@@ -12,7 +12,7 @@ ogImage: "https://www.whizzpack.in/cotton-bags/bulk-sack.webp"
 
 Most sourcing advice about cotton bags is opinion. This post uses official figures instead: what the UK actually imports, from which countries, at what price per kilo, and what duty each country pays. If you buy cotton seed bags, grain bags, or drawstring packing pouches for the UK market, these numbers show where the market is moving.
 
-**Where the data comes from.** UK import figures are HMRC's, and Indian export figures are from India's Directorate General of Commercial Intelligence and Statistics (DGCI&S), both as published through the UN Comtrade database. Values are in US dollars, as reported there. Duty rates are from the UK Trade Tariff.
+**Where the data comes from.** UK import figures are HMRC's, and Indian export figures are from India's Directorate General of Commercial Intelligence and Statistics (DGCI&S), both as published through the UN Comtrade database. Those values are in US dollars, as reported there, and count bags by the country where they were made. The January to October 2026 figures come directly from HMRC's UK Trade Info service, are in pounds, and count bags by the country they were shipped from. Duty rates are from the UK Trade Tariff.
 
 ---
 
@@ -55,6 +55,28 @@ The overall market shrank slightly, yet India's sales to the UK grew by about 39
 
 ---
 
+## What Changed in 2026: China Pulled Ahead Again
+
+The 2025 shift did not carry on into 2026. HMRC's figures for January to October show direct shipments from China rising sharply while direct shipments from India fell:
+
+| Shipped from | Jan-Oct 2025 | Jan-Oct 2026 | Change |
+|---|---|---|---|
+| China | £960,000 | £1,457,000 | up 52% |
+| India | £516,000 | £386,000 | down 25% |
+| Pakistan | £370,000 | £385,000 | up 4% |
+| All countries | £4,551,000 | £4,796,000 | up 5% |
+
+By weight the gap is wider. China shipped 358 tonnes in the first ten months of 2026, up from 133, while India shipped 23 tonnes, down from 106.
+
+**Do not compare these numbers directly with the 2025 table above.** HMRC records the country a shipment was sent from. Indian-made bags that reach the UK through a warehouse in France or Italy count as French or Italian here, but as Indian in the 2025 table. So the 2026 figures show that direct trade from India fell, not that UK buyers stopped using Indian bags.
+
+Two points for buyers:
+
+- **China's growth came at lower prices.** Its bags averaged about £4 per kg in 2026, against about £7 a year earlier.
+- **India's direct trade shrank in weight but rose in price,** averaging about £17 per kg, up from about £5. The 0% duty for Indian bags only began on 15 July 2026, so it is too early to judge its effect.
+
+---
+
 ## What the Price per Kilo Tells a Buyer
 
 Dividing the value by the weight gives a rough average price per kilo, which shows which segment of the market each country serves:
@@ -63,7 +85,7 @@ Dividing the value by the weight gives a rough average price per kilo, which sho
 - **China ($12 per kg) and India ($15 per kg):** the volume middle of the market, covering printed seed bags, drawstring pouches and branded packing bags.
 - **Italy, Poland, Albania and France ($28 to $59 per kg):** small volumes of premium or finished goods, such as fine printed gift and food bags.
 
-UK buyers are paying around 19% more per kilo for Indian bags than Chinese ones, and buying more of them every year. That fits what UK seed brands ask us about most: certified cotton (GOTS and OEKO-TEX), consistent print on retail seed bags, and documented fibre origin. Our comparison of [GOTS and OEKO-TEX for cotton seed bags](/blogs/gots-vs-oeko-tex-cotton-bags-seeds) explains which certificate UK retailers ask for.
+In 2025, UK buyers paid around 19% more per kilo for Indian bags than Chinese ones. That fits what UK seed brands ask us about most: certified cotton (GOTS and OEKO-TEX), consistent print on retail seed bags, and documented fibre origin. Our comparison of [GOTS and OEKO-TEX for cotton seed bags](/blogs/gots-vs-oeko-tex-cotton-bags-seeds) explains which certificate UK retailers ask for.
 
 These are averages across every bag type in the code, so use them as a market signal, not a price quote. A 10 cm retail seed pouch and a 25 kg grain sack sit in the same figures.
 
@@ -84,7 +106,7 @@ Before July 2026, Indian goods used the scheme's standard tier and paid 4.8% on 
 
 **What it means in money:** on a £20,000 order of cotton bags, a Chinese-origin shipment pays £1,200 in duty, and an Indian-origin shipment pays nothing. On top of that, UK import VAT applies to both and is usually recoverable for VAT-registered businesses.
 
-The 2025 figures above were recorded before the agreement took effect, when India still paid 4.8%. India's share grew even with that duty in place. From July 2026 the cost gap moved further in India's favour.
+The 2025 figures above were recorded before the agreement took effect, when India still paid 4.8%. Since July 2026 the duty gap has moved further in India's favour, but direct shipments from India were still down for the year to October.
 
 ---
 
@@ -111,7 +133,7 @@ India's own figure for the UK ($0.7M) is lower than the UK's figure for imports 
 
 1. **Compare landed cost, not ex-works price.** Add freight, the 6% duty for non-preference origins, and the cost of any certification you need. A slightly higher Indian price per bag can still land cheaper in the UK.
 2. **Ask for proof of origin before you order.** The 0% rate only applies with valid origin documentation. Confirm your supplier weaves or sources the fabric in India, not just stitches imported fabric.
-3. **Match the country to the segment you buy.** For plain bulk sacks, price per kilo drives the decision. For printed seed bags sold in UK garden centres, certification and print accuracy matter more, which is where Indian suppliers have been winning share. Our guide for [garden centres and seed companies](/blogs/cotton-seed-bags-garden-centers-seed-companies) covers the retail specifications.
+3. **Match the country to the segment you buy.** For plain bulk sacks, price per kilo drives the decision. For printed seed bags sold in UK garden centres, certification and print accuracy matter more, which is where Indian suppliers compete best. Our guide for [garden centres and seed companies](/blogs/cotton-seed-bags-garden-centers-seed-companies) covers the retail specifications.
 4. **Plan around the UK seed season.** Spring stock needs to land by late December, so production orders go in around September and October.
 
 ---
@@ -119,7 +141,7 @@ India's own figure for the UK ($0.7M) is lower than the UK's figure for imports 
 ## Frequently Asked Questions
 
 **Is India or China the bigger supplier of cotton bags to the UK?**
-In 2025 they were almost level: China supplied $2.13 million (28.6%) and India $2.03 million (27.4%) of UK imports under HS 6305.20. In 2024 China was more than twice India's size, so the trend is clearly towards India.
+In 2025 they were almost level: China supplied $2.13 million (28.6%) and India $2.03 million (27.4%) of UK imports under HS 6305.20. In 2026 China moved ahead again on direct shipments: £1.46 million in January to October, up 52%, against £386,000 shipped directly from India, down 25%. Some Indian-made bags also arrive through EU countries and are not in that second figure.
 
 **What duty does the UK charge on cotton seed bags from India?**
 0% under the UK-India trade agreement in force since 15 July 2026, for bags that meet its rules of origin. The standard rate, paid by China-origin bags, is 6%.
