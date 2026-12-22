@@ -228,7 +228,7 @@ Minimum order at Whizzpack is 5,000 units per SKU. At this quantity, an FCL (ful
 
 ## Getting a Quote
 
-Whizzpack manufactures RSC corrugated boxes in C flute, BC double wall, and B flute at our factory in Rajkot, Gujarat. We hold FSC chain-of-custody certification and export factory-direct to UK brands, retailers, and e-commerce businesses.
+Whizzpack makes boxes to UK specs (mm sizing, UK retailer shelf-ready formats and Felixstowe or Southampton delivery) at our factory in Rajkot, Gujarat, for UK brands, retailers and e-commerce businesses. FSC-certified board is available on request.
 
 To request a quote or samples, [contact us](/contact) with:
 - Internal dimensions (L x W x H in mm)
