@@ -144,6 +144,7 @@ function SamplePopup() {
               <input type="email" name="email" placeholder="Work email" required style={inp} />
               <select name="product" style={{...inp, marginBottom:'20px', background:'#fff', color:'#1a1a2e', cursor:'pointer'}}>
                 <option value="Cotton Bags for Seeds">Cotton Bags for Seeds</option>
+                <option value="Cotton Tote Bags">Cotton Tote Bags</option>
                 <option value="Cotton Dust Bags and Pouches">Cotton Dust Bags and Pouches</option>
                 <option value="Corrugated Boxes">Corrugated Boxes</option>
                 <option value="Pizza Boxes">Pizza Boxes</option>

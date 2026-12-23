@@ -22,6 +22,7 @@ const ALL_URLS = [
   'https://www.whizzpack.in/cotton-seed-bags/drawstring',
   'https://www.whizzpack.in/cotton-seed-bags/organic',
   'https://www.whizzpack.in/cotton-seed-bags/custom-printed',
+  'https://www.whizzpack.in/cotton-tote-bags',
   'https://www.whizzpack.in/cotton-dust-bags',
   'https://www.whizzpack.in/cotton-bags-europe',
   'https://www.whizzpack.in/packaging-australia',

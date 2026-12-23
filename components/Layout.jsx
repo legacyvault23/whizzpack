@@ -165,6 +165,7 @@ export default function Layout({ children, title, description, canonical, schema
             <a href="/corrugated-boxes" className="mlink">&#128230; Corrugated Boxes</a>
             <a href="/pizza-boxes" className="mlink">&#127829; Pizza Boxes</a>
             <a href="/cotton-seed-bags" className="mlink">&#127807; Cotton Bags for Seeds</a>
+            <a href="/cotton-tote-bags" className="mlink">&#128717; Cotton Tote Bags</a>
             <a href="/cotton-dust-bags" className="mlink">&#128092; Cotton Dust Bags and Pouches</a>
           </div>
         </div>

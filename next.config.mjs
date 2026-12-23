@@ -27,7 +27,7 @@ const nextConfig = {
     return [
       { source: '/(.*)', headers: securityHeaders },
       {
-        source: '/(|corrugated-boxes|cotton-seed-bags|cotton-dust-bags|cotton-bags-europe|packaging-australia|pizza-boxes|privacy-policy)',
+        source: '/(|corrugated-boxes|cotton-seed-bags|cotton-tote-bags|cotton-dust-bags|cotton-bags-europe|packaging-australia|pizza-boxes|privacy-policy)',
         headers: [{ key: 'Cache-Control', value: 's-maxage=86400, stale-while-revalidate=604800' }],
       },
     ];
@@ -64,6 +64,7 @@ const nextConfig = {
       { source: '/', destination: '/index.html' },
       { source: '/corrugated-boxes', destination: '/corrugated-boxes.html' },
       { source: '/cotton-seed-bags', destination: '/cotton-seed-bags.html' },
+      { source: '/cotton-tote-bags', destination: '/cotton-tote-bags.html' },
       { source: '/cotton-dust-bags', destination: '/cotton-dust-bags.html' },
       { source: '/cotton-bags-europe', destination: '/cotton-bags-europe.html' },
       { source: '/packaging-australia', destination: '/packaging-australia.html' },
