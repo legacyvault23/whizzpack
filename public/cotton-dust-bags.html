@@ -6,7 +6,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Custom Cotton Dust Bags &amp; Pouches, Wholesale | Whizzpack</title>
-  <link rel="preload" as="image" href="/dust-bags/dust-bag-natural.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/dust-bags/cotton-dust-bags-group.webp" imagesrcset="/dust-bags/cotton-dust-bags-group-720.webp 720w, /dust-bags/cotton-dust-bags-group.webp 1200w" imagesizes="(max-width:860px) 92vw, 560px" fetchpriority="high">
   <meta name="description" content="Custom cotton dust bags and drawstring pouches for handbags, shoes, jewellery, cosmetics and bedding. Made to your size in India. MOQ 5,000. Get a quote.">
   <meta property="og:title" content="Custom Cotton Dust Bags &amp; Pouches, Wholesale | Whizzpack">
   <meta property="og:description" content="Custom cotton dust bags and drawstring pouches for handbags, shoes, jewellery, cosmetics and bedding. Made to your size in India. MOQ 5,000. Get a quote.">
@@ -562,13 +562,12 @@ nav .logo-img{height:46px}
 .db-b{padding:14px 28px;border-radius:8px;font-weight:700;font-size:.97rem;border:2px solid #F05A28;background:#F05A28;color:#fff;display:inline-flex;align-items:center;gap:8px}
 .db-b.o{background:transparent;border-color:rgba(255,255,255,.55)}
 .db-vis{position:relative;display:flex;justify-content:center}
-.db-show{position:relative;width:360px;max-width:86%;aspect-ratio:700/832;animation:dbfloat 5.5s ease-in-out infinite}
-.db-show img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .8s ease-in-out;filter:drop-shadow(0 26px 34px rgba(0,0,0,.34))}
-.db-show img.active{opacity:1}
+.db-group{width:100%;max-width:580px;animation:dbfloat 5.5s ease-in-out infinite}
+.db-group img{width:100%;height:auto;display:block;filter:drop-shadow(0 24px 30px rgba(0,0,0,.3))}
 @keyframes dbfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
-@media(prefers-reduced-motion:reduce){.db-show{animation:none}}
+@media(prefers-reduced-motion:reduce){.db-group{animation:none}}
 .db-chip{position:absolute;background:#fff;color:var(--navy);font-size:.78rem;font-weight:700;padding:9px 15px;border-radius:10px;box-shadow:0 10px 28px rgba(0,0,0,.2)}
-.db-chip.a{top:16%;left:0}.db-chip.b{top:44%;right:0}.db-chip.c{bottom:12%;left:2%}
+.db-chip.a{top:-3%;left:42%}.db-chip.b{top:-3%;right:0}.db-chip.c{bottom:0;left:0}
 .db-range{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .db-card{background:#fff;border:1.5px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .25s,box-shadow .25s,transform .25s}
 .db-card:hover{border-color:var(--green);box-shadow:0 12px 32px rgba(26,107,58,.14);transform:translateY(-4px)}
@@ -576,10 +575,15 @@ nav .logo-img{height:46px}
 .db-ph img{height:88%;width:auto;filter:drop-shadow(0 12px 16px rgba(15,31,75,.2));transition:transform .4s}
 .db-ph img.photo{width:100%;height:100%;object-fit:cover;filter:none}
 .db-card:hover .db-ph img{transform:scale(1.05)}
-.db-kind{position:absolute;top:14px;left:14px;background:#fff;color:var(--green);font-size:.7rem;font-weight:700;letter-spacing:.04em;padding:5px 11px;border-radius:100px;box-shadow:0 2px 10px rgba(15,31,75,.12)}
+.db-kind{position:absolute;z-index:1;top:14px;left:14px;background:#fff;color:var(--green);font-size:.7rem;font-weight:700;letter-spacing:.04em;padding:5px 11px;border-radius:100px;box-shadow:0 2px 10px rgba(15,31,75,.12)}
 .db-cb{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
 .db-cb h3{margin-bottom:8px}
 .db-cb p{font-size:.88rem;line-height:1.65;margin-bottom:14px;flex:1}
+.db-close{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-bottom:28px}
+.db-close figure{margin:0;border:1.5px solid var(--border);border-radius:16px;overflow:hidden;background:var(--light)}
+.db-close img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block}
+.db-close figcaption{padding:16px 20px;font-size:.88rem;line-height:1.6;color:var(--gray)}
+.db-close strong{color:var(--navy)}
 .db-prev{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:48px;align-items:center}
 .db-stage{position:relative;border-radius:20px;background:#eef1f6;box-shadow:0 24px 64px rgba(15,31,75,.13);padding:26px;display:flex;justify-content:center}
 .db-bag{position:relative;width:360px;max-width:100%}
@@ -610,8 +614,8 @@ nav .logo-img{height:46px}
 .db-res span{display:block;font-size:.78rem;font-weight:600;color:var(--gray)}
 .db-res strong{display:block;font-size:1.7rem;font-weight:900;color:var(--green);line-height:1.35}
 @media(max-width:960px){.db-range{grid-template-columns:repeat(2,minmax(0,1fr))}.db-prev,.db-calc{grid-template-columns:minmax(0,1fr);gap:32px}}
-@media(max-width:860px){.db-hero{grid-template-columns:minmax(0,1fr)}.db-show{width:270px}.db-chip.b{top:27%}.db-chip.a{top:9%}}
-@media(max-width:600px){.db-range{grid-template-columns:minmax(0,1fr)}.db-box{padding:22px}.db-stage{padding:18px}.db-ha .db-b{flex:1;justify-content:center;white-space:nowrap;padding:14px 18px}}
+@media(max-width:860px){.db-hero{grid-template-columns:minmax(0,1fr)}.db-vis{max-width:560px;margin:0 auto}}
+@media(max-width:600px){.db-range,.db-close{grid-template-columns:minmax(0,1fr)}.db-chip{font-size:.7rem;padding:7px 11px}.db-box{padding:22px}.db-stage{padding:18px}.db-ha .db-b{flex:1;justify-content:center;white-space:nowrap;padding:14px 18px}}
 </style>
 
 
@@ -637,12 +641,7 @@ nav .logo-img{height:46px}
         </div>
       </div>
       <div class="db-vis">
-        <div class="db-show" id="dbShow">
-          <img src="/dust-bags/dust-bag-natural.webp" class="active" alt="Natural cotton drawstring dust bag with a printed logo" width="700" height="832" fetchpriority="high">
-          <img data-src="/dust-bags/dust-bag-navy.webp" alt="" width="700" height="832">
-          <img data-src="/dust-bags/dust-bag-white.webp" alt="" width="700" height="832">
-          <img data-src="/dust-bags/dust-bag-black.webp" alt="" width="700" height="832">
-        </div>
+        <div class="db-group"><img src="/dust-bags/cotton-dust-bags-group.webp" srcset="/dust-bags/cotton-dust-bags-group-720.webp 720w, /dust-bags/cotton-dust-bags-group.webp 1200w" sizes="(max-width:860px) 92vw, 560px" alt="White, natural and sage green cotton dust bags with drawstrings, next to a tan leather handbag" width="1200" height="825" fetchpriority="high"></div>
         <div class="db-chip a">Your Logo</div>
         <div class="db-chip b">Your Colour</div>
         <div class="db-chip c">Your Size</div>
@@ -687,27 +686,27 @@ nav .logo-img{height:46px}
     </div>
     <div class="db-range">
       <div class="db-card anim">
-        <div class="db-ph" style="background:#efe9df"><!-- photo slot: /dust-bags/use-handbags.webp, 4:3, class="photo" --><span class="db-kind">Dust Bag</span><img src="/dust-bags/dust-bag-natural.webp" alt="Natural cotton drawstring bag with printed logo" width="700" height="832" loading="lazy"></div>
+        <div class="db-ph" style="background:#efe9df"><span class="db-kind">Dust Bag</span><img class="photo" src="/dust-bags/handbag-dust-bag.webp" alt="Tan leather handbag inside a natural cotton dust bag with a printed logo" width="900" height="675" loading="lazy" decoding="async"></div>
         <div class="db-cb"><h3>Handbag Dust Bags</h3><p>Wide enough for the depth of the bag, not only the front. Choose undyed cotton for pale leather, so no colour can rub off.</p><div class="prod-tags"><span class="ptag">From 45 x 40 cm</span><span class="ptag">140 to 200 GSM</span><span class="ptag">Two-cord closure</span></div></div>
       </div>
       <div class="db-card anim">
-        <div class="db-ph" style="background:#e6e8ee"><!-- photo slot: /dust-bags/use-shoes.webp, 4:3, class="photo" --><span class="db-kind">Dust Bag</span><img src="/dust-bags/dust-bag-black.webp" alt="Black cotton drawstring bag with printed logo" width="700" height="832" loading="lazy"></div>
+        <div class="db-ph" style="background:#e6e8ee"><span class="db-kind">Dust Bag</span><img class="photo" src="/dust-bags/shoe-dust-bag.webp" alt="Black cotton shoe bag with a printed logo next to a pair of tan leather shoes" width="900" height="675" loading="lazy" decoding="async"></div>
         <div class="db-cb"><h3>Shoe Bags</h3><p>One bag per shoe, or one larger bag for the pair. We leave room at the heel so the seam is not strained.</p><div class="prod-tags"><span class="ptag">Single 20 x 38 cm</span><span class="ptag">Pair 35 x 42 cm</span><span class="ptag">120 to 180 GSM</span></div></div>
       </div>
       <div class="db-card anim">
-        <div class="db-ph" style="background:#e3e9f5"><!-- photo slot: /dust-bags/use-jewellery.webp, 4:3, class="photo" --><span class="db-kind">Pouch</span><img src="/dust-bags/dust-bag-navy.webp" alt="Navy cotton drawstring bag with printed logo" width="700" height="832" loading="lazy"></div>
+        <div class="db-ph" style="background:#e3e9f5"><span class="db-kind">Pouch</span><img class="photo" src="/dust-bags/jewellery-pouch.webp" alt="Navy cotton jewellery pouch with a gold necklace and ring" width="900" height="675" loading="lazy" decoding="async"></div>
         <div class="db-cb"><h3>Jewellery and Watch Pouches</h3><p>Small pouches with a soft surface and thin cord. The stitching at the mouth is kept tight so small items stay inside.</p><div class="prod-tags"><span class="ptag">From 10 x 15 cm</span><span class="ptag">100 to 140 GSM</span><span class="ptag">Thin cord</span></div></div>
       </div>
       <div class="db-card anim">
-        <div class="db-ph" style="background:#e4ede7"><!-- photo slot: /dust-bags/use-cosmetics.webp, 4:3, class="photo" --><span class="db-kind">Pouch</span><img src="/dust-bags/dust-bag-white.webp" alt="White cotton drawstring bag with printed logo" width="700" height="832" loading="lazy"></div>
+        <div class="db-ph" style="background:#e4ede7"><span class="db-kind">Pouch</span><img class="photo" src="/dust-bags/candle-cosmetics-pouch.webp" alt="White cotton pouch with a glass candle and an amber pump bottle" width="900" height="675" loading="lazy" decoding="async"></div>
         <div class="db-cb"><h3>Cosmetics and Candle Pouches</h3><p>We place the print low enough that your logo still shows when the bag is pulled closed.</p><div class="prod-tags"><span class="ptag">From 12 x 20 cm</span><span class="ptag">120 to 160 GSM</span><span class="ptag">1 to 3 colour print</span></div></div>
       </div>
       <div class="db-card anim">
-        <div class="db-ph" style="background:#e9eee4"><!-- photo slot: /dust-bags/use-bedding.webp, 4:3, class="photo" --><span class="db-kind">Drawstring Bag</span><img src="/dust-bags/dust-bag-sage.webp" alt="Sage cotton drawstring bag with printed logo" width="700" height="832" loading="lazy"></div>
+        <div class="db-ph" style="background:#e9eee4"><span class="db-kind">Drawstring Bag</span><img class="photo" src="/dust-bags/bedding-linen-bag.webp" alt="Sage green cotton drawstring bag holding folded bed linen, with white towels" width="900" height="675" loading="lazy" decoding="async"></div>
         <div class="db-cb"><h3>Bedding and Linen Bags</h3><p>For sheet sets, throws and towels. A flat or gusseted base helps folded linen keep its shape on the shelf.</p><div class="prod-tags"><span class="ptag">From 45 x 45 cm</span><span class="ptag">140 to 200 GSM</span><span class="ptag">Gusset option</span></div></div>
       </div>
       <div class="db-card anim">
-        <div class="db-ph" style="background:#f6e9e2"><!-- photo slot: /dust-bags/use-gifts.webp, 4:3, class="photo" --><span class="db-kind">Drawstring Bag</span><img src="/dust-bags/dust-bag-natural.webp" alt="Natural cotton drawstring bag with printed logo" width="700" height="832" loading="lazy"></div>
+        <div class="db-ph" style="background:#f6e9e2"><span class="db-kind">Drawstring Bag</span><img class="photo" src="/dust-bags/gift-clothing-bag.webp" alt="Natural cotton drawstring bag with a printed logo next to folded knitwear" width="900" height="675" loading="lazy" decoding="async"></div>
         <div class="db-cb"><h3>Gift and Clothing Bags</h3><p>For gift sets, scarves, knitwear and event giveaways. Plain, printed or finished with a sewn-in label.</p><div class="prod-tags"><span class="ptag">Any size</span><span class="ptag">100 to 200 GSM</span><span class="ptag">Label option</span></div></div>
       </div>
     </div>
@@ -830,6 +829,10 @@ nav .logo-img{height:46px}
       <span class="stag anims">Customisation</span>
       <h2 class="anim">What You Can Choose</h2>
       <p class="sub anim">Every order is made to your specification. These are the choices that change the look and the cost.</p>
+    </div>
+    <div class="db-close">
+      <figure class="anim"><img src="/dust-bags/cotton-drawcord-closeup.webp" alt="Close-up of a braided cotton drawcord and the gathered mouth of a natural cotton bag" width="1200" height="900" loading="lazy" decoding="async"><figcaption><strong>Cord and stitching.</strong> The cord runs through a stitched channel and is knotted at the ends.</figcaption></figure>
+      <figure class="anim"><img src="/dust-bags/logo-print-closeup.webp" alt="Close-up of a two-colour logo printed on natural cotton fabric" width="1200" height="900" loading="lazy" decoding="async"><figcaption><strong>Two-colour print.</strong> A navy and orange logo on natural cotton. You approve the print on a sample first.</figcaption></figure>
     </div>
     <div class="custom-grid">
       <div class="custom-card anims">
@@ -1346,13 +1349,6 @@ if(lenis)lenis.on('scroll',upd);else window.addEventListener('scroll',upd,{passi
 
 <script>
 (function(){
-  // Hero slideshow
-  var sl=[].slice.call(document.querySelectorAll('#dbShow img')),n=0;
-  window.addEventListener('load',function(){
-    sl.forEach(function(i){if(i.dataset.src)i.src=i.dataset.src;});
-    if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-    setInterval(function(){var x=sl[(n+1)%sl.length];if(!x.complete||!x.naturalWidth)return;sl[n].classList.remove('active');n=(n+1)%sl.length;sl[n].classList.add('active');},3600);
-  });
   // Logo preview
   var bag=document.getElementById('dbBag'),logo=document.getElementById('dbLogo'),file=document.getElementById('dbFile'),own=false,col='natural';
   function def(){logo.src=(col==='black'||col==='navy')?'/Whizzpack-logo-footer.png':'/Whizzpack-logo-header.png';}
