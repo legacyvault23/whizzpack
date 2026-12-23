@@ -1,5 +1,5 @@
 ---
-title: "RSC Corrugated Boxes from India: UK and US Buyer Sourcing Guide"
+title: "RSC Boxes from India: Sizes, Specs and Buyer's Guide"
 date: "2026-10-02"
 updated: "2026-12-23"
 author: "Jash B."

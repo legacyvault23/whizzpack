@@ -1,5 +1,5 @@
 ---
-title: "4819.10.0040 vs 4819.20.0040: HTS Code for Corrugated Boxes and US Duty (2026)"
+title: "Box HTS Code 4819.10.0040 vs 4819.20.0040: US Duty 2026"
 date: "2026-10-02"
 updated: "2026-12-22"
 author: "Jash B."

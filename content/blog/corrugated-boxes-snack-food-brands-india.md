@@ -1,5 +1,5 @@
 ---
-title: "Corrugated Boxes for Snack Food Brands: Sourcing Secondary Packaging from India"
+title: "Corrugated Boxes for Snack Brands: Shippers and Shelf-Ready"
 date: "2026-10-12"
 updated: "2026-12-23"
 excerpt: "UK and US snack food brands source corrugated secondary packaging from India for shelf-ready displays, e-commerce shipping, and transit outers. A practical guide to board grades, SRP specs, FSC certification, and lead times."

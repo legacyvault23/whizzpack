@@ -1,5 +1,5 @@
 ---
-title: "Bulk Corrugated Boxes for US Brands: Sourcing Factory-Direct from India"
+title: "Bulk Corrugated Boxes for US Brands, Direct from India"
 date: "2026-09-22"
 updated: "2026-12-23"
 excerpt: "US brands sourcing corrugated boxes in volume are increasingly going factory-direct from India to reduce unit costs and improve quality control. This guide explains how bulk sourcing from an Indian corrugated box supplier works, what to expect on quality and lead times, and how to structure your first container order."

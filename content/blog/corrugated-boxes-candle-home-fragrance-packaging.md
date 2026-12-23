@@ -1,5 +1,5 @@
 ﻿---
-title: "Corrugated Boxes for Candle and Home Fragrance Brands: Sourcing Secondary Packaging from India"
+title: "Corrugated Boxes for Candle and Home Fragrance Brands"
 date: "2026-08-25"
 updated: "2026-12-23"
 author: "Jash B."

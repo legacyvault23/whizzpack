@@ -1,5 +1,5 @@
 ﻿---
-title: "Cotton Bags for Organic Seed Farming: Materials, Certifications and Bulk Sourcing from India"
+title: "Cotton Bags for Organic Seed: Materials and Certificates"
 excerpt: "Organic farms in the USA and UK require seed packaging free from synthetic contaminants with documented certification. This guide covers what makes cotton bags right for organic seed operations, what certifications matter (GOTS, USDA NOP, UK Organic), and how to source them from India at scale."
 date: "2026-08-05"
 updated: "2026-12-23"

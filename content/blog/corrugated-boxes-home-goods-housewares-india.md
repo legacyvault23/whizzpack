@@ -1,5 +1,5 @@
 ---
-title: "Corrugated Boxes for Home Goods and Housewares Brands: India Sourcing Guide for UK and US Buyers"
+title: "Corrugated Boxes for Home Goods and Housewares Brands"
 date: "2026-11-02"
 updated: "2026-12-23"
 excerpt: "Ceramics, cookware, soft furnishings, and small appliances all have different packaging requirements. This guide covers board grades, ECT ratings, fragile goods protection, and Amazon FBA compliance for home goods brands sourcing corrugated boxes from India."

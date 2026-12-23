@@ -1,5 +1,5 @@
 ---
-title: "How to Verify Corrugated Box Quality from India: Burst Strength, ECT, and Certificates"
+title: "How to Check Box Quality: Burst Strength, ECT, Certificates"
 date: "2026-10-02"
 updated: "2026-12-23"
 author: "Jash B."

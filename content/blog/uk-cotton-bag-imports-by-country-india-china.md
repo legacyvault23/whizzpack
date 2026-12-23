@@ -1,5 +1,5 @@
 ---
-title: "UK Cotton Bag Imports by Country: India vs China in the 2026 Trade Data"
+title: "UK Cotton Bag Imports: India vs China, 2026 Trade Data"
 date: "2026-12-22"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."

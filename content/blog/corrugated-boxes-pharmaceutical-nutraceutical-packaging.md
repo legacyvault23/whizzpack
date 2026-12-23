@@ -1,5 +1,5 @@
 ﻿---
-title: "Corrugated Boxes for Pharmaceutical and Nutraceutical Brands: Secondary Packaging Guide"
+title: "Corrugated Boxes for Pharma and Nutraceutical Brands"
 date: "2026-08-21"
 updated: "2026-12-23"
 author: "Jash B."

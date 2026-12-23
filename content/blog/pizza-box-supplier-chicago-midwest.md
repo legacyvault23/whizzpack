@@ -1,5 +1,5 @@
 ---
-title: "Pizza Box Supplier for Chicago and the Midwest: Deep Dish, Tavern Style and Detroit Style Boxes Delivered Factory-Direct"
+title: "Pizza Box Supplier for Chicago and the Midwest"
 date: "2026-12-04"
 updated: "2026-12-23"
 author: "Jash B."

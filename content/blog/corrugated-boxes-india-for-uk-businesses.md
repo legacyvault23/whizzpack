@@ -1,5 +1,5 @@
 ---
-title: "Corrugated Boxes from India for UK Businesses: What to Specify, What to Expect"
+title: "Corrugated Boxes from India for UK Businesses: Full Guide"
 date: "2026-11-13"
 updated: "2026-12-23"
 author: "Jash B."

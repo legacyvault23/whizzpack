@@ -1,5 +1,5 @@
 ---
-title: "Pizza Box Supplier for California and Texas: Factory-Direct Delivery to Los Angeles, San Francisco, Houston and Dallas"
+title: "Pizza Box Supplier for California and Texas"
 date: "2026-12-04"
 updated: "2026-12-23"
 author: "Jash B."

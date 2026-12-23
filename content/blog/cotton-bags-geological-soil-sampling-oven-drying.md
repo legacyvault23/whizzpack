@@ -1,5 +1,5 @@
 ---
-title: "Cotton Bags for Geological and Soil Sampling: 105°C Oven Drying, Heat-Resistant Barcode Labels, and Specifications for Mining and Geotechnical Labs"
+title: "Cotton Geological and Soil Sample Bags for 105°C Oven Drying"
 excerpt: "Cotton calico bags are the standard sample container for geological and geotechnical soil sampling because they survive repeated oven drying at 105°C - the temperature required by ASTM D2216 and Australian Standard AS 1289. This guide covers the cotton fabric specifications, heat-resistant barcode label options, drawstring closure requirements, and standard sizes for mining exploration, site investigation, and environmental sampling programmes."
 tags:
   - cotton bags

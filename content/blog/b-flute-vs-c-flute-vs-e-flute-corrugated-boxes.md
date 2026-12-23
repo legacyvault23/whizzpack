@@ -1,5 +1,5 @@
 ﻿---
-title: "B Flute vs C Flute vs E Flute Corrugated Boxes: Which to Specify When Sourcing from India"
+title: "B Flute vs C Flute vs E Flute: Which Box Do You Need?"
 date: "2026-08-07"
 updated: "2026-12-23"
 excerpt: "UK and US buyers sourcing corrugated boxes from India need to specify the flute type correctly - B flute (3mm) for retail and stacking, C flute (4mm) for general sea freight, E flute (1.5mm) for high-print retail packaging. This guide compares all four types on thickness, ECT ratings, and use case so you can write a correct specification for your Indian manufacturer."

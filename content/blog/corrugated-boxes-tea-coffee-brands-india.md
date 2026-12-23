@@ -1,5 +1,5 @@
 ---
-title: "Corrugated Boxes for Tea and Coffee Brands: A Sourcing Guide from India"
+title: "Corrugated Boxes for Tea and Coffee Brands from India"
 date: "2026-09-09"
 updated: "2026-12-23"
 excerpt: "For tea and coffee brands sourcing packaging at scale, corrugated box specifications determine whether products arrive shelf-ready or damaged. A practical guide to flute grades, custom printing, certifications, and factory-direct sourcing from India."

@@ -1,5 +1,5 @@
 ﻿---
-title: "Mailer Boxes for Subscription Brands: Sourcing from India at Scale"
+title: "Mailer Boxes for Subscription Brands from India"
 date: "2026-08-14"
 updated: "2026-12-23"
 author: "Jash B."

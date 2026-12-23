@@ -1,5 +1,5 @@
 ---
-title: "Cotton Bags for Seed Kits and Garden Gift Brands: Sourcing from India to USA and UK"
+title: "Cotton Bags for Seed Kits and Garden Gift Brands"
 date: "2026-12-02"
 updated: "2026-12-23"
 excerpt: "Grow-your-own kits, botanical subscription boxes, and garden gift brands need cotton bags that look premium, hold certification marks, and arrive on time for peak gift season. Here is what US and UK brands need to specify when sourcing factory-direct from India."

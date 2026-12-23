@@ -1,5 +1,5 @@
 ---
-title: "Pizza Box Supplier for New York, New Jersey and Florida: Factory-Direct Delivery to NYC, Philadelphia, Miami and Orlando"
+title: "Pizza Box Supplier for New York, New Jersey and Florida"
 date: "2026-12-04"
 updated: "2026-12-23"
 author: "Jash B."

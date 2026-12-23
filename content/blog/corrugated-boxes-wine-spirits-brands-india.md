@@ -1,5 +1,5 @@
 ---
-title: "Corrugated Boxes for Wine and Spirits Brands: A Sourcing Guide from India"
+title: "Wine Shipping Boxes and Spirits Packaging from India"
 date: "2026-09-10"
 updated: "2026-12-23"
 excerpt: "Wine and spirits brands shipping glass bottles at scale face packaging demands that generic corrugated boxes rarely meet. A practical guide to flute grades, cell partitions, FSC certification, custom printing, and factory-direct sourcing from India."

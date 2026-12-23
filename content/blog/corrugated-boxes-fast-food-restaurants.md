@@ -1,5 +1,5 @@
 ﻿---
-title: "Corrugated Boxes for Fast Food Restaurants and Franchises: Pizza, Burgers, Pastries and Delivery Parcels"
+title: "Fast Food Packaging Boxes: Pizza, Burger, Pastry, Delivery"
 date: "2026-08-19"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US, UK, and the Middle East. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."

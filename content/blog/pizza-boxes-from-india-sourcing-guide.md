@@ -1,5 +1,5 @@
 ﻿---
-title: "Pizza Boxes from India: Sourcing Guide for US Pizzerias and Distributors"
+title: "Pizza Boxes from India: Guide for Pizzerias and Distributors"
 date: "2026-07-15"
 updated: "2026-12-23"
 author: "Jash B."

@@ -1,5 +1,5 @@
 ---
-title: "Corrugated Boxes for Cosmetics and Beauty Brands: Sourcing Factory-Direct from India"
+title: "Corrugated Packaging Boxes for Beauty Products and Cosmetics"
 excerpt: "Beauty brands in the UK, US, and EU are sourcing factory-direct corrugated packaging from India for better margins, custom printing, and sustainable options. Here is what to know before you source."
 date: "2026-08-29"
 updated: "2026-12-23"

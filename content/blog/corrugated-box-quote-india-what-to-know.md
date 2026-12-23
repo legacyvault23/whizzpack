@@ -1,5 +1,5 @@
 ---
-title: "Corrugated Box Quote from India: What US and UK Importers Need to Prepare"
+title: "Corrugated Box Quote from India: What to Prepare"
 date: "2026-09-22"
 updated: "2026-12-23"
 excerpt: "Getting an accurate corrugated box quote from an Indian manufacturer requires more than a box size. This guide walks US and UK importers through the exact specifications to prepare, what a good quote covers, and how to avoid the mistakes that slow down sourcing."

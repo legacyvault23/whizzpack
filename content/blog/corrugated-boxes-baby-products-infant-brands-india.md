@@ -1,5 +1,5 @@
 ---
-title: "Corrugated Boxes for Baby Products and Infant Brands: India Sourcing Guide for UK and US Buyers"
+title: "Corrugated Boxes for Baby Product Brands: Buyer's Guide"
 slug: "corrugated-boxes-baby-products-infant-brands-india"
 date: "2026-11-12"
 updated: "2026-12-23"

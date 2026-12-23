@@ -1,5 +1,5 @@
 ﻿---
-title: "Custom Printed Corrugated Boxes from India: Complete Buyer's Guide for E-Commerce Brands"
+title: "Custom Printed Boxes from India for E-Commerce Brands"
 excerpt: "Planning to source custom printed corrugated boxes from India? This guide covers print methods, eco-certifications, MOQ considerations, and how to choose the right manufacturer for your e-commerce brand."
 date: "2026-08-13"
 updated: "2026-12-23"

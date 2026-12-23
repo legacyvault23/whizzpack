@@ -1,5 +1,5 @@
 ---
-title: "How to Get a Corrugated Box Sample from India: Step-by-Step Process"
+title: "How to Get a Corrugated Box Sample from India"
 date: "2026-10-02"
 updated: "2026-12-23"
 author: "Jash B."

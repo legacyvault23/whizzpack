@@ -1,5 +1,5 @@
 ---
-title: "Pizza Box Anti-Dumping Case 2026: What US Importers Need to Know"
+title: "Pizza Box Anti-Dumping Case 2026: Guide for US Importers"
 date: "2026-12-22"
 updated: "2026-12-23"
 author: "Jash B."

@@ -1,5 +1,5 @@
 ---
-title: "Packaging Supplier in India: MOQ, Lead Times, and Factory-Direct Buying"
+title: "Packaging Supplier in India: MOQ, Lead Times and Payment"
 date: "2026-10-02"
 updated: "2026-12-23"
 author: "Jash B."

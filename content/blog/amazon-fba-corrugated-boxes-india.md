@@ -1,5 +1,5 @@
 ﻿---
-title: "Amazon FBA Corrugated Boxes from India: What You Need to Know Before You Order"
+title: "Amazon FBA Boxes from India: Size, Weight and Label Rules"
 date: "2026-08-07"
 updated: "2026-12-23"
 excerpt: "Sourcing Amazon FBA-compliant corrugated boxes from India can save US and UK sellers 35-50% on packaging costs. Here is what to specify and what to watch for."

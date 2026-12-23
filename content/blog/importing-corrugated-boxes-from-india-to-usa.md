@@ -1,5 +1,5 @@
 ---
-title: "Importing Corrugated Boxes from India to the US: Duties, Lead Times and What to Expect"
+title: "How to Import Corrugated Boxes from India to the USA"
 date: "2026-11-13"
 updated: "2026-12-23"
 author: "Jash B."

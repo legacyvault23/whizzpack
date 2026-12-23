@@ -1,5 +1,5 @@
 ﻿---
-title: "Drawstring Cotton Bags for Seeds: MOQ, Fabric Weights, Cord Types and Print Options"
+title: "Drawstring Bags for Seeds: Fabric, Cord and Print Options"
 date: "2026-07-25"
 updated: "2026-12-23"
 author: "Jash B."

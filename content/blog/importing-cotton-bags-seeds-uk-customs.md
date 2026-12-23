@@ -1,5 +1,5 @@
 ﻿---
-title: "Importing Cotton Bags for Seeds to the UK: Commodity Codes, Duty Rates and Customs Process"
+title: "Importing Cotton Bags to the UK: Commodity Codes and Duty"
 date: "2026-08-30"
 updated: "2026-12-23"
 excerpt: "UK seed brands importing cotton bags from India face a straightforward customs process once you know the commodity code, the 0% duty rate under the UK-India trade agreement, and what documents your supplier must provide. This guide covers the complete UK customs process."
