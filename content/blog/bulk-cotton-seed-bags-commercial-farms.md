@@ -96,8 +96,6 @@ Depending on your market and customer base, one or more of these certifications 
 
 **GOTS (Global Organic Textile Standard):** The most rigorous organic certification for textiles. Requires certified organic cotton at source, as well as environmental and social standards throughout the supply chain. Relevant if you are supplying seed bags to certified organic farming operations. Not all Indian suppliers carry this; confirm availability before specifying it.
 
-**ISO 9001:** Quality management certification at the manufacturer level. Confirms consistent production standards but does not certify the product itself. Useful as a baseline supplier qualification.
-
 **Phytosanitary Certificate:** Required for cotton bags being imported into countries with plant biosecurity regulations. If importing into the USA, UK, or Australia, your supplier should be familiar with issuing phytosanitary certificates for cotton goods. This is a document, not a certification of the product, and must be obtained per shipment.
 
 For most US and UK commercial buyers, OEKO-TEX Standard 100 compliance on the cotton is sufficient. GOTS should only be specified if your downstream customers actively require it, as it significantly narrows the supplier pool and typically adds lead time.

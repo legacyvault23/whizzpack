@@ -72,28 +72,22 @@ function SamplePopup() {
     setSending(true);
     setError(false);
     const fd = new FormData(e.target);
-    const payload = {
-      _subject: 'Free Sample Request - ' + (fd.get('product') || '') + ' | Whizzpack',
-      _cc: 'jash.bavishi1@gmail.com,contact@whizzpack.in',
-      _captcha: 'false',
-      _template: 'table',
-      _replyto: fd.get('email') || '',
-      Name: fd.get('name') || '',
-      Email: fd.get('email') || '',
-      'Product Interest': fd.get('product') || '',
-      Source: 'Exit Intent Popup'
-    };
+    const product = fd.get('product') || '';
+    const codes = { 'Corrugated Boxes': 'corrugated-boxes', 'Pizza Boxes': 'pizza-boxes' };
     try {
-      const res = await fetch('https://formsubmit.co/ajax/parthashara58@gmail.com', {
+      const res = await fetch('/api/wp-inquiry', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(payload)
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: fd.get('name') || '',
+          email: fd.get('email') || '',
+          product: codes[product] || 'cotton-bags',
+          message: 'Free sample request. Product interest: ' + product
+        })
       });
-      const data = await res.json();
-      if (data.success === 'true' || data.success === true) {
-        setSubmitted(true);
-        setTimeout(() => setShow(false), 3500);
-      } else throw new Error('failed');
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      setSubmitted(true);
+      setTimeout(() => setShow(false), 3500);
     } catch {
       setError(true);
     } finally {
@@ -143,13 +137,14 @@ function SamplePopup() {
               Get a Free Sample<br/>Before You Commit
             </h2>
             <p style={{fontSize:'.88rem',color:'#6B7280',lineHeight:1.65,margin:'0 0 22px'}}>
-              We ship samples to the USA and UK so you can check the quality before placing your order. No obligation.
+              Samples are free, so you can check the quality before placing your order. No obligation.
             </p>
             <form onSubmit={handleSubmit}>
               <input type="text" name="name" placeholder="Your name" required style={inp} />
               <input type="email" name="email" placeholder="Work email" required style={inp} />
               <select name="product" style={{...inp, marginBottom:'20px', background:'#fff', color:'#1a1a2e', cursor:'pointer'}}>
                 <option value="Cotton Bags for Seeds">Cotton Bags for Seeds</option>
+                <option value="Cotton Dust Bags and Pouches">Cotton Dust Bags and Pouches</option>
                 <option value="Corrugated Boxes">Corrugated Boxes</option>
                 <option value="Pizza Boxes">Pizza Boxes</option>
               </select>
@@ -158,11 +153,11 @@ function SamplePopup() {
                 disabled={sending}
                 style={{width:'100%',background:'#F05A28',color:'#fff',border:'none',borderRadius:'8px',padding:'14px',fontSize:'.95rem',fontWeight:700,cursor:sending?'not-allowed':'pointer',fontFamily:'inherit',opacity:sending?0.72:1,transition:'opacity .2s'}}
               >
-                {sending ? 'Sending...' : 'Request Free Sample →'}
+                {sending ? 'Sending, please wait...' : 'Request Free Sample →'}
               </button>
               {error && (
                 <p style={{color:'#F05A28',fontSize:'.8rem',margin:'10px 0 0',textAlign:'center'}}>
-                  Something went wrong. Please try again.
+                  Not sent. Please try again, or email contact@whizzpack.in.
                 </p>
               )}
             </form>
@@ -172,7 +167,7 @@ function SamplePopup() {
             <div style={{width:'56px',height:'56px',background:'rgba(26,107,58,.1)',borderRadius:'50%',display:'flex',alignItems:'center',justifyContent:'center',margin:'0 auto 16px',fontSize:'1.5rem',color:'#1A6B3A'}}>&#10003;</div>
             <h3 style={{color:'#0F1F4B',fontWeight:800,fontSize:'1.2rem',margin:'0 0 10px'}}>Sample request received!</h3>
             <p style={{color:'#6B7280',fontSize:'.9rem',margin:0,lineHeight:1.6}}>
-              We'll be in touch within 24 hours to arrange your sample shipment.
+              We'll be in touch within 24 hours to confirm your sample details.
             </p>
           </div>
         )}

@@ -62,7 +62,7 @@ Food brands face tighter certification requirements than general retail. Corruga
 
 **Recycled content declaration** - Eco-conscious tea and coffee brands often want corrugated boxes with a specified minimum recycled content. Indian factories producing for export typically use Kraft liner with 70-100% recycled fibre content and can provide a material declaration for sustainability reporting requirements.
 
-**ISO 9001** - Quality management certification. A baseline requirement for buyers who need consistent grammage, print registration, and dimensional tolerances across repeat orders.
+**Test reports** - ECT, burst strength and GSM results for your order. Ask for these if you need consistent grammage, print registration, and dimensional tolerances across repeat orders.
 
 ## What to Ask Your Indian Corrugated Manufacturer
 

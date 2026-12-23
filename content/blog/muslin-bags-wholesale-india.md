@@ -154,8 +154,6 @@ When sourcing muslin bags from India for retail or food applications, the follow
 
 **GOTS (Global Organic Textile Standard):** Covers the entire supply chain from cotton growing through textile manufacturing. Required if you want to make an organic cotton claim on your product. See our guide on [organic Cotton Bags for Seeds](/cotton-seed-bags/organic) for more on GOTS certification in agricultural contexts.
 
-**ISO 9001:** Indicates quality management system certification at the manufacturing facility. Not a product standard, but a useful baseline indicator of a well-managed manufacturer.
-
 **FSC or BCI (Better Cotton Initiative):** Covers the sourcing of the raw cotton fibre. BCI-certified cotton comes from farms that have met improved farming practice standards for water use, pesticide use, and worker welfare.
 
 ---

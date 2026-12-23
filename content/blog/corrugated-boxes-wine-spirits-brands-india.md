@@ -77,7 +77,7 @@ For brands developing branded corrugated packaging for the first time, our [cust
 
 **Food contact compliance.** Corrugated boxes for wine and spirits do not contact the product directly - the bottle, cork, and capsule provide full separation. However, large retail buyers sometimes require a food-contact statement for packaging used alongside consumable products. Indian export factories can supply food-contact board declarations on request.
 
-**ISO 9001.** Quality management certification is a baseline for buyers who need consistent dimensional tolerances and print registration across repeat orders. For a wine merchant receiving cases across multiple production runs, consistency is critical for storage and retail display.
+**Test reports.** Ask for ECT, burst strength and GSM results with each order if you need consistent dimensional tolerances and print registration across repeat orders. For a wine merchant receiving cases across multiple production runs, consistency is critical for storage and retail display.
 
 **Recycled content declaration.** FSC-certified Kraft liner with 70 to 100 percent recycled fibre content is standard from most Indian mills producing for the export market. Brands communicating sustainable packaging choices to wholesale buyers or retail customers can request a recycled content declaration for each production run.
 

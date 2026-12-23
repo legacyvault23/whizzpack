@@ -75,8 +75,8 @@ A manufacturer who tests their own production should be able to provide:
 "What is your rejection or defect rate?"
 No good answer here except a specific, measured figure. A manufacturer who cannot tell you their defect rate is not measuring it, which means they are not managing it.
 
-"Do you have ISO 9001 certification?"
-ISO 9001 is a quality management system certification, not a product quality guarantee, but it indicates that the factory has documented processes and is audited by an external body. It is a meaningful baseline.
+"Can we send an inspector before the goods leave?"
+A pre-shipment inspection by a third party such as SGS or Bureau Veritas checks your actual order, not the factory in general. A supplier that agrees to this without hesitation is a good sign.
 
 ### Export experience
 
@@ -127,8 +127,6 @@ Before placing a production order, always request samples. Here is how to run th
 
 For corrugated boxes going to US or UK buyers, the following certifications are commercially relevant:
 
-**ISO 9001:** Quality management system. Standard for reputable manufacturers.
-
 **FSC (Forest Stewardship Council):** Certifies that the virgin fibre content in the liner paper comes from responsibly managed forests. Increasingly required by retailers and brands with sustainability commitments.
 
 **BIS (Bureau of Indian Standards):** For corrugated boxes specifically, BIS IS 1060 covers the Indian standard for fibreboard boxes. Most export-focused manufacturers test to TAPPI/ASTM standards instead, which are internationally recognised.
@@ -174,7 +172,7 @@ Ask for the factory's GST registration number and cross-reference it on the Indi
 
 **What certifications should a corrugated box manufacturer in India hold?**
 
-For export to the US and UK, look for: ECT (Edge Crush Test) and burst strength test capability - the factory must be able to produce test certificates per order. ISO 9001:2015 certification indicates a documented quality management system. FSC (Forest Stewardship Council) certification is available from some Indian mills and relevant for buyers with sustainability requirements. OEKO-TEX is not typically required for corrugated boxes but may apply to cotton bags from the same supplier.
+For export to the US and UK, look for: ECT (Edge Crush Test) and burst strength test capability - the factory must be able to produce test certificates per order. FSC (Forest Stewardship Council) certification is available from some Indian mills and relevant for buyers with sustainability requirements. OEKO-TEX is not typically required for corrugated boxes but may apply to cotton bags from the same supplier.
 
 **What is the typical MOQ when ordering corrugated boxes from an Indian manufacturer?**
 

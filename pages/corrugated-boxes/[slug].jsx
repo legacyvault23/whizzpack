@@ -25,7 +25,7 @@ const PAGES = {
       { label: 'Size Range', value: 'Custom: up to 1200mm x 800mm x 800mm' },
       { label: 'MOQ', value: '5,000 units per size' },
       { label: 'Lead Time', value: '18-25 working days from approved sample' },
-      { label: 'Certifications', value: 'ISO 9001:2015, FSC available on request' },
+      { label: 'Certifications', value: 'FSC available on request, test reports with every order' },
     ],
     benefits: [
       { title: 'Flat-Pack Freight Savings', body: 'RSC boxes ship flat, reducing ocean freight volume by up to 80% compared to pre-assembled boxes - a critical cost advantage for USA and UK importers on 20ft and 40ft container orders.' },

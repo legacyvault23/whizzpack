@@ -119,7 +119,7 @@ Water-based printing inks and soy-based coatings are standard at quality Indian 
 
 ## Minimum Order and Lead Times
 
-Whizzpack supplies corrugated boxes to UK and US buyers from a minimum order quantity of 5,000 units. Custom-printed options, FSC-certified board, and test certificates to TAPPI or ISO standards are all available. Standard production lead time from confirmed specification to ready-for-shipment is 18-22 working days.
+Whizzpack supplies corrugated boxes to UK and US buyers from a minimum order quantity of 5,000 units. Custom-printed options, FSC-certified board, and ECT and burst strength test reports are all available. Standard production lead time from confirmed specification to ready-for-shipment is 18-22 working days.
 
 [Contact Whizzpack](/about) with your product weight, box dimensions, and destination market to receive a board grade recommendation and sample before committing to a full order.
 

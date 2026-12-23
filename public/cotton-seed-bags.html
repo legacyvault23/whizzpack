@@ -1138,7 +1138,7 @@ nav .logo-img{height:46px}
       <div class="step-card anim">
         <div class="step-num">02</div>
         <h3>Receive Quote and Sample</h3>
-        <p>We send a detailed price quote within 24 hours. We can ship physical samples to your US address before you commit to a bulk order.</p>
+        <p>We send a detailed price quote within 24 hours. Free physical samples are available before you commit to a bulk order.</p>
       </div>
       <div class="step-card anim">
         <div class="step-num">03</div>
@@ -1496,7 +1496,7 @@ nav .logo-img{height:46px}
       </details>
       <details style="background:#fff">
         <summary>How do I start the ordering process for cotton bags for seeds from India?</summary>
-        <div style="padding:0 28px 22px;font-size:.95rem;color:var(--gray);line-height:1.75"><p>Fill in the enquiry form on this page or reach us via WhatsApp at +91 83209 07574. Share your bag dimensions, fabric weight, closure style, print artwork (if any), quantity, and destination port. We will respond within 24 hours with a quotation and sample timeline. Physical samples can be air-shipped for approval before production begins.</p></div>
+        <div style="padding:0 28px 22px;font-size:.95rem;color:var(--gray);line-height:1.75"><p>Fill in the enquiry form on this page or reach us via WhatsApp at +91 83209 07574. Share your bag dimensions, fabric weight, closure style, print artwork (if any), quantity, and destination port. We will respond within 24 hours with a quotation and sample timeline. Free physical samples are available for approval before production begins.</p></div>
       </details>
     </div>
   </div>
@@ -1575,7 +1575,7 @@ nav .logo-img{height:46px}
         </div>
         <div class="sbox">
           <h4>Request a Free Sample</h4>
-          <p>Not ready to order yet? Request a complimentary sample box in the grade and size most relevant to your product. We ship samples to the USA and UK at no charge.</p>
+          <p>Not ready to order yet? We provide free sample bags, so you can check the fabric, stitching and print first.</p>
           <a href="mailto:contact@whizzpack.in?subject=Sample%20Request%20-%20Whizzpack" class="btn bw">Request a Sample</a>
         </div>
       </div>
@@ -1855,7 +1855,7 @@ if(lenis)lenis.on('scroll',upd);else window.addEventListener('scroll',upd,{passi
     <div id="wz-ei-form-wrap">
       <span style="display:inline-block;font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#1A6B3A;background:rgba(26,107,58,.08);border:1px solid rgba(26,107,58,.2);padding:4px 12px;border-radius:100px;margin-bottom:14px;">Before You Go</span>
       <h2 style="font-size:1.45rem;font-weight:800;color:#0F1F4B;line-height:1.2;margin:0 0 10px;">Get a Free Sample<br>Before You Commit</h2>
-      <p style="font-size:.88rem;color:#6B7280;line-height:1.65;margin:0 0 22px;">We ship samples to the USA and UK so you can check the quality before placing your order. No obligation.</p>
+      <p style="font-size:.88rem;color:#6B7280;line-height:1.65;margin:0 0 22px;">Samples are free, so you can check the quality before placing your order. No obligation.</p>
       <form id="wz-ei-form">
         <input type="text" name="name" placeholder="Your name" required style="width:100%;padding:12px 14px;border:1.5px solid #E5E7EB;border-radius:8px;font-size:.9rem;font-family:inherit;outline:none;box-sizing:border-box;display:block;margin-bottom:12px;">
         <input type="email" name="email" placeholder="Work email" required style="width:100%;padding:12px 14px;border:1.5px solid #E5E7EB;border-radius:8px;font-size:.9rem;font-family:inherit;outline:none;box-sizing:border-box;display:block;margin-bottom:12px;">
@@ -1871,7 +1871,7 @@ if(lenis)lenis.on('scroll',upd);else window.addEventListener('scroll',upd,{passi
     <div id="wz-ei-success" style="display:none;text-align:center;padding:24px 0;">
       <div style="width:56px;height:56px;background:rgba(26,107,58,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:1.5rem;color:#1A6B3A;">&#10003;</div>
       <h3 style="color:#0F1F4B;font-weight:800;font-size:1.2rem;margin:0 0 10px;">Sample request received!</h3>
-      <p style="color:#6B7280;font-size:.9rem;margin:0;line-height:1.6;">We'll be in touch within 24 hours to arrange your sample shipment.</p>
+      <p style="color:#6B7280;font-size:.9rem;margin:0;line-height:1.6;">We'll be in touch within 24 hours to confirm your sample details.</p>
     </div>
   </div>
 </div>
@@ -1907,7 +1907,7 @@ if(lenis)lenis.on('scroll',upd);else window.addEventListener('scroll',upd,{passi
   if(form)form.addEventListener('submit',function(e){
     e.preventDefault();
     var fd=new FormData(form);
-    btn.disabled=true;btn.textContent='Sending...';btn.style.opacity='0.72';
+    btn.disabled=true;btn.textContent='Sending, please wait...';btn.style.opacity='0.72';
     if(err)err.style.display='none';
     var eiProdMap={'Cotton Bags for Seeds':'cotton-bags','Corrugated Boxes':'corrugated-boxes','Pizza Boxes':'pizza-boxes'};
     var eiProd=fd.get('product')||'';
@@ -1921,7 +1921,8 @@ if(lenis)lenis.on('scroll',upd);else window.addEventListener('scroll',upd,{passi
       method:'POST',
       headers:{'Content-Type':'application/json'},
       body:JSON.stringify(payload)
-    }).then(function(){
+    }).then(function(r){
+      if(!r.ok)throw new Error('HTTP '+r.status);
       if(fw)fw.style.display='none';
       if(sc)sc.style.display='block';
       setTimeout(dismiss,3500);

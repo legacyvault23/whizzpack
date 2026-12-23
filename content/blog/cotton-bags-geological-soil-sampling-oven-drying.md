@@ -196,7 +196,7 @@ When requesting a quotation for geological sample bags from an Indian manufactur
 - Print method: screen print or thermal transfer (if sequential)
 - Quantity per size
 - Delivery port: specify Australian port (Melbourne, Brisbane, Perth) or UK/US equivalent
-- Certification required: OEKO-TEX, ISO 9001, other
+- Certification required: OEKO-TEX, GOTS, other
 
 A clear specification upfront reduces sample round-trip time. [Contact Whizzpack](/#contact) to discuss your geological sampling bag requirements and request a sample.
 
@@ -220,7 +220,7 @@ Minimum order at Whizzpack is 5,000 units per size. Custom dimensions, 100% cott
 
 **Are Indian cotton bags certified to any standard relevant to laboratory use?**
 
-OEKO-TEX Standard 100 certification is available and certifies that the fabric and thread contain no harmful substances. ISO 9001 covers the manufacturing quality management system. For analytical chemistry programmes with strict contamination requirements, virgin unbleached cotton with OEKO-TEX certification is the appropriate specification.
+OEKO-TEX Standard 100 certification is available and certifies that the fabric and thread contain no harmful substances. For analytical chemistry programmes with strict contamination requirements, virgin unbleached cotton with OEKO-TEX certification is the appropriate specification.
 
 **What is the difference between geological sample bags and standard cotton seed bags?**
 

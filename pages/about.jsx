@@ -7,7 +7,7 @@ const schema = JSON.stringify({
   "@type": "AboutPage",
   "name": "About Whizzpack - Corrugated Box & Cotton Bag for Seeds Manufacturer India",
   "url": "https://www.whizzpack.in/about",
-  "description": "Whizzpack is a factory-direct manufacturer and exporter of corrugated boxes and Cotton Bags for Seeds from Rajkot, Gujarat, India. ISO certified. Serving importers in USA, UK, and worldwide since 2021.",
+  "description": "Whizzpack is a factory-direct manufacturer and exporter of corrugated boxes and Cotton Bags for Seeds from Rajkot, Gujarat, India. Free samples and pre-shipment inspection. Serving importers in USA, UK, and worldwide since 2021.",
   "breadcrumb": {
     "@type": "BreadcrumbList",
     "itemListElement": [
@@ -51,7 +51,7 @@ export default function About({ navHtml, footerHtml }) {
   return (
     <Layout
       title="About Whizzpack | Packaging Manufacturer Exporting to USA & UK | Rajkot, India"
-      description="Whizzpack is a factory-direct manufacturer and exporter of corrugated boxes and Cotton Bags for Seeds from Rajkot, Gujarat, India. ISO certified. Serving importers in USA, UK, and worldwide since 2021."
+      description="Whizzpack is a factory-direct manufacturer and exporter of corrugated boxes and Cotton Bags for Seeds from Rajkot, Gujarat, India. Free samples and pre-shipment inspection. Serving importers in USA, UK, and worldwide since 2021."
       canonical="https://www.whizzpack.in/about"
       ogType="website"
       ogImage="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=1200&auto=format&fit=crop&q=80"
@@ -237,8 +237,8 @@ export default function About({ navHtml, footerHtml }) {
           <div className="certifications">
             {[
               {
-                title: "ISO 9001 Certified",
-                desc: "Quality management systems certified to ISO 9001 standards. Consistent production quality from order to dispatch.",
+                title: "Pre-Shipment Inspection",
+                desc: "You approve a sample before bulk production, and we inspect every order before it is packed. Test reports are available on request.",
                 icon: <path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
               },
               {
@@ -317,7 +317,7 @@ export default function About({ navHtml, footerHtml }) {
               {
                 n: "06",
                 title: "Quality Without Borders",
-                desc: "ISO-certified production with pre-shipment quality inspection on every order. Our boxes arrive at your destination meeting the same standard they left our floor."
+                desc: "Pre-shipment quality inspection on every order. Our boxes arrive at your destination meeting the same standard they left our floor."
               }
             ].map((v, i) => (
               <div className="value-card" key={i}>

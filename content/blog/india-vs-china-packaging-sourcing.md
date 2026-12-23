@@ -90,7 +90,7 @@ India is noticeably faster to UK ports. China and India are roughly equivalent t
 
 China's corrugated packaging industry ranges from very high quality to very low quality, with a large middle tier producing to inconsistent standards. US and UK buyers who have had quality problems with Chinese packaging suppliers typically experienced them from lower-tier factories accessible via Alibaba or trade show contacts.
 
-India's corrugated manufacturing industry - centred in Gujarat and Maharashtra - has a smaller but more consistently mid-to-high tier. The factories exporting to the US and UK tend to be established operations with international quality documentation (ECT and burst strength test certificates, ISO 9001).
+India's corrugated manufacturing industry - centred in Gujarat and Maharashtra - has a smaller but more consistently mid-to-high tier. The factories exporting to the US and UK tend to be established operations with international quality documentation (ECT and burst strength test certificates).
 
 That said: both countries have good and bad factories. The correct process is the same regardless of source country: request test certificates, get physical samples, and verify before production.
 

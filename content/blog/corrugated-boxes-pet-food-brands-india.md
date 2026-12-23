@@ -66,7 +66,7 @@ If your packaging agency or retail buyer specifies "food-contact grade" board, t
 
 **FSC (Forest Stewardship Council):** Most major UK and US pet food retailers - including Pets at Home, PetSmart, and Chewy - require FSC-certified packaging or are actively moving toward it. FSC certifies the paper fibre in the board, not the design. Whizzpack holds FSC chain-of-custody certification, meaning our corrugated boxes can carry the FSC Mix or FSC 100% label.
 
-**ISO 22000 / FSSC 22000:** These food safety management certifications apply primarily to the board mill, not the box converter. If your QA team requests FSSC 22000 from the corrugated box supplier, clarify whether they mean the mill (which supplies board) or the converter (which cuts and prints boxes). Most Indian box manufacturers are ISO 9001 certified.
+**FSSC 22000:** This food safety management certification applies primarily to the board mill, not the box converter. If your QA team requests FSSC 22000 from the corrugated box supplier, clarify whether they mean the mill (which supplies board) or the converter (which cuts and prints boxes).
 
 **GMP:** Good Manufacturing Practice compliance for the box plant applies mainly to pharmaceutical packaging. For pet food secondary packaging, GMP is not a standard requirement, though some premium natural pet food brands apply similar documentation.
 

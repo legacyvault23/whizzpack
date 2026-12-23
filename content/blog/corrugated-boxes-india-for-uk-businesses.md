@@ -30,7 +30,7 @@ The main areas where UK buyers need to actively specify requirements:
 
 **UK pallet dimensions.** The standard UK pallet is 1200 x 1000mm, slightly different from the EU Euro pallet at 1200 x 800mm. If your boxes will be palletised in the UK for retail delivery or warehouse storage, specifying that your box design should fit the 1200 x 1000mm UK standard maximises truck utilisation and reduces double-handling at goods-in. Indian factories produce to whatever pallet dimension you specify - they do not default to UK.
 
-**British Retail Consortium (BRCGS) packaging if applicable.** If you are supplying a UK major retailer (Tesco, Sainsbury's, ASDA, Morrisons, M&S, Waitrose) and the corrugated box will be used for primary or secondary food packaging, the retailer may require the manufacturer to hold BRCGS Packaging Materials certification (or equivalent). Most large Indian corrugated manufacturers hold BRC/IOP or ISO 22000 certification for food-contact secondary packaging. Ask for the certificate number and verify it on the BRCGS directory before ordering.
+**British Retail Consortium (BRCGS) packaging if applicable.** If you are supplying a UK major retailer (Tesco, Sainsbury's, ASDA, Morrisons, M&S, Waitrose) and the corrugated box will be used for primary or secondary food packaging, the retailer may require the manufacturer to hold BRCGS Packaging Materials certification (or equivalent). Most large Indian corrugated manufacturers hold BRC/IOP certification for food-contact secondary packaging. Ask for the certificate number and verify it on the BRCGS directory before ordering.
 
 **FSC chain-of-custody for UK retailers.** UK major grocery retailers and homeware chains increasingly require FSC-certified packaging from suppliers as part of their own sustainability reporting. Indian corrugated manufacturers with FSC certification can supply FSC-labelled board and provide the FSC chain-of-custody certificate. Specify "FSC Mix or FSC 100% certified board with accompanying CoC documentation" in your purchase order if your retailer or brand requires it.
 
@@ -55,7 +55,6 @@ When sending an inquiry to an Indian corrugated manufacturer for a UK-destined o
 **Certifications required:**
 - FSC (chain-of-custody): yes/no
 - BRCGS Packaging: yes/no (required for food contact secondary packaging into major UK grocery)
-- ISO 9001: usually yes for any new supplier
 - Recycled content declaration: yes (for UK EPR)
 
 **Pallet configuration:** How many boxes per pallet, how many layers high, pallet dimensions (1200 x 1000mm for UK).

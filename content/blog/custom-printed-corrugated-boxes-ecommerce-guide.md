@@ -21,7 +21,7 @@ This guide walks you through everything you need to know before placing your fir
 
 India is one of the world's largest manufacturers of corrugated packaging. The country's corrugated board industry produces over 3 million metric tonnes per year, with a significant share destined for export markets. Here is what makes India a preferred sourcing destination:
 
-**Strong manufacturing infrastructure:** India has hundreds of FSC-certified, ISO 9001-compliant corrugated box manufacturers with modern printing presses capable of flexographic, offset lithographic, and digital printing.
+**Strong manufacturing infrastructure:** India has hundreds of FSC-certified corrugated box manufacturers with modern printing presses capable of flexographic, offset lithographic, and digital printing.
 
 **Eco-friendly raw materials:** Many Indian manufacturers use recycled kraft paper made from post-consumer waste. Leading suppliers also source board certified under the Forest Stewardship Council (FSC) programme, ensuring responsibly managed forestry at every step.
 
@@ -162,7 +162,7 @@ Here is a quick checklist for vetting a potential supplier:
 
 **2. Sample order:** Always request printed samples before placing a production order. This reveals print registration accuracy, board quality, and dimensional consistency.
 
-**3. Certifications:** Verify FSC, ISO 9001, and any industry-specific certifications relevant to your market.
+**3. Certifications:** Verify FSC and any industry-specific certifications relevant to your market.
 
 **4. References:** Ask for references from customers in your region (UK, USA, EU). A supplier experienced with export compliance reduces risk considerably.
 

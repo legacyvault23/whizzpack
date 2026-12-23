@@ -857,7 +857,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
       <div class="wc anim">
         <div class="wn">05</div>
         <h3>Sample Before Production</h3>
-        <p>Printed samples in your exact dimensions air-shipped within 5-7 days. Full production starts only after your team signs off on the sample.</p>
+        <p>Free printed samples in your exact dimensions, ready within 5-7 days. Full production starts only after your team signs off on the sample.</p>
       </div>
       <div class="wc anim">
         <div class="wn">06</div>
@@ -961,7 +961,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
       <div class="pstep anim">
         <div class="snum">2</div>
         <h3>Sample Approval</h3>
-        <p>Printed sample in your exact dimensions delivered by air in 5-7 days. We produce only after sign-off.</p>
+        <p>Free printed sample in your exact dimensions, ready in 5-7 days. We produce only after sign-off.</p>
       </div>
       <div class="pstep anim">
         <div class="snum">3</div>
@@ -1021,11 +1021,11 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
       </div>
       <div class="faq-item">
         <div class="faq-q">How long does production take?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></div>
-        <div class="faq-a">Standard production is 15-20 working days after artwork approval. Printed samples in your exact dimensions are air-shipped within 5-7 working days. Full production begins only after your written sample approval. We also offer expedited production for urgent requirements - contact us to discuss.</div>
+        <div class="faq-a">Standard production is 15-20 working days after artwork approval. Free printed samples in your exact dimensions are ready within 5-7 working days. Full production begins only after your written sample approval. We also offer expedited production for urgent requirements - contact us to discuss.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Can I see a sample before ordering?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></div>
-        <div class="faq-a">Yes, always. We produce printed sample boxes in your exact dimensions and ship them by air within 5-7 working days. Full production never begins without your written sample approval. Sample cost is typically nominal and credited back against your first production order.</div>
+        <div class="faq-a">Yes, always. We provide free printed sample boxes in your exact dimensions, ready within 5-7 working days. Full production never begins without your written sample approval.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q">Do you export pizza boxes internationally?<span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></div>
@@ -1079,7 +1079,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
     <div class="sh tc anim">
       <span class="stag">Free Samples</span>
       <h2>Try Before You Order</h2>
-      <p>Printed sample boxes to your exact spec, air-shipped to your door within 5-7 days. No commitment required.</p>
+      <p>Printed sample boxes to your exact spec, ready within 5-7 days. No commitment required.</p>
     </div>
     <div class="smp-grid">
       <div class="smp-left anim">
@@ -1090,7 +1090,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
         </div>
         <div class="smp-perk">
           <div class="smp-icon"><svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></div>
-          <div class="smp-perk-text"><strong>Air-shipped in 5-7 days</strong><span>DHL or FedEx to anywhere in the world</span></div>
+          <div class="smp-perk-text"><strong>Ready in 5-7 days</strong><span>We confirm the timing when you send your request</span></div>
         </div>
         <div class="smp-perk">
           <div class="smp-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
@@ -1107,7 +1107,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
         <div class="smp-success" id="smpSuccess">
           <svg viewBox="0 0 24 24" style="width:52px;height:52px;stroke:#16a34a;fill:none;stroke-width:1.5;margin-bottom:14px;display:block;margin-left:auto;margin-right:auto"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
           <h3 style="color:var(--navy);font-size:1.1rem;font-weight:800;margin-bottom:8px">Sample Request Received</h3>
-          <p style="color:var(--gray);font-size:.87rem">We will confirm your sample and shipping details within 24 hours.</p>
+          <p style="color:var(--gray);font-size:.87rem">We will confirm your sample details within 24 hours.</p>
         </div>
         <form id="sampleForm" novalidate>
           <input type="hidden" name="enquiry_type" value="SAMPLE REQUEST">
@@ -1625,8 +1625,8 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
     });
   })();
 
-  /* Exit intent popup */
-  (function(){
+  /* Exit intent popup. Its markup comes after this script, so wait for the page */
+  document.addEventListener('DOMContentLoaded',function(){
     if(sessionStorage.getItem('ei_shown'))return;
     var overlay=document.getElementById('eiOverlay');
     if(!overlay)return;
@@ -1652,11 +1652,11 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
       sendEnquiry(form)
         .then(function(r){
           if(r.ok){form.hidden=true;document.getElementById('eiSuccess').hidden=false;}
-          else{btn.textContent='Send Me a Free Sample →';btn.disabled=false;}
+          else{btn.textContent='Not sent. Please try again';btn.disabled=false;}
         })
-        .catch(function(){btn.textContent='Send Me a Free Sample →';btn.disabled=false;});
+        .catch(function(){btn.textContent='Not sent. Please try again';btn.disabled=false;});
     });
-  })();
+  });
 
   /* Form submit */
   var form=document.getElementById('enqForm'),msg=document.getElementById('formMsg');
@@ -1764,12 +1764,12 @@ footer{background:var(--navy);color:rgba(255,255,255,.62);padding:64px 0 0}
   <div class="ei-box">
     <button class="ei-close" id="eiClose" aria-label="Close">&times;</button>
     <span class="ei-stag">Before you go</span>
-    <h3>Get a Free Sample Box Shipped to You</h3>
-    <p>Your exact spec, printed with your logo. Air-shipped within 5-7 days. No commitment.</p>
+    <h3>Get a Free Sample Box</h3>
+    <p>Your exact spec, printed with your logo. Ready within 5-7 days. No commitment.</p>
     <div class="ei-success" id="eiSuccess" hidden>
       <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
       <h3>You're in - check your inbox</h3>
-      <p>We will confirm your sample and shipping details within 24 hours.</p>
+      <p>We will confirm your sample details within 24 hours.</p>
     </div>
     <form id="eiForm" novalidate>
       <input type="hidden" name="enquiry_type" value="SAMPLE REQUEST - EXIT INTENT">
