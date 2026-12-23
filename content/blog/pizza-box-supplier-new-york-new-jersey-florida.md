@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["pizza box supplier New York", "pizza box supplier NYC", "pizza box supplier New Jersey", "pizza box supplier Miami", "pizza box supplier Florida", "wholesale pizza boxes Philadelphia"]
-excerpt: "New York has the densest pizzeria market in the US and Florida is one of the fastest growing. How pizzerias and distributors in NYC, Long Island, New Jersey, Philadelphia, Miami, Orlando, and Tampa source custom pizza boxes factory-direct, including 18 inch New York slice boxes and New York's PFAS rules."
+excerpt: "Custom pizza boxes for NYC, New Jersey, Philadelphia, Miami and Orlando, including 18 inch slice boxes. See sizes, ports and New York PFAS rules."
 ogImage: "https://images.unsplash.com/photo-1634055789731-c73fbbe3e0dc?w=1200&auto=format&fit=crop&q=80"
 ---
 

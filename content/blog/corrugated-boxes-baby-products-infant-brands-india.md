@@ -4,7 +4,7 @@ slug: "corrugated-boxes-baby-products-infant-brands-india"
 date: "2026-11-12"
 updated: "2026-12-23"
 author: "Jash B."
-excerpt: "UK and US baby brands sourcing corrugated boxes from India need non-toxic inks, FSC certification, and Amazon FBA compliance baked into every spec. This guide covers board grades by product category, safety ink standards, cell dividers for glass bottles, and what to get right before your first order."
+excerpt: "Boxes for baby products: board grades by product, non-toxic inks, dividers for glass bottles, FSC board and Amazon FBA rules for UK and US brands."
 tags: ["corrugated boxes", "baby products", "infant brands", "India sourcing", "Amazon FBA", "FSC", "eco-friendly packaging", "UK import", "US buyers"]
 ogImage: "https://images.pexels.com/photos/26509808/pexels-photo-26509808.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---

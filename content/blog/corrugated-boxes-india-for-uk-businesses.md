@@ -10,7 +10,7 @@ tags:
   - corrugated box specification UK
   - UK retailer packaging compliance
   - India packaging sourcing UK
-excerpt: "UK brands, DTC businesses, and retailers sourcing corrugated boxes from India need to get the specification right for UK retailer compliance, UK pallet standards, and FSC requirements. This guide covers what to specify when ordering from an Indian manufacturer, how UK retailer packaging rules translate into box specifications, and what a first order looks like in practice."
+excerpt: "Import corrugated boxes from India to the UK: box specs, retailer rules, FSC, samples, commodity code, customs steps, ports and packaging waste rules."
 ogImage: "https://images.pexels.com/photos/4483608/pexels-photo-4483608.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 

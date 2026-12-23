@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["corrugated box supplier Rajkot", "corrugated boxes Gujarat India", "corrugated box manufacturer Rajkot Gujarat", "packaging supplier Rajkot India", "corrugated boxes India export USA UK"]
-excerpt: "Rajkot in Gujarat is one of India's major corrugated box manufacturing centres. Why Gujarat, what Rajkot factories produce, how to source factory-direct from Rajkot, and what MOQ and lead times look like for US and UK importers."
+excerpt: "Why so many corrugated boxes are made in Rajkot, Gujarat, what the factories produce, how to buy direct, and typical MOQ and port options."
 ogImage: "https://images.pexels.com/photos/3581368/pexels-photo-3581368.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 

@@ -10,7 +10,7 @@ tags:
   - India packaging
   - import guide USA
   - corrugated boxes from India
-excerpt: "US brands and Amazon FBA sellers importing corrugated boxes from India save 35-50% on packaging costs compared to domestic sourcing. This guide covers every step: HTS codes and duty rates, production lead times, sea freight transit, customs clearance, and what to watch for on a first order from an Indian manufacturer."
+excerpt: "Importing boxes from India can save US brands 35-50%. Follow the steps: specs, HTS code and duty, samples, sea freight and customs clearance."
 ogImage: "https://images.pexels.com/photos/1427107/pexels-photo-1427107.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 

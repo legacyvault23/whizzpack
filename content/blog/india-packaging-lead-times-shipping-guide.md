@@ -1,6 +1,6 @@
 ﻿---
 title: "India Packaging Lead Times: From Order to Warehouse"
-excerpt: "How long does it actually take to source packaging from India? This guide covers each stage for corrugated boxes and cotton bags, from first enquiry to your warehouse: which times you can plan, which you cannot, and how to order without running out."
+excerpt: "How long packaging from India takes at each stage: quote, sample, production, inspection and shipping. See what you can plan and what can change."
 date: "2026-08-05"
 updated: "2026-12-23"
 tags: ["packaging lead times India", "import packaging from India", "sourcing packaging India", "corrugated boxes lead time", "Cotton Bags for Seeds lead time"]

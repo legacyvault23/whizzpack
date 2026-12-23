@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["corrugated box quality India", "burst strength corrugated boxes India", "ECT certificate India corrugated", "corrugated box test certificate", "India corrugated box quality verification"]
-excerpt: "Importing corrugated boxes from India without verified quality data is a risk you do not need to take. This guide explains how burst strength, ECT, and GSM certificates work, what values to require, how to read an Indian test report, and what to do if your boxes arrive out of specification."
+excerpt: "How to read burst strength, ECT and GSM certificates from an Indian box supplier, what to request, and what to do if boxes arrive out of spec."
 ogImage: "https://images.pexels.com/photos/4481259/pexels-photo-4481259.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 

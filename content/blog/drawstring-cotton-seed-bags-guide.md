@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["drawstring cotton bags seeds", "cotton bags for seeds", "seed packaging UK USA", "muslin seed pouches wholesale", "cotton drawstring bags seed brands", "seed bag manufacturer India"]
-excerpt: "Standard drawstring cotton seed bags come in 100-200 GSM unbleached muslin with 3-5mm cotton cord. Custom sizes from 5,000 units MOQ. This guide covers GSM selection for seed weight, cord and toggle options, logo printing methods and what to specify when getting a quote from India."
+excerpt: "Drawstring bags for seeds: how to choose the fabric weight, size, cord and printing for your seed type, and what to include in a quote request."
 ogImage: "https://images.unsplash.com/photo-1562575493-c8ca9010d9e2?w=1200&auto=format&fit=crop&q=80"
 ---
 

@@ -1,7 +1,7 @@
 ﻿---
 title: "How to Find and Vet a Corrugated Box Manufacturer in India"
 date: "2026-08-07"
-excerpt: "Hundreds of manufacturers in India export corrugated boxes. Finding a reliable one is not about finding the cheapest quote - it is about knowing what questions to ask and what evidence to require."
+excerpt: "How to find a corrugated box manufacturer in India, tell a factory from a broker, ask the right questions and spot red flags before you order."
 tags: ["Corrugated Boxes", "India Manufacturing", "Sourcing Guide", "Export Packaging", "B2B"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."

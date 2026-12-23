@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["corrugated box sample India", "corrugated box sample from India", "packaging sample India", "corrugated box manufacturer sample", "India packaging sample request"]
-excerpt: "Before committing to a container of corrugated boxes from India, you need a physical sample you can test. This guide covers exactly what to send the factory, what the sample tests, what to ask about cost, and how to turn a sample approval into a production order."
+excerpt: "What to send the factory, how long a box sample takes, what to test when it arrives, and how to turn an approved sample into a production order."
 ogImage: "https://images.pexels.com/photos/4481258/pexels-photo-4481258.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 

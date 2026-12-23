@@ -1,6 +1,6 @@
 ﻿---
 title: "Custom Printed Cotton Bags for Seed Brands: MOQ and Design"
-excerpt: "If you sell seeds under your own brand, your packaging matters. This guide covers everything UK and US seed companies need to know about ordering custom printed cotton bags for seeds from India - MOQ, design specs, print methods, and lead times."
+excerpt: "Print your brand on cotton seed bags: print methods, artwork, colour matching, sizes, fabric weight, MOQ, samples and lead times explained."
 date: "2026-07-28"
 updated: "2026-12-23"
 tags: ["custom printed cotton bags seeds", "branded seed packaging UK USA", "retail seed bags India", "printed cotton bags seed brands", "cotton bags wholesale seed companies"]

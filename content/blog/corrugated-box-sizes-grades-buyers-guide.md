@@ -1,6 +1,6 @@
 ﻿---
 title: "Corrugated Box Sizes and Grades: A Buyer's Guide"
-excerpt: "Confused by corrugated box grades, flute types, and standard sizes? This guide breaks down everything USA and UK buyers need to know before ordering corrugated boxes from India  -  from ECT ratings to common dimensions and how to specify exactly what you need."
+excerpt: "Corrugated box grades, flute types and common export sizes in plain language, with what to tell your supplier when you ask for a quote."
 date: "2026-08-05"
 tags: ["corrugated box sizes", "corrugated box grades", "corrugated box dimensions", "corrugated boxes India", "packaging buyer guide"]
 author: "Jash B."

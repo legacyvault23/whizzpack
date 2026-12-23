@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["pizza box supplier Chicago", "deep dish pizza boxes", "pizza box supplier Illinois", "Detroit style pizza boxes", "pizza box supplier Midwest", "wholesale pizza boxes Milwaukee St Louis"]
-excerpt: "Chicago and the Midwest need pizza boxes most suppliers do not stock: deep dish boxes with extra depth, tavern style boxes, and rectangular Detroit style boxes. How pizzerias and distributors in Chicago, Detroit, Milwaukee, Minneapolis, and St. Louis source them factory-direct by container and rail."
+excerpt: "Deep dish, tavern style and Detroit style pizza boxes for Chicago and the Midwest. See box formats, delivery routes, food contact and PFAS rules."
 ogImage: "https://images.pexels.com/photos/20581299/pexels-photo-20581299.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 

@@ -5,7 +5,7 @@ updated: "2026-12-22"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["corrugated box HTS code USA", "HTS 4819 corrugated boxes", "corrugated box import duty USA", "corrugated boxes from India US import", "Section 301 tariffs packaging India", "4819.10.0040", "4819.20.0040", "cardboard box hts code"]
-excerpt: "Corrugated boxes import into the US under HTS 4819.10 (4819.10.0040), not 4819.20, which covers non-corrugated folding cartons. The MFN duty is free, but Indian goods currently carry a 10% Section 301 duty. Codes, duty table, fees and paperwork for US importers."
+excerpt: "Corrugated boxes use HTS 4819.10.0040, not 4819.20.0040. Base duty is free, but Indian goods pay 10% Section 301 duty. See the codes, fees and paperwork."
 ogImage: "https://images.pexels.com/photos/1624694/pexels-photo-1624694.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 

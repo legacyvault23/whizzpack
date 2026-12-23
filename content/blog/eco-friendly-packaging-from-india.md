@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["sustainable packaging", "eco-friendly boxes", "cotton bags", "green supply chain", "India export", "recycled corrugated"]
-excerpt: "Demand for sustainable packaging is rising fast among US and UK importers. Here is what India actually offers, how to verify eco claims, and what to ask before placing an order."
+excerpt: "What eco-friendly boxes and cotton bags are available from India, how to check a supplier's green claims, and what UK buyers need for EPR."
 ogImage: "https://images.unsplash.com/photo-1553413077-190dd305871c?w=1200&auto=format&fit=crop&q=80"
 ---
 

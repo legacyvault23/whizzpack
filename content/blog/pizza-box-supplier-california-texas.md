@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["pizza box supplier Los Angeles", "pizza box supplier California", "pizza box supplier Houston", "pizza box supplier Dallas", "pizza box supplier Texas", "wholesale pizza boxes San Francisco"]
-excerpt: "California and Texas are two of the largest pizza markets in the US. How pizzerias, chains, and distributors in Los Angeles, San Francisco, San Diego, Houston, Dallas, and Austin source custom pizza boxes factory-direct, which ports they land at, and what California's PFAS rules mean for your box spec."
+excerpt: "Custom pizza boxes for Los Angeles, San Francisco, Houston, Dallas and Austin. See sizes, ports and what California's PFAS rules mean for your box."
 ogImage: "https://images.unsplash.com/photo-1630466913899-31fb06c6110e?w=1200&auto=format&fit=crop&q=80"
 ---
 

@@ -1,7 +1,7 @@
 ﻿---
 title: "Returnable Packaging and Reusable Shipping Boxes Guide"
 date: "2026-08-14"
-excerpt: "How e-commerce brands can cut packaging waste with returnable and reusable corrugated solutions sourced from India, without compromising protection in transit."
+excerpt: "How returnable packaging works for online stores and fulfilment centres, which reusable corrugated boxes you can order, and what to ask a supplier."
 tags: ["Reusable Packaging", "E-commerce", "Reverse Logistics", "Sustainable Shipping", "Corrugated Boxes"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."

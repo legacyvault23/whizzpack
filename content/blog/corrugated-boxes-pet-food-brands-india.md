@@ -1,6 +1,6 @@
 ---
 title: "Corrugated Boxes for Pet Food Brands: Grades and Formats"
-excerpt: "Pet food brands typically use 3-ply B flute for shelf-ready retail outers and 5-ply BC flute for bulk shipping. Food-safe virgin kraft liner is required for any corrugated touching product. This guide covers board grades, food contact rules, FSC certification, and shelf-ready vs shipping outer specifications for dry kibble, wet food and treat brands sourcing from India."
+excerpt: "Boxes for dry kibble, wet food and treats: when to use 3-ply or 5-ply board, food contact rules, shelf-ready formats and what to put in your RFQ."
 tags:
   - corrugated boxes
   - pet food packaging

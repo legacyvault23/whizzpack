@@ -1,6 +1,6 @@
 ---
 title: "Corrugated Boxes for Toy and Game Brands: Retail Packaging"
-excerpt: "Toy and games brands use E flute corrugated for high-print retail inner packs and B flute for master shipping cartons. Shelf-ready display cases, Amazon FBA compliant mailers, and FSC-certified board are all available from India at MOQs from 5,000 units. This guide covers board grades, print options, safety labelling requirements, sustainability compliance, and what to specify in your RFQ."
+excerpt: "Retail boxes, display cases and shipping cartons for toys and board games: board grades, print, safety labels, Amazon FBA rules and MOQ from India."
 tags:
   - corrugated boxes
   - toy packaging

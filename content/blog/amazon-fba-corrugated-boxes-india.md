@@ -2,7 +2,7 @@
 title: "Amazon FBA Boxes from India: Size, Weight and Label Rules"
 date: "2026-08-07"
 updated: "2026-12-23"
-excerpt: "Sourcing Amazon FBA-compliant corrugated boxes from India can save US and UK sellers 35-50% on packaging costs. Here is what to specify and what to watch for."
+excerpt: "FBA-compliant boxes from India can save US and UK sellers 35-50% on packaging. See the size, weight and label rules, and what to tell your supplier."
 tags: ["Corrugated Boxes", "Amazon FBA", "Export Packaging", "USA", "UK"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."

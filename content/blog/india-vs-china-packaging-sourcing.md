@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["India vs China packaging", "source packaging from India", "corrugated boxes India vs China", "India packaging supplier", "packaging import India"]
-excerpt: "US and UK buyers comparing corrugated box sourcing from India versus China. An honest breakdown of tariffs, MOQ, lead times, quality, certifications, communication, and when India is the right call."
+excerpt: "India or China for corrugated boxes? Compare tariffs, price, MOQ, lead times, quality and certificates, and see when each one makes sense."
 ogImage: "https://images.pexels.com/photos/906494/pexels-photo-906494.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 

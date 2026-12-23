@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US, UK, and the Middle East. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["corrugated boxes", "pharmaceutical packaging", "nutraceutical packaging", "supplement packaging", "secondary packaging India", "food-grade corrugated", "export packaging", "health product packaging"]
-excerpt: "Pharmaceutical and nutraceutical secondary packaging requires food-safe liners, accurate weight declarations and GMP-compatible construction. This guide covers board grades, FSC certification, shelf-ready vs. shipping outer specifications, and factory-direct sourcing for supplement and vitamin brands in the USA and UK."
+excerpt: "Secondary packaging for pharma, vitamin and supplement brands: board and liner requirements, box formats, flute choice and custom printing."
 ogImage: "https://images.pexels.com/photos/8940739/pexels-photo-8940739.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 

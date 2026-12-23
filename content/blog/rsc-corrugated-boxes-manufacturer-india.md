@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["RSC corrugated boxes India UK US", "regular slotted carton India import", "RSC boxes sourcing guide UK buyers", "corrugated boxes India export USA", "RSC boxes MOQ lead times India"]
-excerpt: "RSC corrugated boxes are the standard six-sided, centre-meeting-flap carton used for most UK and US import shipments. This guide covers what to specify when ordering RSC boxes from India, board grades and flute types by application, MOQ, lead times, and how factory-direct sourcing from India compares to domestic UK or US supply."
+excerpt: "How to order RSC boxes from India: standard sizes, board grades, flutes, printing, MOQ and lead times, and how the cost compares with local supply."
 ogImage: "https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 

@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["packaging supplier India", "India packaging MOQ", "packaging from India USA UK", "factory direct packaging India", "India packaging lead times"]
-excerpt: "Everything US and UK buyers need to know before placing an order with an Indian packaging supplier: minimum order quantities, production lead times, payment terms, currency risk, how to go factory-direct, and what to look for in a reliable supplier."
+excerpt: "What to check before you order from a packaging supplier in India: MOQ, production time, payment terms, factory or broker, and common mistakes."
 ogImage: "https://images.pexels.com/photos/1797428/pexels-photo-1797428.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 

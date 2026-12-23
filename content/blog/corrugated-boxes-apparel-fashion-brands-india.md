@@ -2,7 +2,7 @@
 title: "Packaging Boxes for Clothing and Fashion Brands from India"
 date: "2026-09-28"
 updated: "2026-12-23"
-excerpt: "If you are sourcing corrugated boxes for fashion and apparel from India, this guide covers the box types, print options, and sizing specifics that clothing brands need. Factory-direct from Rajkot, FSC certified board, MOQ 5,000 units."
+excerpt: "Packaging boxes for clothing brands: mailers, shipping cartons and garment boxes, with print options, sizes, board grades and lead times from India."
 tags: ["Corrugated Boxes", "Apparel Packaging", "Fashion Brands", "India Supplier", "Custom Printed Boxes"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."

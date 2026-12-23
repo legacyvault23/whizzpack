@@ -2,7 +2,7 @@
 title: "Cotton Bags for Seed Kits and Garden Gift Brands"
 date: "2026-12-02"
 updated: "2026-12-23"
-excerpt: "Grow-your-own kits, botanical subscription boxes, and garden gift brands need cotton bags that look premium, hold certification marks, and arrive on time for peak gift season. Here is what US and UK brands need to specify when sourcing factory-direct from India."
+excerpt: "Cotton bags for seed kits and garden gifts: bag types, sizes, fabric weight, printing, certificates and how to order in time for peak gift season."
 tags: ["cotton bags seed kits", "garden gift brand packaging India", "cotton bags grow your own kits", "branded cotton bags UK USA", "seed kit packaging supplier India", "OEKO-TEX cotton bags gift brands"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."

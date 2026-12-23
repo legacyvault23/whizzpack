@@ -2,7 +2,7 @@
 title: "Bulk Corrugated Boxes for US Brands, Direct from India"
 date: "2026-09-22"
 updated: "2026-12-23"
-excerpt: "US brands sourcing corrugated boxes in volume are increasingly going factory-direct from India to reduce unit costs and improve quality control. This guide explains how bulk sourcing from an Indian corrugated box supplier works, what to expect on quality and lead times, and how to structure your first container order."
+excerpt: "How US brands buy corrugated boxes in bulk from an Indian factory: container loads, quality checks, lead times and what drives the cost of a box."
 tags: ["Corrugated Boxes", "Bulk Sourcing", "US Importer", "India Supplier", "Factory Direct"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."

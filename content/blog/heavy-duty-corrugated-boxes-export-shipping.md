@@ -1,6 +1,6 @@
 ﻿---
 title: "Heavy-Duty Corrugated Boxes: Double Wall and Triple Wall"
-excerpt: "Not every shipment fits in a standard single-wall box. If you are sourcing heavy-duty corrugated boxes from India, this guide covers double-wall and triple-wall construction, burst strength ratings, ECT values, and exactly what to specify to an Indian manufacturer for industrial and export applications."
+excerpt: "Compare double wall and triple wall boxes for heavy export goods: flutes, burst strength, ECT, weight limits, stacking and an ordering checklist."
 date: "2026-07-28"
 updated: "2026-12-23"
 tags: ["heavy duty corrugated boxes", "triple wall boxes", "export packaging", "industrial boxes", "corrugated boxes India"]

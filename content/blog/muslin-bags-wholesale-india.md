@@ -2,7 +2,7 @@
 title: "Muslin Bags Wholesale from India: A Buyer's Guide"
 date: "2026-08-07"
 updated: "2026-12-23"
-excerpt: "India is the world's largest producer of muslin fabric. If you are buying muslin bags wholesale for retail, herbs, tea, gifts, or agriculture, here is how to source them factory-direct."
+excerpt: "Buy muslin bags wholesale for herbs, tea, gifts, retail or seeds. Compare fabric weights, sizes, printing, MOQ, lead times and certificates."
 tags: ["Muslin Bags", "Cotton Bags", "Wholesale", "India Export", "Sustainable Packaging"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."

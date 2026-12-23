@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["mailer boxes", "subscription box packaging", "custom printed boxes", "DTC packaging", "India export", "corrugated boxes"]
-excerpt: "Subscription brands live or die by their unboxing experience. Sourcing mailer boxes direct from India gives DTC businesses control over print quality, design, and unit cost at the volumes that actually matter."
+excerpt: "Order mailer boxes for your subscription brand from India. See board and print options, sizing, lead times and the questions to ask a supplier."
 ogImage: "https://images.pexels.com/photos/7801874/pexels-photo-7801874.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 

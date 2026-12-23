@@ -2,7 +2,7 @@
 title: "Corrugated Box Quote from India: What to Prepare"
 date: "2026-09-22"
 updated: "2026-12-23"
-excerpt: "Getting an accurate corrugated box quote from an Indian manufacturer requires more than a box size. This guide walks US and UK importers through the exact specifications to prepare, what a good quote covers, and how to avoid the mistakes that slow down sourcing."
+excerpt: "The seven details to send for an accurate box quote from India, what a good quote should include, and the mistakes that slow it down."
 tags: ["Corrugated Boxes", "India Sourcing", "Export Quote", "US Importer", "Get a Quote"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."

@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["sourcing cotton bags seeds India", "cotton bag manufacturer India export", "seed packaging supplier India UK USA", "import cotton bags UK USA", "cotton bags seeds wholesale India", "Gujarat cotton bag factory"]
-excerpt: "India is the world's leading source of cotton bags for seeds at bulk import scale. How US and UK seed companies find and vet Indian manufacturers, what the process looks like from inquiry to delivery, and why Gujarat is the centre of the trade."
+excerpt: "How to source cotton seed bags from India: find and check a manufacturer, compare fabrics, agree samples and know what to put in your enquiry."
 ogImage: "https://images.unsplash.com/photo-1647694472532-8fa457ef2732?w=1200&auto=format&fit=crop&q=80"
 ---
 

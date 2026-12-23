@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["pizza boxes", "custom pizza boxes", "QSR packaging", "food service packaging", "pizza chain packaging", "custom printed boxes", "food delivery packaging"]
-excerpt: "For pizza chains and QSR operators, the box is a branded asset that goes into every delivery bag. This guide covers what to specify, what print options actually work, and how chain buyers are reducing per-unit costs without compromising on food safety or print quality."
+excerpt: "What pizza and QSR chains should know before ordering custom printed boxes: board, food-grade specs, print options, sizes and logistics."
 ogImage: "https://images.pexels.com/photos/4393021/pexels-photo-4393021.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 

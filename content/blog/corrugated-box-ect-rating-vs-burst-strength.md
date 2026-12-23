@@ -1,7 +1,7 @@
 ---
 title: "ECT Rating vs Mullen Burst Test: Box Strength Explained"
 date: "2026-10-31"
-excerpt: "ECT or Mullen Burst? Understanding corrugated box strength ratings is essential when importing from India. This guide explains both standards, how Indian manufacturers handle them, and exactly how to specify board strength for your order."
+excerpt: "What ECT and Mullen burst ratings measure, why the US moved to ECT, how UK buyers specify strength, and which one to put on your box order."
 tags: ["corrugated boxes", "ECT rating", "burst strength", "box specification", "UK import", "US import", "corrugated packaging"]
 coverImage: "/cover-corrugated-box-ect-rating-vs-burst-strength.jpg"
 author: "Whizzpack"

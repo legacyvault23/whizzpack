@@ -2,7 +2,7 @@
 title: "Corrugated Boxes for Electronics Brands"
 date: "2026-10-01"
 updated: "2026-12-23"
-excerpt: "Corrugated boxes for consumer electronics brands from India. Double-wall construction, ESD-safe options, custom fitments, FSC certified board, and MOQ 5,000 units from Rajkot."
+excerpt: "Corrugated boxes for electronics brands: double wall board, ESD-safe options, custom fitments and print. Made in Rajkot, India. MOQ 5,000 units."
 tags: ["Corrugated Boxes", "Electronics Packaging", "Consumer Electronics", "India Supplier", "Custom Printed Boxes"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."

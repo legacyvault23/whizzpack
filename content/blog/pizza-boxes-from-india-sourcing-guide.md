@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["pizza boxes", "pizza packaging", "corrugated boxes India", "food packaging import", "wholesale pizza boxes", "USA import"]
-excerpt: "US pizzerias and distributors are increasingly importing pizza boxes directly from India to control costs and get consistent quality. Here is what you need to know before placing your first order."
+excerpt: "How US pizzerias and distributors import pizza boxes from India: specs, shipping, minimum order, supplier questions and what a first order looks like."
 ogImage: "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1200&auto=format&fit=crop&q=80"
 ---
 
