@@ -616,6 +616,20 @@ nav .logo-img{height:46px}
 @media(max-width:960px){.db-range{grid-template-columns:repeat(2,minmax(0,1fr))}.db-prev,.db-calc{grid-template-columns:minmax(0,1fr);gap:32px}}
 @media(max-width:860px){.db-hero{grid-template-columns:minmax(0,1fr)}.db-vis{max-width:560px;margin:0 auto}}
 @media(max-width:600px){.db-range,.db-close{grid-template-columns:minmax(0,1fr)}.db-chip{font-size:.7rem;padding:7px 11px}.db-box{padding:22px}.db-stage{padding:18px}.db-ha .db-b{flex:1;justify-content:center;white-space:nowrap;padding:14px 18px}}
+.mp-two{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:52px;align-items:center}
+.mp-two h2{margin-bottom:16px}.mp-two p{margin-bottom:14px}
+.mp-panel{background:#fff;border:1px solid var(--border);border-radius:18px;box-shadow:var(--shl);padding:28px}
+@media(max-width:900px){.mp-two{grid-template-columns:minmax(0,1fr);gap:28px}}
+@media(max-width:600px){.mp-panel{padding:20px}}
+.mp-ft{width:100%;border-collapse:collapse}
+.mp-ft th,.mp-ft td{padding:13px 14px 13px 0;border-top:1px solid #eef1f6;font-size:.92rem;line-height:1.55;text-align:left;vertical-align:top;color:var(--gray)}
+.mp-ft tbody th{font-weight:700;color:var(--navy);width:34%}
+.mp-ft thead th{border-top:0;padding-top:0;font-weight:700;color:var(--navy)}
+.mp-ft tr:last-child th,.mp-ft tr:last-child td{padding-bottom:0}
+.mp-list{list-style:none;margin:0 0 24px;padding:0}
+.mp-list li{position:relative;padding:0 0 12px 26px;line-height:1.65;color:var(--gray)}
+.mp-list li::before{content:'';position:absolute;left:4px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--green)}
+.mp-list strong{color:var(--navy)}
 </style>
 
 
@@ -718,50 +732,30 @@ nav .logo-img{height:46px}
 <div class="why-cotton">
   <div class="wrap">
     <div class="sh tc">
-      <span class="stag anims">Why Cotton</span>
-      <h2 class="anim">Packaging Your Customer Keeps</h2>
-      <p class="sub anim">A dust bag protects the product on the way to the customer, then stays in use after the box is gone.</p>
+      <span class="stag anims">Before You Approve</span>
+      <h2 class="anim">Four Checks to Make on Your Sample</h2>
+      <p class="sub anim">Bulk production follows the sample you approve, so test it with your real product first.</p>
     </div>
     <div class="wc-grid">
       <div class="wc-card anim">
         <div class="wc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5ecb8a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-        <h3>Protects the Finish</h3>
-        <p>Keeps dust off and stops scuffs in the box, in the stockroom and in the wardrobe.</p>
+        <h3>Fit</h3>
+        <p>Put the product inside and close the cord. It should close fully with no strain on the side seams.</p>
       </div>
       <div class="wc-card anim">
         <div class="wc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5ecb8a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.670l-1.060-1.060a5.500 5.500 0 00-7.780 7.780L12 21.230l8.840-8.840a5.500 5.500 0 000-7.780z"/></svg></div>
-        <h3>Kept After the Sale</h3>
-        <p>Customers use the bag again for storage and travel, so your logo stays in view.</p>
+        <h3>Logo Position</h3>
+        <p>Look at the print with the bag closed and full. Folds near the cord can hide a logo that sits too high.</p>
       </div>
       <div class="wc-card anim">
         <div class="wc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5ecb8a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.600 4.600A2 2 0 1111 8H2M12.600 19.400A2 2 0 1014 16H2M17.700 7.700A2.500 2.500 0 1119.500 12H2"/></svg></div>
-        <h3>Breathable Fabric</h3>
-        <p>Cotton lets air move around leather and suede. A sealed plastic bag does not.</p>
+        <h3>Colour Rub</h3>
+        <p>Rub a dyed bag with a damp white cloth. If colour comes off, do not use it with pale leather or suede.</p>
       </div>
       <div class="wc-card anim">
         <div class="wc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5ecb8a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/></svg></div>
-        <h3>Cut to Your Product</h3>
-        <p>We work from your product measurements, so the bag closes properly and does not swamp the item.</p>
-      </div>
-      <div class="wc-card anim">
-        <div class="wc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5ecb8a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 8h10M7 12h7M7 16h5"/></svg></div>
-        <h3>Printed With Your Logo</h3>
-        <p>Screen printed in your brand colours, with the option of a sewn-in label.</p>
-      </div>
-      <div class="wc-card anim">
-        <div class="wc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5ecb8a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V12M12 12C9 7 4 6 4 6s2 7 8 6zM12 12c3-5 8-6 8-6s-2 7-8 6z"/></svg></div>
-        <h3>A Plastic-Free Choice</h3>
-        <p>Plain cotton with a cotton cord has no plastic in it and can be used for years.</p>
-      </div>
-      <div class="wc-card anim">
-        <div class="wc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5ecb8a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-        <h3>Tested Fabric Options</h3>
-        <p>OEKO-TEX Standard 100 fabric, and GOTS organic cotton on request.</p>
-      </div>
-      <div class="wc-card anim">
-        <div class="wc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5ecb8a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 4h14v12H1zM15 9h4l4 4v3h-8z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></div>
-        <h3>Bags and Boxes Together</h3>
-        <p>We also make printed corrugated boxes, so both can travel in one shipment.</p>
+        <h3>Cord and Seams</h3>
+        <p>Open and close the cord twenty times, then pull firmly at the bottom corners and the cord channel.</p>
       </div>
     </div>
   </div>
@@ -887,6 +881,25 @@ nav .logo-img{height:46px}
   </div>
 </section>
 
+<!-- ORDER TERMS -->
+<section id="terms" style="padding:88px 0;background:#fff">
+  <div class="wrap">
+    <div class="mp-two">
+      <div>
+        <span class="stag g anims">Order Terms</span>
+        <h2 class="anim">Four Ways to Keep the Cost Down</h2>
+        <p class="anim">We quote each order on its specification. These choices usually make the biggest difference.</p>
+        <ul class="mp-list anim"><li><strong>Print in one colour.</strong> Each extra colour needs its own screen.</li><li><strong>Stay with natural cotton.</strong> Bleaching and dyeing are extra steps.</li><li><strong>Use one fabric for all sizes.</strong> It is simpler to buy, cut and check.</li><li><strong>Pick the weight for the job.</strong> Heavy canvas costs more to buy and to ship, and a small pouch rarely needs it.</li></ul>
+        <a href="#contact" class="btn bp">Get a Quote</a>
+      </div>
+      <div class="mp-panel anim">
+        <h3 style="margin-bottom:18px">Order terms at a glance</h3>
+        <table class="mp-ft"><tbody><tr><th scope="row">Minimum order</th><td>5,000 bags per size and specification</td></tr><tr><th scope="row">Sample</th><td>Free, in your size, fabric and print</td></tr><tr><th scope="row">Production</th><td>18 to 24 working days</td></tr><tr><th scope="row">Shipping</th><td>Full or shared container by sea</td></tr><tr><th scope="row">Price terms</th><td>FOB Mundra or Nhava Sheva. CIF to your port on request</td></tr><tr><th scope="row">Our checks</th><td>Fabric weight, seam strength, print and colour fastness</td></tr><tr><th scope="row">Outside inspection</th><td>SGS or Bureau Veritas on request</td></tr></tbody></table>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- HOW TO ORDER -->
 <section class="order-section">
   <div class="wrap">
@@ -932,19 +945,19 @@ nav .logo-img{height:46px}
       <a href="/cotton-bags-europe" style="background:#fff;border-radius:12px;padding:28px;box-shadow:0 4px 20px rgba(15,31,75,.08);display:block;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 12px 40px rgba(15,31,75,.15)'" onmouseout="this.style.boxShadow='0 4px 20px rgba(15,31,75,.08)'">
         <span style="display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#c2410c;margin-bottom:10px">Europe</span>
         <h3 style="margin-bottom:8px">Cotton Bags for France and Europe</h3>
-        <p style="font-size:.88rem;margin:0">Import duty, packaging rules and the paperwork European buyers need.</p>
+        <p style="font-size:.88rem;margin:0">Order terms, duty and the details to collect for EU packaging rules.</p>
         <span style="display:inline-block;margin-top:16px;font-size:.85rem;font-weight:700;color:#c2410c">See the Page &rarr;</span>
       </a>
       <a href="/packaging-australia" style="background:#fff;border-radius:12px;padding:28px;box-shadow:0 4px 20px rgba(15,31,75,.08);display:block;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 12px 40px rgba(15,31,75,.15)'" onmouseout="this.style.boxShadow='0 4px 20px rgba(15,31,75,.08)'">
         <span style="display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#c2410c;margin-bottom:10px">Australia</span>
         <h3 style="margin-bottom:8px">Packaging for Australia</h3>
-        <p style="font-size:.88rem;margin:0">Duty-free entry for Indian goods, origin paperwork and how to order.</p>
+        <p style="font-size:.88rem;margin:0">Order terms for boxes and bags, duty and import paperwork.</p>
         <span style="display:inline-block;margin-top:16px;font-size:.85rem;font-weight:700;color:#c2410c">See the Page &rarr;</span>
       </a>
-      <a href="/blogs/uk-cotton-bag-imports-by-country-india-china" style="background:#fff;border-radius:12px;padding:28px;box-shadow:0 4px 20px rgba(15,31,75,.08);display:block;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 12px 40px rgba(15,31,75,.15)'" onmouseout="this.style.boxShadow='0 4px 20px rgba(15,31,75,.08)'">
+      <a href="/blogs/importing-cotton-bags-seeds-uk-customs" style="background:#fff;border-radius:12px;padding:28px;box-shadow:0 4px 20px rgba(15,31,75,.08);display:block;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 12px 40px rgba(15,31,75,.15)'" onmouseout="this.style.boxShadow='0 4px 20px rgba(15,31,75,.08)'">
         <span style="display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#c2410c;margin-bottom:10px">United Kingdom</span>
-        <h3 style="margin-bottom:8px">UK Cotton Bag Imports by Country</h3>
-        <p style="font-size:.88rem;margin:0">Who supplies the UK, what they charge and where India stands.</p>
+        <h3 style="margin-bottom:8px">Bringing Cotton Bags Into the UK</h3>
+        <p style="font-size:.88rem;margin:0">Duty rate, documents and customs steps for UK buyers.</p>
         <span style="display:inline-block;margin-top:16px;font-size:.85rem;font-weight:700;color:#c2410c">Read the Guide &rarr;</span>
       </a>
       <a href="/corrugated-boxes/custom-printed" style="background:#fff;border-radius:12px;padding:28px;box-shadow:0 4px 20px rgba(15,31,75,.08);display:block;transition:box-shadow .2s" onmouseover="this.style.boxShadow='0 12px 40px rgba(15,31,75,.15)'" onmouseout="this.style.boxShadow='0 4px 20px rgba(15,31,75,.08)'">
