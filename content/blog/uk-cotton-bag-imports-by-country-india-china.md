@@ -5,10 +5,10 @@ author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["UK cotton bag imports", "cotton bags India vs China UK", "UK import data cotton bags", "6305 20 cotton bags UK", "cotton seed bags UK supplier", "UK India trade agreement cotton bags"]
 excerpt: "India drew level with China in UK cotton packing bag imports in 2025, but direct shipments from China pulled ahead again in 2026. Here is what the official data to October 2026 shows on supplier countries, price per kilo and duty, and how UK buyers can use it."
-ogImage: "https://www.whizzpack.in/cotton-bags/bulk-sack.webp"
+ogImage: "https://www.whizzpack.in/cotton-bags/bulk-sack-wide.webp"
 ---
 
-![Woven cotton packing sack printed with the Whizzpack logo, the type of bag classed under UK commodity code 6305 20](/cotton-bags/bulk-sack.webp)
+![Woven cotton packing sack printed with the Whizzpack logo, the type of bag classed under UK commodity code 6305 20](/cotton-bags/bulk-sack-wide.webp)
 
 Most sourcing advice about cotton bags is opinion. This post uses official figures instead: what the UK actually imports, from which countries, at what price per kilo, and what duty each country pays. If you buy cotton seed bags, grain bags, or drawstring packing pouches for the UK market, these numbers show where the market is moving.
 
@@ -129,7 +129,7 @@ India's own figure for the UK ($0.7M) is lower than the UK's figure for imports 
 
 ## How to Use This When Choosing a Supplier
 
-![Cotton packing bag with a printed brand logo, an example of the custom printed bags UK seed brands order from India](/cotton-bags/branded-bag.webp)
+![Close-up of a two-colour logo printed on natural cotton fabric, the kind of print detail to check on a supplier sample](/dust-bags/logo-print-closeup.webp)
 
 1. **Compare landed cost, not ex-works price.** Add freight, the 6% duty for non-preference origins, and the cost of any certification you need. A slightly higher Indian price per bag can still land cheaper in the UK.
 2. **Ask for proof of origin before you order.** The 0% rate only applies with valid origin documentation. Confirm your supplier weaves or sources the fabric in India, not just stitches imported fabric.
