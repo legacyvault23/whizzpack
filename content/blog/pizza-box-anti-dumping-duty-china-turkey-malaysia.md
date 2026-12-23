@@ -135,7 +135,7 @@ If you move to a new country, get proof that the boxes are really made there:
 4. **Read your supply contract.** Find out who pays if a new duty starts while goods are at sea.
 5. **Sample a second source now.** From India, plan on 5 to 7 days for samples by air, 15 to 20 working days for production, and then ocean transit, which varies with the route and world shipping conditions. Ask for a current estimate now, so you know your real switching time.
 
-An order confirmed in early January would normally reach the US between mid-February and mid-March. Buyers who wait for the March or April decision may not have new stock until early summer.
+Sampling, production and ocean transit all add up, so buyers who wait for the March or April decision may face a gap before new stock arrives.
 
 ---
 
