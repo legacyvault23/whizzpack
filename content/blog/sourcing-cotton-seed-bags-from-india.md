@@ -23,7 +23,7 @@ Gujarat, the western state on India's coast facing the Arabian Sea, concentrates
 
 **Raw material access.** Gujarat grows a significant share of Indian cotton, and the rest arrives cheaply by rail from neighbouring states. Mills in Ahmedabad, Surat, and Rajkot have spun and woven cotton for over a century.
 
-**Export infrastructure.** The Mundra Port and Kandla Port in Gujarat handle enormous volumes of container freight to the US East Coast, UK, and Europe. Several major carriers serve these routes. Ask for the current sailing estimate to your port when you request a quote.
+**Export infrastructure.** The Mundra Port and Kandla Port in Gujarat handle enormous volumes of container freight to the US East Coast, UK, and Europe. Several major carriers serve these routes. Ask for the current sailing estimate to your port when you request a quote. Our pages for [Europe](/cotton-bags-europe) and [Australia](/packaging-australia) cover duty and order terms.
 
 **Specialised manufacturing clusters.** Towns like Rajkot, Ahmedabad, and Surat have concentrations of small and medium manufacturers who have built the specific skills for cotton bag production: fabric cutting, stitching, screen printing, and export packing. The cluster effect means components (fabric, cord, thread, cartons) are locally sourced and lead times are shorter than in regions where these inputs must travel far.
 
@@ -111,7 +111,9 @@ The table below maps the main bag types to their typical specifications and best
 | Standard muslin bag | 120 to 150 GSM | Fold-over or tie | Herbs, spices, seeds, sachets |
 | Medium cotton sack | 150 to 200 GSM | Drawstring or tie | Agricultural seed storage, moderate loads |
 | Heavy cotton sack | 200 to 250+ GSM | Stitched closure | Bulk grain, heavy agricultural use |
-| Custom printed tote | 130 to 180 GSM | Open top with handles | Branded retail, promotional packaging |
+| [Custom printed tote](/cotton-tote-bags) | 130 to 180 GSM | Open top with handles | Branded retail, promotional packaging |
+
+For products other than seed, such as shoes, handbags or cosmetics, see our [cotton dust bags and pouches](/cotton-dust-bags).
 
 Specifying the GSM alongside the bag type prevents the most common sourcing mistake: ordering bags described as "medium weight" and receiving something unsuitable for your load. Always state the number.
 

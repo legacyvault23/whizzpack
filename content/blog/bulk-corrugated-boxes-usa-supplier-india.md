@@ -126,7 +126,7 @@ Most of India's corrugated box export capacity that ships to the US and UK is ba
 
 The unit economics of bulk corrugated box sourcing from India improve substantially after the first order. Understanding this shapes how you should think about your initial order and your long-term supplier relationship.
 
-**One-time costs that do not recur:** Die-cutting tooling, printing plate production, sample costs, and supplier setup documentation are one-time costs that amortise across the lifetime of a specification. A buyer who repeats the same specification four times a year distributes these costs across four orders rather than concentrating them in the first.
+**One-time costs that do not recur:** Die-cutting tooling, printing plate production, and supplier setup documentation are one-time costs that amortise across the lifetime of a specification. A buyer who repeats the same specification four times a year distributes these costs across four orders rather than concentrating them in the first.
 
 **Faster lead times on established specifications:** Once a specification is confirmed and a supplier relationship is established, sample approval is no longer needed for repeat orders. That removes a full stage from the cycle, and production can be scheduled earlier once your ordering pattern is predictable.
 

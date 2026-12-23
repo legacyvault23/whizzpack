@@ -21,7 +21,7 @@ Corrugated packaging for beauty products is not the same category as general shi
 
 **Liquid and moisture sensitivity.** Serums, toners, and liquid foundations can leak if primary packaging is compromised. The outer corrugated box often needs a moisture-resistant coating or inner liner to protect secondary packaging.
 
-**Brand presentation.** Direct-to-consumer beauty brands are measured on unboxing experience. The corrugated box is part of the product. Custom printing - CMYK, litho laminate, spot UV, foil, and emboss finishes - converts a functional shipping carton into a branded moment.
+**Brand presentation.** Direct-to-consumer beauty brands are measured on unboxing experience. The corrugated box is part of the product. Custom printing - CMYK, litho laminate, spot UV, foil, and emboss finishes - converts a functional shipping carton into a branded moment. Some brands also pack the product in a printed [cotton drawstring pouch](/cotton-dust-bags) inside the box, which customers keep.
 
 **Retail compliance.** Bulk orders going into retail or fulfillment centers, including Amazon FBA, must meet specific size tolerances, weight limits, and labeling standards. Deviations get rejected at the dock.
 

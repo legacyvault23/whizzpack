@@ -20,7 +20,7 @@ Most sourcing advice about cotton bags is opinion. This post uses official figur
 
 There is no separate customs code for seed bags. Woven cotton bags used to pack goods, including seed, grain, flour, coffee and produce bags, are all recorded under **HS 6305.20** (UK commodity code 6305 20 00 90 for woven bags). So the figures below cover the whole cotton packing bag market, of which seed bags are one part.
 
-Cotton totes and gift bags sold as shopping or fashion items sit under a different heading (4202) and are not included here. For a full walkthrough of codes and paperwork, see our guide to [importing cotton bags for seeds to the UK](/blogs/importing-cotton-bags-seeds-uk-customs).
+[Cotton totes](/cotton-tote-bags) and gift bags sold as shopping or fashion items sit under a different heading (4202) and are not included here. For a full walkthrough of codes and paperwork, see our guide to [importing cotton bags for seeds to the UK](/blogs/importing-cotton-bags-seeds-uk-customs).
 
 ---
 
@@ -154,4 +154,4 @@ UK import data is on HMRC's UK Trade Info service and in the UN Comtrade databas
 
 ---
 
-To compare a landed-cost quote for cotton seed bags made in our Rajkot factory against your current supplier, see our [cotton seed bags page](/cotton-seed-bags) or email [contact@whizzpack.in](mailto:contact@whizzpack.in) with your sizes, quantities and print requirements.
+To compare a landed-cost quote for cotton seed bags made in our Rajkot factory against your current supplier, see our [cotton seed bags page](/cotton-seed-bags) or email [contact@whizzpack.in](mailto:contact@whizzpack.in) with your sizes, quantities and print requirements. Buying for the EU instead? See [cotton bags for France and Europe](/cotton-bags-europe).

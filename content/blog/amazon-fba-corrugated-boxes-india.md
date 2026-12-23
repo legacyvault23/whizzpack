@@ -110,7 +110,7 @@ For FBA sellers, this means reordering boxes while you still have enough stock t
 
 ## Common Mistakes FBA Sellers Make When Sourcing from India
 
-**Not requesting samples first.** Always order a sample set before full production. Verify the internal dimensions, board stiffness, and print quality against your product and your expectations. Sample cost from India is typically covered by the manufacturer for serious buyers.
+**Not requesting samples first.** Always order a sample set before full production. Verify the internal dimensions, board stiffness, and print quality against your product and your expectations. Whizzpack provides free samples, so there is no cost reason to skip this step.
 
 **Specifying external dimensions.** Your product needs to fit inside the box. Specify internal dimensions and let the manufacturer calculate the board and blank dimensions.
 

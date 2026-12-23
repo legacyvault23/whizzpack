@@ -118,7 +118,7 @@ India is already a major apparel manufacturing hub for US and UK fashion brands.
 
 **Custom print at scale** - India's corrugated export manufacturers have invested in flexographic and offset printing equipment that meets international quality standards. This was driven by years of supplying US and UK brands with print requirements that domestic trade printers met only at prohibitive cost.
 
-**Consolidated shipments** - Fashion brands sourcing corrugated boxes alongside tissue paper, ribbon, branded inserts, or other packaging components from India can consolidate multiple items in a single shipping container. This simplifies logistics and reduces per-unit freight cost across the packaging range.
+**Consolidated shipments** - Fashion brands sourcing corrugated boxes alongside tissue paper, ribbon, branded inserts, or other packaging components from India can consolidate multiple items in a single shipping container. This simplifies logistics and reduces per-unit freight cost across the packaging range. Whizzpack also makes [cotton tote bags](/cotton-tote-bags) for stores and cotton [dust bags](/cotton-dust-bags) for shoes and handbags, so they can travel with your boxes.
 
 **Export documentation familiarity** - Indian packaging exporters are experienced with the full documentation chain US and UK brands require: commercial invoice, packing list, bill of lading, certificate of origin, and FSC chain-of-custody documentation where specified.
 

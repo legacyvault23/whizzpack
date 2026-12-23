@@ -5,7 +5,7 @@ import Link from 'next/link';
 
 const PAGES = {
   'rsc-boxes': {
-    title: 'RSC Box Manufacturer India | RSC Cartons for USA & UK | Whizzpack',
+    title: 'RSC Box Manufacturer India, Cartons for USA & UK | Whizzpack',
     description: 'RSC box manufacturer in Rajkot, India. Regular slotted cartons (FEFCO 0201) in single and double wall, 23 to 48 ECT, custom sizes. MOQ 5,000 per size.',
     h1: 'RSC Box Manufacturer: Regular Slotted Corrugated Boxes (RSC)',
     subtitle: 'The most versatile corrugated box style for export shipping - manufactured factory-direct from Rajkot, India',
@@ -70,8 +70,8 @@ const PAGES = {
   },
 
   'double-wall': {
-    title: 'Double Wall Corrugated Boxes from India | Heavy-Duty 5-Ply Export Boxes | Whizzpack',
-    description: 'Factory-direct double wall corrugated boxes from Rajkot, India. BC and EB flute, 5-ply construction, ECT 44-51. Heavy-duty protection for industrial export. MOQ 5,000 units.',
+    title: 'Double Wall Corrugated Boxes from India, 5-Ply | Whizzpack',
+    description: 'Factory-direct double wall corrugated boxes from Rajkot, India. BC and EB flute, 5-ply, ECT 44-51, for heavy export goods. MOQ 5,000.',
     h1: 'Double Wall Corrugated Boxes',
     subtitle: 'Heavy-duty 5-ply construction for industrial export and fragile goods - factory-direct from India',
     tag: 'Double Wall',
@@ -131,8 +131,8 @@ const PAGES = {
   },
 
   'custom-printed': {
-    title: 'Custom Printed Corrugated Boxes from India | Logo Printed Shipping Boxes | Whizzpack',
-    description: 'Factory-direct custom printed corrugated boxes from India. 1-4 colour flexo print, litho-laminate options, eco-friendly inks. Branded packaging for retail, e-commerce, and export. MOQ 5,000 units.',
+    title: 'Custom Printed Corrugated Boxes with Logo, India | Whizzpack',
+    description: 'Factory-direct custom printed corrugated boxes from India. 1 to 4 colour flexo print, litho-laminate options. MOQ 5,000.',
     h1: 'Custom Printed Corrugated Boxes',
     subtitle: 'Branded corrugated packaging with eco-friendly flexo and litho printing - factory-direct from Rajkot, India',
     tag: 'Custom Printed',

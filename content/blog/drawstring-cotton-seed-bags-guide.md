@@ -135,6 +135,6 @@ Yes. Seed variety names, planting instructions, barcode formats (EAN, UPC), coun
 
 Whizzpack manufactures custom drawstring Cotton Bags for Seeds at our factory in Rajkot, Gujarat, from 4 oz muslin to 14 oz heavy canvas, with full custom printing, GOTS and OEKO-TEX options, and factory-direct export to the US and UK.
 
-For complete specifications, size ranges, and closure options, see our [drawstring Cotton Bags for Seeds page](/cotton-seed-bags/drawstring).
+For complete specifications, size ranges, and closure options, see our [drawstring Cotton Bags for Seeds page](/cotton-seed-bags/drawstring). For shoes, jewellery, cosmetics and other products, see our [cotton dust bags and pouches](/cotton-dust-bags).
 
 [Request samples and a quote for your Cotton Bag for Seeds specification](/cotton-seed-bags)

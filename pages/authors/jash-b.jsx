@@ -82,8 +82,8 @@ export default function JashBAuthorPage({ navHtml, footerHtml, posts }) {
 
   return (
     <Layout
-      title="Jash B. - Packaging Export Specialist | Author at Whizzpack"
-      description="Jash B. oversees production and export operations at Whizzpack, Rajkot. Over a decade of experience in corrugated box and Cotton Bag for Seeds manufacturing for the US and UK markets."
+      title="Jash B., Packaging Export Specialist | Whizzpack"
+      description="Jash B. oversees production and export operations at Whizzpack, Rajkot. Over a decade of experience with corrugated boxes and cotton bags for export."
       canonical={canonical}
       ogType="profile"
       ogImage="https://www.whizzpack.in/share/whizzpack-boxes-and-cotton-bags.jpg"

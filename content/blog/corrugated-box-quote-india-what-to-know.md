@@ -87,7 +87,7 @@ A professional quote from an Indian corrugated box manufacturer should cover the
 - **Board specification** confirmed in the quote (flute type, ply count, liner GSM or burst factor)
 - **Production lead time** from payment or sample approval to cargo ready date
 - **Minimum order quantity** for the quoted specification
-- **Sample availability** - can samples be produced before the production order, and at what cost
+- **Sample availability** - can you test a sample before the production order, and is it free. At Whizzpack it is
 - **Payment terms** - how much is due at each stage. At Whizzpack it is 50% advance, 30% when production is finished and 20% before shipping
 - **Quality documentation** available - burst strength test certificates, GSM verification, pre-shipment inspection options
 
@@ -116,11 +116,11 @@ Understanding the typical sequence helps set realistic expectations and reduces 
 **Day 1 to 2: Initial review and clarifications**
 The manufacturer reviews your specification and comes back with any gaps. Common omissions in first-time inquiries: no Incoterms preference stated, flute type not specified, print colours described as "our brand blue" without a Pantone reference. A fast response to these clarifications keeps the timeline moving.
 
-**Day 2 to 5: Quote and sample quote issued**
-You typically receive two figures - a sample cost (usually for 50 to 100 units, air-shipped to you) and a production cost at your stated quantity. Sample costs are often partially subsidised for first-time buyers on the understanding that a production order follows.
+**Day 2 to 5: Quote issued and sample agreed**
+You receive the production cost at your stated quantity, and the size, board and print of your sample are agreed. Whizzpack provides free samples. Some suppliers charge for them, so check this when you compare quotes.
 
-**Day 5 to 12: Sample production and shipment**
-Samples are produced and air-shipped, typically taking 5 to 7 business days from confirmation. You check the sample against your product: does it fit cleanly, does the print match your colour references, does the board feel right for the application. Any adjustments - a dimension change, a different liner grade, a print colour correction - are fed back for a revised sample at minimal additional cost.
+**Day 5 to 12: Sample production**
+Samples typically take 5 to 7 business days to make from confirmation. Allow extra time for the courier. You check the sample against your product: does it fit cleanly, does the print match your colour references, does the board feel right for the application. Any adjustments - a dimension change, a different liner grade, a print colour correction - are fed back for a revised sample.
 
 **Day 12 to 15: Production order confirmation**
 Once a sample is approved in writing, the production order is confirmed with the purchase order and advance payment. The production queue is scheduled and a cargo ready date is confirmed in writing.
@@ -152,7 +152,7 @@ UK distribution centres often specify BSEN ISO 2247 drop test requirements or in
 For a complete specification, a professional manufacturer will return a quote within 24 to 48 hours. Incomplete specifications requiring clarification extend this. The fastest way to get a quote is to send all seven specification inputs listed in this guide in your first message.
 
 **Can I get samples before committing to a production order?**
-Yes. Most established Indian corrugated box manufacturers will produce samples in your exact specification. Samples are typically 50 to 100 units, air-shipped to you, with a lead time of 5 to 7 working days from confirmation. There is usually a sample cost, which may be credited against your first production order.
+Yes. Whizzpack provides free samples in your exact specification, and they typically take 5 to 7 working days to make once the details are confirmed. Other suppliers may charge for samples, so ask before you compare quotes.
 
 **What payment terms should I expect from an Indian manufacturer?**
 Terms differ between factories, but most ask for an advance with the purchase order and the balance in one or more stages. Whizzpack's terms are 50% advance, 30% when production is finished and 20% before shipping. Get the stages in writing on the quote, so both sides know what triggers each payment.

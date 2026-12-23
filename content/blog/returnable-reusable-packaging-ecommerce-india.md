@@ -100,7 +100,7 @@ India is a practical source for reusable corrugated packaging because double-wal
 - Sample boxes you can cycle through your own returns process before a bulk order.
 - Export paperwork for your country, including HS code and certificate of origin.
 
-Whizzpack makes reusable and two-way [corrugated boxes](/corrugated-boxes) at our factory in Rajkot and ships them to brands and fulfilment centres in the UK, US, Canada, and Australia.
+Whizzpack makes reusable and two-way [corrugated boxes](/corrugated-boxes) at our factory in Rajkot and ships them to brands and fulfilment centres in the UK, US, Canada, and [Australia](/packaging-australia).
 
 ## Getting Started: What to Ask a Manufacturer
 

@@ -6,8 +6,8 @@ import Link from 'next/link';
 const PAGES = {
   'drawstring': {
     ctaTitle: 'Ready to Order Drawstring Cotton Bags for Seeds?',
-    title: 'Drawstring Cotton Bags for Seeds | Muslin Seed Pouches from India | Whizzpack',
-    description: 'Custom drawstring cotton bags for seeds, made to your spec in Rajkot, India. Retail garden pouches to farm sacks. OEKO-TEX compliant. MOQ 5,000 units. Exporting to UK seed brands and US organic farms.',
+    title: 'Drawstring Cotton Bags for Seeds, Muslin Pouches | Whizzpack',
+    description: 'Custom drawstring cotton bags for seeds, made to your spec in Rajkot, India. Retail garden pouches to farm sacks. OEKO-TEX options. MOQ 5,000.',
     h1: 'Drawstring Cotton Bags for Seeds',
     subtitle: 'Reusable, biodegradable drawstring cotton bags for seed packaging - from retail garden pouches to bulk farm storage, manufactured factory-direct from India for UK and US seed brands',
     tag: 'Drawstring Bags',
@@ -73,8 +73,8 @@ const PAGES = {
 
   'organic': {
     ctaTitle: 'Ready to Order Organic Cotton Bags for Seeds?',
-    title: 'Organic Cotton Bags for Seeds | GOTS Certified, Sourced from India | Whizzpack',
-    description: 'GOTS certified organic cotton bags for seeds, from Rajkot, India. Verified supply chain, Transaction Certificates provided. For UK organic seed brands, US USDA NOP operations, and EU organic retailers. MOQ 5,000 units.',
+    title: 'Organic Cotton Bags for Seeds, GOTS Certified | Whizzpack',
+    description: 'GOTS certified organic cotton bags for seeds, from Rajkot, India. Transaction Certificates provided. For UK, US and EU organic seed brands. MOQ 5,000.',
     h1: 'Organic Cotton Bags for Seeds',
     subtitle: 'GOTS certified, undyed, fully biodegradable cotton bags for seed packaging - for UK organic garden brands, US USDA NOP farms, and EU organic retailers sourcing factory-direct from India',
     tag: 'Organic Cotton',
@@ -140,8 +140,8 @@ const PAGES = {
 
   'custom-printed': {
     ctaTitle: 'Ready to Order Custom Printed Cotton Bags for Seeds?',
-    title: 'Custom Printed Cotton Bags for Seeds | Screen Print from India | Whizzpack',
-    description: 'Custom printed cotton bags for seed brands - screen print, Pantone matching, OEKO-TEX compliant inks. Factory-direct from Rajkot, India to UK and US seed companies. MOQ 5,000 units.',
+    title: 'Custom Printed Cotton Bags for Seeds from India | Whizzpack',
+    description: 'Custom printed cotton bags for seed brands: screen print, Pantone matching, OEKO-TEX compliant inks. Made in Rajkot, India. MOQ 5,000 units.',
     h1: 'Custom Printed Cotton Bags for Seeds',
     subtitle: 'Branded cotton bags for seed companies - full-colour screen printing, Pantone colour matching, and OEKO-TEX safe inks, factory-direct from India to UK and US seed brands',
     tag: 'Custom Printed',
@@ -451,6 +451,8 @@ export default function CottonSeedBagVariant({ navHtml, footerHtml, page, slug }
           <a href="/#contact" className="vp-btn vp-btn-cta" style={{display:'inline-flex',margin:'0 auto'}}>Request a Quote</a>
           <div className="vp-related">
             <Link href="/cotton-seed-bags" className="vp-related-link">All Cotton Bags for Seeds</Link>
+            <Link href="/cotton-tote-bags" className="vp-related-link">Cotton Tote Bags</Link>
+            <Link href="/cotton-dust-bags" className="vp-related-link">Dust Bags and Pouches</Link>
             <Link href="/corrugated-boxes" className="vp-related-link">Corrugated Boxes</Link>
             <Link href="/about" className="vp-related-link">About Whizzpack</Link>
             <Link href="/blogs" className="vp-related-link">Packaging Guides</Link>

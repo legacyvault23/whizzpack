@@ -59,7 +59,7 @@ Rajkot is also a production centre for cotton bags for seeds and other agricultu
 - GOTS-certified organic cotton bags
 - Muslin and canvas specifications for a range of seed types and sizes
 
-The co-location of corrugated box and cotton bag manufacturing in Rajkot allows buyers who need both product types to consolidate supply to a single factory, simplifying logistics and reducing freight cost per product.
+The co-location of corrugated box and cotton bag manufacturing in Rajkot allows buyers who need both product types to consolidate supply to a single factory, simplifying logistics and reducing freight cost per product. At Whizzpack that includes [cotton tote bags](/cotton-tote-bags) and [dust bags](/cotton-dust-bags) as well as seed bags.
 
 ---
 

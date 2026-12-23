@@ -129,11 +129,11 @@ For UK buyers placing a first order from India, samples are essential. The sampl
 
 1. Send your specification (dimensions, flute, board grade, print spec) by email
 2. Factory confirms feasibility and produces a sample set - typically 5-10 boxes in your exact specification
-3. Factory air-ships the samples to your UK address (3-5 working days transit)
+3. The samples travel to the UK by air courier (3-5 working days transit)
 4. You test: dimensions, board stiffness, ECT certificate, print quality, retailer compliance tests if applicable
 5. Approve specification and place production order
 
-Sample cost: most established exporters absorb the sample cost for buyers with credible production intent (a stated volume and delivery destination). Some charge a small sample fee that is credited against the first production order.
+Sample cost: Whizzpack provides free samples. Some other suppliers charge a fee and credit it against the first production order, so ask before you compare quotes.
 
 ---
 

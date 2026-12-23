@@ -161,7 +161,7 @@ export default function BlogPost({ frontmatter, contentHtml, navHtml, footerHtml
 
   return (
     <Layout
-      title={`${frontmatter.title} | Whizzpack`}
+      title={frontmatter.title.length > 48 ? frontmatter.title : `${frontmatter.title} | Whizzpack`}
       description={frontmatter.excerpt}
       canonical={`https://www.whizzpack.in/blogs/${slug}`}
       ogType="article"

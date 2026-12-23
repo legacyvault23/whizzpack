@@ -5,7 +5,7 @@ updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["corrugated box sample India", "corrugated box sample from India", "packaging sample India", "corrugated box manufacturer sample", "India packaging sample request"]
-excerpt: "Before committing to a container of corrugated boxes from India, you need a physical sample you can test. This guide covers exactly what to send the factory, what the sample tests, what it costs, and how to turn a sample approval into a production order."
+excerpt: "Before committing to a container of corrugated boxes from India, you need a physical sample you can test. This guide covers exactly what to send the factory, what the sample tests, what to ask about cost, and how to turn a sample approval into a production order."
 ogImage: "https://images.pexels.com/photos/4481258/pexels-photo-4481258.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 
@@ -25,7 +25,7 @@ Before a factory can produce a sample, they need a complete specification. Vague
 
 **Wall construction:** Single wall, double wall, or triple wall. If you are not sure, say so and describe your product weight and transit distance - the factory will recommend.
 
-**Flute type:** B, C, E, or BC double wall. If you are not sure, ask for samples in both C and BC double wall for comparison - the cost difference on two samples is negligible.
+**Flute type:** B, C, E, or BC double wall. If you are not sure, ask for samples in both C and BC double wall and compare them with your product inside.
 
 **Board grade:** Either the liner GSM (e.g., 150/120/150) or an ECT (Edge Crush Test) requirement. If you have an existing box that performs well, share its test certificate and ask the factory to match or exceed those values.
 
@@ -123,14 +123,15 @@ Request a pre-shipment inspection or video walkthrough of the production run bef
 
 ## Sample Costs
 
-Most Indian corrugated manufacturers charge for samples. Typical costs:
+Whizzpack provides free samples, plain or printed, in the size and board you specify.
 
-- Blank (unprinted) sample in standard size: $20 to $50 USD
-- Printed sample (one to two colours): $50 to $100 USD
-- Sample with custom die-cut: $80 to $150 USD (includes tooling for the cutting die)
-- Air freight to US or UK: $25 to $60 USD depending on weight and destination
+Other suppliers have their own rules, so ask each one the same questions before you compare them:
 
-The factory often waives sample cost for buyers placing a committed production order. If they do not offer to waive it, ask - most will.
+- Is the sample free, or charged and credited against the first order?
+- Is it made to your exact size and board grade, or taken from stock?
+- Does it include your print, or is it a blank box?
+- Is there a separate charge for the cutting die on a die-cut box?
+- How many samples do you get? Two or three let you run a compression test and still keep one as the approved reference.
 
 ---
 
@@ -148,6 +149,6 @@ If a factory is slow to respond, cannot provide test data, or sends a sample tha
 
 ---
 
-Whizzpack produces corrugated box samples from our factory in Rajkot, Gujarat for importers in the US and UK. We send physical samples by air freight with ECT and burst strength test certificates, and a dimensioned flat-cut drawing. Production lead time is 18 to 25 working days from sample approval. To request a sample, visit our [corrugated boxes page](/corrugated-boxes) or contact us at [contact@whizzpack.in](mailto:contact@whizzpack.in) with your dimensions, board specification, and destination.
+Whizzpack produces corrugated box samples from our factory in Rajkot, Gujarat for importers in the US and UK. Samples are free and come with ECT and burst strength test certificates and a dimensioned flat-cut drawing. Production lead time is 18 to 25 working days from sample approval. To request a sample, visit our [corrugated boxes page](/corrugated-boxes) or contact us at [contact@whizzpack.in](mailto:contact@whizzpack.in) with your dimensions, board specification, and destination.
 
 For the complete import process from sample to container delivery, see our [guide to importing corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).

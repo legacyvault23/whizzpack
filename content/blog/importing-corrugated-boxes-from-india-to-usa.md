@@ -171,7 +171,7 @@ For a full breakdown of Amazon FBA corrugated specifications from India, see our
 
 ## Common First-Order Mistakes to Avoid
 
-**Ordering without a sample review.** The cost of a sample set from India is typically absorbed by the manufacturer for serious buyers. Skip this step and you have no recourse if production quality is off.
+**Ordering without a sample review.** Whizzpack provides free samples, so there is no cost reason to skip this step. Without an approved sample, you have no recourse if production quality is off.
 
 **Not specifying internal dimensions.** Your product needs to fit inside. Always specify internal, never external.
 

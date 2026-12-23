@@ -61,7 +61,7 @@ export default function BlogIndex({ allPosts, navHtml, footerHtml }) {
   return (
     <Layout
       title="Packaging Insights for US & UK Importers | Whizzpack"
-      description="Expert guides on importing corrugated boxes and Cotton Bags for Seeds from India. Resources for US and UK buyers sourcing bulk packaging."
+      description="Guides for importers buying corrugated boxes, pizza boxes and cotton bags from India: specifications, duty, samples, lead times and suppliers."
       canonical="https://www.whizzpack.in/blogs"
       ogImage="https://www.whizzpack.in/share/whizzpack-boxes-and-cotton-bags.jpg"
       ogType="website"

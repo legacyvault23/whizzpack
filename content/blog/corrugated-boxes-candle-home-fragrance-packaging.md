@@ -118,4 +118,4 @@ If you are unsure about flute grade or partition configuration, describe the gla
 
 ## Getting Started
 
-To request samples or a quote, [contact us through our enquiry form](/corrugated-boxes#enquiry). We respond to candle and fragrance packaging enquiries within 24 hours.
+To request samples or a quote, [contact us through our enquiry form](/corrugated-boxes#enquiry). We respond to candle and fragrance packaging enquiries within 24 hours. If you sell candles in a gift bag, we also make [printed cotton pouches](/cotton-dust-bags) and can quote for both together.

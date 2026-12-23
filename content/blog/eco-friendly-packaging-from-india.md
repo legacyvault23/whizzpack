@@ -34,7 +34,7 @@ Beauty and cosmetics brands, which face particularly strong retailer and consume
 
 ## Cotton Bags for Seeds: A Natural Packaging Story
 
-Cotton bags are one of the cleaner packaging stories in the industry. Natural cotton is biodegradable, compostable at end of life, and highly durable -- the average cotton bag handles dozens of reuse cycles before it degrades. For buyers sourcing in bulk, this is a meaningful sustainability credential.
+Cotton bags are one of the cleaner packaging stories in the industry. Natural cotton is biodegradable, compostable at end of life, and highly durable -- the average cotton bag handles dozens of reuse cycles before it degrades. For buyers sourcing in bulk, this is a meaningful sustainability credential. [Cotton tote bags](/cotton-tote-bags) are the easiest kind to reuse, because customers can carry them every day.
 
 The environmental calculus does require context, though. Cotton is water-intensive to grow, and conventionally farmed cotton uses significant pesticide inputs. Importers who need to demonstrate strong environmental credentials to their customers should ask about:
 

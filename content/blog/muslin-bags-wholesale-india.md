@@ -72,6 +72,8 @@ For more on the performance comparison between cotton and plastic in seed storag
 
 ### Promotional Merchandise and Event Favours
 
+If people will carry the bag by its handles, muslin is usually too light. See our [cotton tote bags](/cotton-tote-bags) for heavier fabrics.
+
 **Use:** branded giveaways, conference bags, wedding favours, corporate gifts
 
 **Specification:**

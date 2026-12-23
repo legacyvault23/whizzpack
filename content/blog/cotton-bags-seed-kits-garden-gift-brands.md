@@ -42,6 +42,8 @@ The most common choice for grow-your-own herb kits and retail seed gift sets. Th
 
 For kits where the bag needs to stand upright on a retail shelf or in a gift box, a flat-bottom construction gives stability without additional packaging. These are particularly useful for herb and botanical kits where a broader bag mouth makes it easier for customers to access seeds or dried herbs. The flat front panel prints cleanly and holds brand graphics better than a folded drawstring bag.
 
+If the gift set is sold with a carry bag, a small [cotton tote bag](/cotton-tote-bags) can hold the whole kit.
+
 **Slim drawstring pouches (small format, 60 GSM)**
 
 Seed advent calendars and multi-variety collection sets often need a smaller bag -- 8 to 10cm wide by 12 to 14cm tall -- to present individual seed varieties within a larger kit. Slim pouches in this format can be produced in matching sets of 12 or 24 for calendar formats, with each bag individually printed with the day number, plant name, or planting instruction.

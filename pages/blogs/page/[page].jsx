@@ -40,7 +40,7 @@ export default function BlogPage({ posts, navHtml, footerHtml, totalPages, curre
   return (
     <Layout
       title={`Packaging Insights for US & UK Importers - Page ${currentPage} | Whizzpack`}
-      description="Expert guides on importing corrugated boxes and Cotton Bags for Seeds from India. Resources for US and UK buyers sourcing bulk packaging."
+      description={`Guides for importers buying corrugated boxes, pizza boxes and cotton bags from India. Page ${currentPage}.`}
       canonical={`https://www.whizzpack.in/blogs/page/${currentPage}`}
       ogImage="https://www.whizzpack.in/share/whizzpack-boxes-and-cotton-bags.jpg"
       ogType="website"

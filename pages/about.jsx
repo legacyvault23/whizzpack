@@ -5,9 +5,9 @@ import path from 'path';
 const schema = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "AboutPage",
-  "name": "About Whizzpack - Corrugated Box & Cotton Bag for Seeds Manufacturer India",
+  "name": "About Whizzpack - Corrugated Box and Cotton Bag Manufacturer in India",
   "url": "https://www.whizzpack.in/about",
-  "description": "Whizzpack is a factory-direct manufacturer and exporter of corrugated boxes and Cotton Bags for Seeds from Rajkot, Gujarat, India. Free samples and pre-shipment inspection. Serving importers in USA, UK, and worldwide since 2021.",
+  "description": "Whizzpack makes corrugated boxes, pizza boxes and cotton bags in Rajkot, India, and has exported to buyers in the USA, UK and worldwide since 2021.",
   "breadcrumb": {
     "@type": "BreadcrumbList",
     "itemListElement": [
@@ -19,7 +19,7 @@ const schema = JSON.stringify({
     "@type": "Organization",
     "name": "Whizzpack",
     "legalName": "Whizzpack Packing Solutions",
-    "description": "B2B manufacturer and exporter of corrugated boxes and Cotton Bags for Seeds based in Rajkot, Gujarat, India. Factory-direct to importers in USA, UK, Europe, and worldwide.",
+    "description": "B2B manufacturer and exporter of corrugated boxes, pizza boxes and cotton bags based in Rajkot, Gujarat, India. Factory-direct to importers in USA, UK, Europe, and worldwide.",
     "url": "https://www.whizzpack.in",
     "foundingDate": "2021",
     "email": "contact@whizzpack.in",
@@ -50,8 +50,8 @@ const schema = JSON.stringify({
 export default function About({ navHtml, footerHtml }) {
   return (
     <Layout
-      title="About Whizzpack | Packaging Manufacturer Exporting to USA & UK | Rajkot, India"
-      description="Whizzpack is a factory-direct manufacturer and exporter of corrugated boxes and Cotton Bags for Seeds from Rajkot, Gujarat, India. Free samples and pre-shipment inspection. Serving importers in USA, UK, and worldwide since 2021."
+      title="About Whizzpack | Packaging Manufacturer in Rajkot, India"
+      description="Whizzpack makes corrugated boxes, pizza boxes and cotton bags in Rajkot, India, and has exported to buyers in the USA, UK and worldwide since 2021."
       canonical="https://www.whizzpack.in/about"
       ogType="website"
       ogImage="https://www.whizzpack.in/share/whizzpack-boxes-and-cotton-bags.jpg"
@@ -170,7 +170,7 @@ export default function About({ navHtml, footerHtml }) {
             <div className="about-text">
               <span className="stag">Our Story</span>
               <h2>Factory-Direct Packaging from the Heart of Gujarat</h2>
-              <p>Whizzpack was founded in 2021 in Rajkot, one of India's leading industrial hubs, with a clear mission: cut the middlemen, eliminate the markups, and deliver export-grade corrugated boxes and Cotton Bags for Seeds directly to importers worldwide.</p>
+              <p>Whizzpack was founded in 2021 in Rajkot, one of India's leading industrial hubs, with a clear mission: cut the middlemen, eliminate the markups, and deliver export-grade packaging directly to importers worldwide. Today we make <a href="/corrugated-boxes" style={{color:'#c2410c',fontWeight:600}}>corrugated boxes</a>, <a href="/pizza-boxes" style={{color:'#c2410c',fontWeight:600}}>pizza boxes</a>, <a href="/cotton-seed-bags" style={{color:'#c2410c',fontWeight:600}}>cotton seed bags</a>, <a href="/cotton-tote-bags" style={{color:'#c2410c',fontWeight:600}}>tote bags</a> and <a href="/cotton-dust-bags" style={{color:'#c2410c',fontWeight:600}}>dust bags</a>.</p>
               <p>Our manufacturing facility sits in GIDC Industrial Estate, Rajkot - equipped with modern corrugation lines, precision die-cutting, and offset printing capabilities. Every order is produced on-site, quality-checked by our team, and shipped directly from our loading bay to your freight forwarder.</p>
               <p>From the first year, we focused exclusively on B2B export clients - importers, distributors, and brands in the USA, UK, Europe, and beyond who need reliable, scalable packaging supply without the complexity of an agent-based supply chain.</p>
             </div>

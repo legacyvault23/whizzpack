@@ -149,7 +149,7 @@ BC double wall is the most common double-wall specification for export from Indi
 
 **If you need high-quality colour printing on the outer surface:** E flute for premium, B flute for standard, C flute for basic.
 
-**If you are unsure:** request samples in both C and BC from your manufacturer. The cost difference is small on a sample; the cost difference on a failed shipment is significant.
+**If you are unsure:** request samples in both C and BC from your manufacturer. Whizzpack provides free samples, so testing both costs far less than a failed shipment.
 
 ---
 

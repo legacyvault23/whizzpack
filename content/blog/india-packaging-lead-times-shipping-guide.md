@@ -60,7 +60,7 @@ The more specific your specification, the faster and more accurate the quotation
 
 Total sampling stage: **2 to 4 weeks** including transit and approval.
 
-**Can you skip sampling?** For repeat orders of a previously approved product, yes. For first-time orders, skipping sampling is a meaningful risk  -  it removes your only opportunity to catch specification errors before 10,000 units are produced. The cost of a sample run (typically $150–$400 USD for courier shipping, with sample production often free or at nominal cost) is trivially small compared to the cost of a non-conforming bulk production.
+**Can you skip sampling?** For repeat orders of a previously approved product, yes. For first-time orders, skipping sampling is a meaningful risk  -  it removes your only opportunity to catch specification errors before 10,000 units are produced. Whizzpack provides free samples, and the extra time is small compared with the cost of a bulk order that is wrong.
 
 **Pro tip:** Provide written approval of samples in email and keep the sample units. These become your quality reference standard during production inspection.
 
@@ -158,6 +158,8 @@ Ask twice: once with the quote, so you can plan, and again when production is fi
 - CHIEF or CDS customs declaration on arrival
 - Clearance by your customs broker, which is quicker when the documents are complete before arrival
 - Delivery from port to warehouse
+
+Buying for another market? See [cotton bags for Europe](/cotton-bags-europe) and [packaging for Australia](/packaging-australia) for order terms, duty and paperwork.
 
 For UK-specific detail on port options, customs duty rates, and EPR compliance documentation for both corrugated boxes and cotton bags, see our [corrugated boxes UK import guide](/blogs/corrugated-boxes-india-for-uk-businesses) and [Cotton Bags for Seeds UK buyers guide](/blogs/importing-cotton-bags-seeds-uk-customs).
 

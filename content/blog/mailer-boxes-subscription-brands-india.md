@@ -27,7 +27,7 @@ For subscription brands, the key specification parameters are:
 
 **Print specification:** E-flute takes 4-colour process (CMYK) printing cleanly, allowing photographic imagery and complex brand designs. Litho-laminated construction - where a full-colour printed sheet is laminated onto the corrugated board - is the premium option for brands requiring the sharpest colour accuracy and widest design freedom. Standard flexo print on E-flute is adequate for 1 to 4 colour designs and significantly cheaper.
 
-**Interior finish:** White interior liner is standard for brands where the unboxing reveal matters. Kraft interior is cheaper and used when the box will contain inner packaging (tissue paper, pouches) that creates the visual.
+**Interior finish:** White interior liner is standard for brands where the unboxing reveal matters. Kraft interior is cheaper and used when the box will contain inner packaging (tissue paper, [cotton pouches](/cotton-dust-bags)) that creates the visual.
 
 **Size tolerance:** Mailer boxes must close firmly without being too tight or too loose. Internal dimensions must be specified to within 1mm tolerance and prototyped with your actual product before production runs.
 
