@@ -253,7 +253,7 @@ export default function CorrugatedBoxVariant({ navHtml, footerHtml, page, slug }
       description={page.description}
       canonical={canonical}
       ogType="website"
-      ogImage={page.ogImage}
+      ogImage="https://www.whizzpack.in/share/corrugated-boxes.jpg"
       schema={schema}
       navHtml={navHtml}
       footerHtml={footerHtml}

@@ -264,7 +264,7 @@ export default function CottonSeedBagVariant({ navHtml, footerHtml, page, slug }
       description={page.description}
       canonical={canonical}
       ogType="website"
-      ogImage={page.ogImage}
+      ogImage="https://www.whizzpack.in/share/cotton-seed-bags.jpg"
       schema={schema}
       navHtml={navHtml}
       footerHtml={footerHtml}

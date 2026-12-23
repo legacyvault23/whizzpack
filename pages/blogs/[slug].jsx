@@ -112,7 +112,7 @@ function extractFirstImage(html) {
 }
 
 export default function BlogPost({ frontmatter, contentHtml, navHtml, footerHtml, slug, relatedPosts }) {
-  const ogImage = frontmatter.ogImage || extractFirstImage(contentHtml) || 'https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=1200&auto=format&fit=crop&q=80';
+  const ogImage = frontmatter.ogImage || extractFirstImage(contentHtml) || 'https://www.whizzpack.in/share/whizzpack-boxes-and-cotton-bags.jpg';
   const schema = JSON.stringify([
     {
     "@context": "https://schema.org",

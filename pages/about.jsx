@@ -54,7 +54,7 @@ export default function About({ navHtml, footerHtml }) {
       description="Whizzpack is a factory-direct manufacturer and exporter of corrugated boxes and Cotton Bags for Seeds from Rajkot, Gujarat, India. Free samples and pre-shipment inspection. Serving importers in USA, UK, and worldwide since 2021."
       canonical="https://www.whizzpack.in/about"
       ogType="website"
-      ogImage="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=1200&auto=format&fit=crop&q=80"
+      ogImage="https://www.whizzpack.in/share/whizzpack-boxes-and-cotton-bags.jpg"
       schema={schema}
       navHtml={navHtml}
       footerHtml={footerHtml}

@@ -42,7 +42,7 @@ export default function BlogPage({ posts, navHtml, footerHtml, totalPages, curre
       title={`Packaging Insights for US & UK Importers - Page ${currentPage} | Whizzpack`}
       description="Expert guides on importing corrugated boxes and Cotton Bags for Seeds from India. Resources for US and UK buyers sourcing bulk packaging."
       canonical={`https://www.whizzpack.in/blogs/page/${currentPage}`}
-      ogImage="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=1200&auto=format&fit=crop&q=80"
+      ogImage="https://www.whizzpack.in/share/whizzpack-boxes-and-cotton-bags.jpg"
       ogType="website"
       schema={itemListSchema}
       navHtml={navHtml}
