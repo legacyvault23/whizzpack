@@ -1,6 +1,7 @@
 ﻿---
 title: "Corrugated Boxes for Candle and Home Fragrance Brands: Sourcing Secondary Packaging from India"
 date: "2026-08-25"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US, UK, and the Middle East. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["corrugated boxes", "candle packaging", "home fragrance packaging", "secondary packaging India", "glass packaging protection", "custom printed boxes", "export packaging", "eco-friendly packaging"]
@@ -26,7 +27,7 @@ Corrugated board is the dominant material for secondary packaging in the candle 
 
 **Recyclability.** Corrugated board is recyclable in standard curbside paper and cardboard collection in both the US and UK. For candle and fragrance brands that market themselves as eco-conscious, corrugated is a natural fit. FSC chain-of-custody certification is available for brands that want to make explicit sustainability claims on their packaging.
 
-**Weight-to-strength ratio.** Corrugated is strong relative to its weight. A well-specified shipper carton protects glass containers without adding excessive freight weight, which matters when shipping by sea freight over 20 to 28 days from India.
+**Weight-to-strength ratio.** Corrugated is strong relative to its weight. A well-specified shipper carton protects glass containers without adding excessive freight weight, which matters when shipping by sea freight from India.
 
 ## Formats Used in Candle and Fragrance Secondary Packaging
 
@@ -98,9 +99,9 @@ For candle and fragrance brands that have reached the volume where direct import
 
 **Production.** Standard production for a full container runs 18 to 28 working days from approved sample. Orders involving litho-lamination require an additional 5 to 7 working days.
 
-**Freight.** Ship candles by sea outside peak summer where possible: container temperatures can soften soy and paraffin wax. Sea freight from Mundra runs about 20 to 28 days to the US East Coast and 20 to 25 days to Felixstowe or Southampton. See our [US import guide](/blogs/importing-corrugated-boxes-from-india-to-usa) for the full process.
+**Freight.** Ship candles by sea outside peak summer where possible: container temperatures can soften soy and paraffin wax. Sailing time varies with the route, so ask for the current estimate before you fix a launch date. See our [US import guide](/blogs/importing-corrugated-boxes-from-india-to-usa) for the full process.
 
-**Ongoing supply.** After the first successful container, most candle brands establish a rolling order schedule. With seasonal peaks in the fragrance category - Christmas, Mother's Day, Valentine's Day - forward planning 12 to 16 weeks ahead for seasonal carton orders is standard practice.
+**Ongoing supply.** After the first successful container, most candle brands establish a rolling order schedule. With seasonal peaks in the fragrance category - Christmas, Mother's Day, Valentine's Day - it pays to order seasonal cartons several months ahead.
 
 ## What to Include in Your Initial Enquiry
 

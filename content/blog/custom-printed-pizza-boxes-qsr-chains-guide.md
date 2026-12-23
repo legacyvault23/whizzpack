@@ -1,6 +1,7 @@
 ---
 title: "Custom Printed Pizza Boxes for QSR Chains: A Buyer's Guide"
 date: "2026-11-26"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["pizza boxes", "custom pizza boxes", "QSR packaging", "food service packaging", "pizza chain packaging", "custom printed boxes", "food delivery packaging"]
@@ -67,9 +68,9 @@ The reason is straightforward: Indian corrugated manufacturers operate at struct
 
 The main practical difference versus a domestic supplier is lead time and planning discipline.
 
-Production lead time from a quality Indian manufacturer is 15 to 20 working days for flexo-printed pizza boxes after artwork approval. Add sea freight transit: 22 to 28 days to US East Coast ports, 18 to 22 days to US West Coast, 18 to 22 days to UK. Total cycle from purchase order to your warehouse: 8 to 12 weeks.
+Production lead time from a quality Indian manufacturer is 15 to 20 working days for flexo-printed pizza boxes after artwork approval. Sea freight to the US or UK is added to that, and the time changes with the route and world shipping conditions.
 
-That means chain buyers need to run a rolling 12 to 16 week inventory position. Ordering on a quarterly basis covers the production and transit cycle with margin for port or customs variation.
+That means chain buyers need to keep a rolling stock position that covers production, the voyage and a margin for port or customs delays. Many order on a fixed quarterly schedule for this reason.
 
 For chains that have made this shift, the planning discipline is not onerous. It is a different cadence than calling a domestic distributor for a two-week turnaround, but the per-unit savings at annual volumes more than compensate. For fast food operators sourcing a broader range of food service packaging alongside pizza boxes, our [guide to corrugated boxes for fast food restaurants](/blogs/corrugated-boxes-fast-food-restaurants) covers lead times, board grades, and specification standards for the full range of QSR applications.
 

@@ -1,6 +1,7 @@
 ---
 title: "Corrugated Boxes for Home Goods and Housewares Brands: India Sourcing Guide for UK and US Buyers"
 date: "2026-11-02"
+updated: "2026-12-23"
 excerpt: "Ceramics, cookware, soft furnishings, and small appliances all have different packaging requirements. This guide covers board grades, ECT ratings, fragile goods protection, and Amazon FBA compliance for home goods brands sourcing corrugated boxes from India."
 tags: ["corrugated boxes India", "home goods packaging", "housewares packaging", "corrugated boxes for home goods", "fragile goods packaging", "Amazon FBA packaging India"]
 coverImage: "/cover-corrugated-boxes-home-goods-housewares-india.jpg"
@@ -8,7 +9,7 @@ author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 ---
 
-Home goods and housewares represent one of the highest-volume categories for UK and US brands importing from India. Ceramics, stoneware, cookware, soft furnishings, bamboo accessories, candles, and small kitchen appliances all move through Indian factories in significant quantities. And all of them have different packaging requirements - what protects a set of ceramic bowls from a 28-day sea freight voyage is not the same as what protects a folded cotton throw.
+Home goods and housewares represent one of the highest-volume categories for UK and US brands importing from India. Ceramics, stoneware, cookware, soft furnishings, bamboo accessories, candles, and small kitchen appliances all move through Indian factories in significant quantities. And all of them have different packaging requirements - what protects a set of ceramic bowls from a long sea freight voyage is not the same as what protects a folded cotton throw.
 
 Getting the corrugated specification wrong for home goods has outsized consequences. A 5 kg stoneware bowl set packed in under-specced single wall will arrive as gravel. A lightweight cotton cushion cover packed in heavy double wall costs more to ship than the product is worth. The corrugated box must be matched to the specific product category.
 
@@ -145,7 +146,7 @@ For individual ceramic mugs packed with cell dividers, 150/120/150 GSM (420 tota
 
 **Can I use single wall corrugated for heavy stoneware?**
 
-For very heavy stoneware (cast iron casseroles, heavy stone mortar sets), single wall is borderline at best. At total case weights above 10 kg, specify 5-ply double wall (BCT 48 or higher). Sea freight container loads stack boxes 5 to 6 high on pallets, and a 10 kg case at the bottom of a stack carries significant compressive load over a 4-week voyage.
+For very heavy stoneware (cast iron casseroles, heavy stone mortar sets), single wall is borderline at best. At total case weights above 10 kg, specify 5-ply double wall (BCT 48 or higher). Sea freight container loads stack boxes 5 to 6 high on pallets, and a 10 kg case at the bottom of a stack carries significant compressive load for the whole voyage.
 
 **Do Indian manufacturers include cell dividers in the corrugated box price?**
 

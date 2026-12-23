@@ -2,6 +2,7 @@
 title: "Bulk Cotton Bags for Seeds: A Complete Buyer's Guide for Commercial Farms"
 excerpt: "Commercial farms and seed companies need more than small drawstring pouches. How to choose bulk cotton bags for seeds by size, GSM, closure type, and certification for large-scale agricultural and seed distribution use."
 date: "2026-07-27"
+updated: "2026-12-23"
 tags: ["bulk cotton bags seeds", "cotton bags for seeds", "agricultural seed packaging UK USA", "bulk seed storage bags", "cotton farm sacks India export"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
@@ -110,7 +111,7 @@ Key supply terms to confirm before placing an order:
 
 **MOQ (minimum order quantity):** Most factories require a minimum of 5,000 units per size per order. Some accept lower quantities for repeat customers or mixed-size orders.
 
-**Lead time:** 25 to 35 days from order confirmation to port of loading at Mundra or JNPT (Mumbai). Add 18 to 22 days sea transit to US East Coast, or 14 to 18 days to UK ports.
+**Lead time:** 25 to 35 days from order confirmation to port of loading at Mundra or JNPT (Mumbai). Sea freight comes after that. Ask for the current sailing estimate to your port, and order well ahead of planting season.
 
 **Customisation:** Sizes, GSM, closure type, and custom printing (screen print or heat transfer for logos and labelling) can all be specified. Confirm a sample before committing to a production run.
 

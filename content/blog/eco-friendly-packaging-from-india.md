@@ -1,6 +1,7 @@
 ﻿---
 title: "Eco-Friendly Packaging from India: Guide for US & UK Buyers"
 date: "2026-07-04"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["sustainable packaging", "eco-friendly boxes", "cotton bags", "green supply chain", "India export", "recycled corrugated"]
@@ -110,11 +111,11 @@ Ask for documents, not descriptions. FSC, GOTS, OCS, and OEKO-TEX certifications
 
 Eco-certified materials can add 5-10 days to sampling lead times versus standard materials, as the supplier may need to order specific certified inputs. Factor this into your timeline if you are running sustainability claims past a compliance team or need to submit samples to a retailer before placing a full order.
 
-Standard lead time for production runs -- corrugated boxes or cotton bags -- remains 25-35 days sea freight to the US East Coast and 18-22 days to UK ports once production is complete.
+Eco-certified materials do not change the shipping stage. Boxes and bags travel by sea once production is complete, and the sailing time depends on your port and world shipping conditions.
 
 For product-specific details, see our full guides on [importing corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa) and [sourcing Cotton Bags for Seeds from India](/blogs/sourcing-cotton-seed-bags-from-india).
 
 [Request samples or ask about certified material options](/cotton-seed-bags)
 
 ![Aerial view of a large cargo ship at sea representing export shipping from India to US and UK markets](https://images.pexels.com/photos/7512806/pexels-photo-7512806.jpeg?auto=compress&cs=tinysrgb&w=1200)
-*Sea freight timelines from India: 18-22 days to the UK, 25-35 days to the US East Coast.*
+*Packaging orders from India travel by sea. Ask for the current sailing estimate with your quote.*

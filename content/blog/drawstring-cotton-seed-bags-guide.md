@@ -1,6 +1,7 @@
 ﻿---
 title: "Drawstring Cotton Bags for Seeds: MOQ, Fabric Weights, Cord Types and Print Options"
 date: "2026-07-25"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["drawstring cotton bags seeds", "cotton bags for seeds", "seed packaging UK USA", "muslin seed pouches wholesale", "cotton drawstring bags seed brands", "seed bag manufacturer India"]
@@ -104,7 +105,7 @@ For US and UK seed companies evaluating Indian suppliers:
 
 **Minimum order quantities.** Most factories require a minimum of 5,000 bags per SKU for custom-printed orders. Plain (unprinted) bags can sometimes be ordered in smaller quantities. For a seed company ordering multiple sizes and varieties, combining SKUs into a single container order is the most freight-efficient approach.
 
-**Lead times.** Standard lead time for a custom order is 15 to 25 days for production, plus 25 to 35 days sea freight to US ports and 20 to 30 days to UK ports. First-time buyers should plan 8 to 10 weeks from order confirmation to delivery. Repeat orders from established suppliers can sometimes be expedited.
+**Lead times.** Standard lead time for a custom order is 15 to 25 days for production, plus sea freight. Sailing time depends on your port and current shipping conditions, so first-time buyers should ask for the latest estimate and add a buffer. Repeat orders from established suppliers can sometimes be expedited.
 
 **Samples before production.** Any credible supplier will provide pre-production samples of the bag construction and, for printed orders, a printed proof for your approval. Never commit to a full production run without approving a physical sample that matches your spec in fabric weight, size, construction, and print.
 

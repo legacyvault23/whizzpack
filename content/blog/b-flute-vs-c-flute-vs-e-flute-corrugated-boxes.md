@@ -1,13 +1,14 @@
 ﻿---
 title: "B Flute vs C Flute vs E Flute Corrugated Boxes: Which to Specify When Sourcing from India"
 date: "2026-08-07"
+updated: "2026-12-23"
 excerpt: "UK and US buyers sourcing corrugated boxes from India need to specify the flute type correctly - B flute (3mm) for retail and stacking, C flute (4mm) for general sea freight, E flute (1.5mm) for high-print retail packaging. This guide compares all four types on thickness, ECT ratings, and use case so you can write a correct specification for your Indian manufacturer."
 tags: ["corrugated boxes from India", "flute types corrugated boxes", "sourcing corrugated boxes India UK US", "corrugated box specification UK buyers", "India packaging sourcing guide"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 ---
 
-UK and US buyers sourcing corrugated boxes from India frequently receive a quote request form asking for "flute type" - and many are unsure what to write. Getting this wrong means boxes that crush in a 40ft container on a 28-day ocean voyage, fail a retailer's vendor compliance audit, or cost more than the application requires. Indian manufacturers produce all four main flute types (B, C, E, and BC double wall) at equivalent quality - the choice is entirely down to the buyer's application.
+UK and US buyers sourcing corrugated boxes from India frequently receive a quote request form asking for "flute type" - and many are unsure what to write. Getting this wrong means boxes that crush in a 40ft container on a long ocean voyage, fail a retailer's vendor compliance audit, or cost more than the application requires. Indian manufacturers produce all four main flute types (B, C, E, and BC double wall) at equivalent quality - the choice is entirely down to the buyer's application.
 
 When you are specifying a corrugated box from a manufacturer in India, one of the first decisions is flute type. The flute is the wavy medium layer inside the corrugated board. Its size and shape determine the board's thickness, compression strength, cushioning performance, and printability.
 
@@ -159,7 +160,7 @@ Flute type determines the board's structural profile, but liner grade determines
 A manufacturer who only asks for box dimensions without asking about liner grade or required strength is not asking the right questions. A well-specified corrugated box order will always include: dimensions (L x W x H), flute type, liner grade (or strength requirement), ply count, and printing specification. Our [corrugated box sizes and grades guide](/blogs/corrugated-box-sizes-grades-buyers-guide) explains common board grade formats and how to read ECT and GSM specifications when comparing quotes from Indian manufacturers.
 
 ![A large cargo ship on open water carrying containers on sea freight from India to the USA and UK](https://images.unsplash.com/photo-1670121180583-39ab653a071c?w=900&auto=format&fit=crop&q=80)
-*Sea freight from India to the USA or UK takes 22 to 30 days. The flute type and liner grade combination determines whether your boxes arrive intact.*
+*Boxes spend weeks stacked in a container on the way from India to the USA or UK. The flute type and liner grade combination determines whether your boxes arrive intact.*
 
 ---
 
@@ -171,11 +172,11 @@ B flute (3mm) has a tighter, denser profile that gives better flat crush resista
 
 **Which corrugated flute type is best for export shipping from India?**
 
-C flute single wall is the standard for most export cartons from India. It handles 5 to 15 kg per carton, survives 22 to 28 days of sea freight, and provides an adequate surface for basic branding. For heavier loads above 20 kg, or fragile goods on long routes, upgrade to BC double wall. Any established Indian corrugated manufacturer produces both in-house with no tooling premium for choosing one over the other.
+C flute single wall is the standard for most export cartons from India. It handles 5 to 15 kg per carton, holds up well in sea freight, and provides an adequate surface for basic branding. For heavier loads above 20 kg, or fragile goods on long routes, upgrade to BC double wall. Any established Indian corrugated manufacturer produces both in-house with no tooling premium for choosing one over the other.
 
 **What is BC double wall corrugated and when should I use it?**
 
-BC double wall (7mm, 5-ply) combines a B flute inner layer and a C flute outer layer bonded by a centre liner. The result is significantly stronger than any single wall profile, with the C flute contributing cushioning depth and the B flute contributing surface stiffness. Use BC double wall when your product exceeds 20 kg per carton, faces tall warehouse stacking, or ships via sea freight routes where humidity cycles degrade single wall strength over 22 to 30 days at sea.
+BC double wall (7mm, 5-ply) combines a B flute inner layer and a C flute outer layer bonded by a centre liner. The result is significantly stronger than any single wall profile, with the C flute contributing cushioning depth and the B flute contributing surface stiffness. Use BC double wall when your product exceeds 20 kg per carton, faces tall warehouse stacking, or ships via sea freight routes where humidity cycles weaken single wall board over a long voyage.
 
 **What is E flute corrugated board used for?**
 

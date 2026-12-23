@@ -1,7 +1,7 @@
 ---
 title: "India vs China: Sourcing Corrugated Boxes and Packaging"
 date: "2026-10-02"
-updated: "2026-12-22"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["India vs China packaging", "source packaging from India", "corrugated boxes India vs China", "India packaging supplier", "packaging import India"]
@@ -51,7 +51,7 @@ As a general guide for standard single-wall RSC corrugated boxes:
 | Ex-works price (before freight/duty) | Similar to China or 5 to 10% higher | Reference benchmark |
 | Section 301 duty (US buyers, December 2026) | 10% | 37.5% (25% plus 12.5%) |
 | Sea freight to US East Coast | Slightly longer voyage; similar cost | Shorter voyage from South China |
-| Sea freight to UK (Felixstowe) | 18 to 22 days, competitive rates | 25 to 30 days, competitive rates |
+| Sea freight to UK (Felixstowe) | Shorter distance; competitive rates | Longer distance; competitive rates |
 | Average US price after duty | Close to China; compare per box | Slightly lower on average; compare per box |
 
 For UK buyers where tariffs are not a factor, Chinese and Indian pricing is broadly comparable on standard grades. India has a slight edge on cotton-based packaging products (muslin bags, cotton seed bags) where local raw material availability is more favourable.
@@ -75,12 +75,8 @@ At Whizzpack, our MOQ for corrugated boxes is 5,000 units. This is in line with 
 **Production lead time** from order confirmation to port loading is broadly similar: 18 to 28 working days from both countries for standard corrugated boxes.
 
 **Sea freight transit:**
-- China (Shanghai/Guangzhou) to US East Coast: approximately 25 to 30 days
-- India (Mundra/JNPT) to US East Coast: approximately 25 to 32 days
-- China to UK (Felixstowe): approximately 25 to 30 days
-- India (Mundra) to UK (Felixstowe): approximately 18 to 22 days
 
-India is noticeably faster to UK ports. China and India are roughly equivalent to US East Coast ports.
+India is closer to UK ports by sea than China is. For the US East Coast, neither country has a clear advantage. Actual sailing times change with routes and world shipping conditions, so ask suppliers in both countries for a current estimate and compare those.
 
 **Risk profile:** China-India lead time comparison became important during the COVID container crunch and during periods of Suez Canal disruption (India-UK shipments via the Red Sea were rerouted in 2024, adding transit time). For US buyers, China-to-US routing (via Pacific) and India-to-US routing (via Suez or Cape) represent genuinely different supply chain risk exposures.
 

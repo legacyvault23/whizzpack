@@ -1,6 +1,7 @@
 ---
 title: "Sourcing Corrugated Boxes from Rajkot, Gujarat: What US and UK Importers Need to Know"
 date: "2026-10-02"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["corrugated box supplier Rajkot", "corrugated boxes Gujarat India", "corrugated box manufacturer Rajkot Gujarat", "packaging supplier Rajkot India", "corrugated boxes India export USA UK"]
@@ -95,8 +96,8 @@ The most reliable approaches for connecting with genuine factory-direct manufact
 | MOQ - corrugated boxes | 3,000 to 10,000 units per specification |
 | MOQ - cotton bags | 5,000 units per design |
 | Production lead time | 18 to 30 working days |
-| Sea freight to US East Coast | 26 to 32 days from Mundra |
-| Sea freight to UK (Felixstowe) | 18 to 22 days from Mundra |
+| Export ports | Mundra and Nhava Sheva |
+| Sailing time | Varies with port and route; ask for the current estimate |
 | Board grades available | 120/90/120 to 200/180/200 GSM |
 | Flute types | B, C, E, BC double wall, triple wall |
 | Print options | 1 to 4 colour flexo; offset litho laminate for premium |

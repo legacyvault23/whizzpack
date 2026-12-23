@@ -1,6 +1,7 @@
 ---
 title: "Corrugated Box Quote from India: What US and UK Importers Need to Prepare"
 date: "2026-09-22"
+updated: "2026-12-23"
 excerpt: "Getting an accurate corrugated box quote from an Indian manufacturer requires more than a box size. This guide walks US and UK importers through the exact specifications to prepare, what a good quote covers, and how to avoid the mistakes that slow down sourcing."
 tags: ["Corrugated Boxes", "India Sourcing", "Export Quote", "US Importer", "Get a Quote"]
 author: "Jash B."
@@ -71,7 +72,7 @@ Delivery destination affects the freight cost component of any landed-cost calcu
 
 ### 7. Target Timeline
 
-State when you need the boxes at destination. This allows the supplier to confirm whether your timeline is achievable given current production loading, and to advise on the latest acceptable order date based on sea freight transit times. From India, standard sea freight to the US East Coast takes 22 to 28 days; to the UK, 18 to 22 days.
+State when you need the boxes at destination. This allows the supplier to confirm whether your timeline is achievable given current production loading, and to advise on the latest acceptable order date based on sea freight transit times. Those times move with the route and world shipping conditions, so ask for the current estimate, not a standard figure.
 
 ---
 
@@ -87,7 +88,7 @@ A professional quote from an Indian corrugated box manufacturer should cover the
 - **Production lead time** from payment or sample approval to cargo ready date
 - **Minimum order quantity** for the quoted specification
 - **Sample availability** - can samples be produced before the production order, and at what cost
-- **Payment terms** - typical for Indian exporters is 30% advance, 70% against Bill of Lading copy
+- **Payment terms** - how much is due at each stage. At Whizzpack it is 50% advance, 30% when production is finished and 20% before shipping
 - **Quality documentation** available - burst strength test certificates, GSM verification, pre-shipment inspection options
 
 Any quote that does not include the board specification in writing should be treated as provisional. You need the spec confirmed before you can compare it against another quote or verify it against your requirements.
@@ -154,7 +155,7 @@ For a complete specification, a professional manufacturer will return a quote wi
 Yes. Most established Indian corrugated box manufacturers will produce samples in your exact specification. Samples are typically 50 to 100 units, air-shipped to you, with a lead time of 5 to 7 working days from confirmation. There is usually a sample cost, which may be credited against your first production order.
 
 **What payment terms should I expect from an Indian manufacturer?**
-The industry standard is 30% advance against purchase order and 70% against bill of lading copy. Established buyers with a track record of repeat orders may negotiate different terms over time, but 30/70 is the starting norm and protects both parties.
+Terms differ between factories, but most ask for an advance with the purchase order and the balance in one or more stages. Whizzpack's terms are 50% advance, 30% when production is finished and 20% before shipping. Get the stages in writing on the quote, so both sides know what triggers each payment.
 
 **Is it possible to compare quotes from multiple Indian suppliers?**
 Yes, and it is sensible to do so for a first order. The important point is to ensure the quotes are for identical specifications - the same flute, the same liner GSM, the same print specification. A C flute / 150 GSM kraftliner quote is not comparable with a C flute / 100 GSM test liner quote even if the unit price appears similar. Always confirm the board specification before comparing prices.

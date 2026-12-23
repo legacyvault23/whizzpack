@@ -1,6 +1,7 @@
 ---
 title: "How to Verify Corrugated Box Quality from India: Burst Strength, ECT, and Certificates"
 date: "2026-10-02"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["corrugated box quality India", "burst strength corrugated boxes India", "ECT certificate India corrugated", "corrugated box test certificate", "India corrugated box quality verification"]
@@ -41,7 +42,7 @@ Corrugated board quality is measured with three tests. Understanding what each o
 
 **What it measures:** The load the corrugated board can carry before the flute columns collapse under vertical (stacking) load. Expressed in kN/m (kilonewtons per metre) or lb/in (pounds per linear inch).
 
-**When it matters:** ECT is the more relevant test for sea freight export, because boxes in a container are stacked under vertical compression for 3 to 4 weeks. A box that passes a high burst strength test but has low ECT will be crushed by the weight of boxes above it before it reaches port.
+**When it matters:** ECT is the more relevant test for sea freight export, because boxes in a container are stacked under vertical compression for the whole voyage. A box that passes a high burst strength test but has low ECT will be crushed by the weight of boxes above it before it reaches port.
 
 **Required ECT values for common export applications:**
 

@@ -1,6 +1,7 @@
 ---
 title: "Cotton Bags for Seed Kits and Garden Gift Brands: Sourcing from India to USA and UK"
 date: "2026-12-02"
+updated: "2026-12-23"
 excerpt: "Grow-your-own kits, botanical subscription boxes, and garden gift brands need cotton bags that look premium, hold certification marks, and arrive on time for peak gift season. Here is what US and UK brands need to specify when sourcing factory-direct from India."
 tags: ["cotton bags seed kits", "garden gift brand packaging India", "cotton bags grow your own kits", "branded cotton bags UK USA", "seed kit packaging supplier India", "OEKO-TEX cotton bags gift brands"]
 author: "Jash B."
@@ -149,11 +150,10 @@ Gift brand buyers face a tighter sourcing calendar than agricultural buyers. Chr
 | Courier shipping of samples to US or UK | 4 to 6 days |
 | Sample review and approval | 1 to 5 days |
 | Production of approved order | 15 to 25 working days |
-| Sea freight to US East Coast | 25 to 30 days |
-| Sea freight to UK (Felixstowe) | 20 to 25 days |
-| Customs clearance and delivery | 3 to 7 days |
+| Sea freight to US or UK | Varies with route and season |
+| Customs clearance and delivery | Depends on port and distance |
 
-For a Christmas delivery to US or UK warehouses, the latest a brand can place a production-approved order and ship by sea is approximately early September. Orders placed in July or August allow time for sampling and artwork revisions before the production deadline.
+For a Christmas delivery to US or UK warehouses, aim to place the order by July or August. That leaves time for sampling and artwork revisions, and a buffer if the voyage takes longer than expected.
 
 Brands sourcing from India for the first time should build in an extra 2 to 3 weeks for the initial supplier qualification and artwork alignment. Repeat orders on approved specifications move significantly faster because the sampling stage is skipped.
 

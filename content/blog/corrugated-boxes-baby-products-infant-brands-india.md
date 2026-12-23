@@ -2,6 +2,7 @@
 title: "Corrugated Boxes for Baby Products and Infant Brands: India Sourcing Guide for UK and US Buyers"
 slug: "corrugated-boxes-baby-products-infant-brands-india"
 date: "2026-11-12"
+updated: "2026-12-23"
 author: "Jash B."
 excerpt: "UK and US baby brands sourcing corrugated boxes from India need non-toxic inks, FSC certification, and Amazon FBA compliance baked into every spec. This guide covers board grades by product category, safety ink standards, cell dividers for glass bottles, and what to get right before your first order."
 tags: ["corrugated boxes", "baby products", "infant brands", "India sourcing", "Amazon FBA", "FSC", "eco-friendly packaging", "UK import", "US buyers"]
@@ -126,7 +127,7 @@ If your product range includes glass nursing bottles, glass feeding jars, or gla
 
 ## Minimum Order Quantity and Lead Times
 
-The minimum order quantity for corrugated boxes, including baby product variants with custom print and cell dividers, is 5,000 units per SKU. Standard production lead time from confirmed purchase order and approved artwork is 25 to 35 days. Sea freight transit time from an Indian port to Felixstowe (UK) or Los Angeles/Long Beach (US) is an additional 18 to 28 days depending on routing and carrier.
+The minimum order quantity for corrugated boxes, including baby product variants with custom print and cell dividers, is 5,000 units per SKU. Standard production lead time from confirmed purchase order and approved artwork is 25 to 35 days. Sea freight to the UK or US is additional and depends on the routing, the carrier and current shipping conditions.
 
 For brands launching a new line, we can discuss sample production outside the standard MOQ to validate the specification before committing to a full order.
 

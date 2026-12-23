@@ -1,6 +1,7 @@
 ﻿---
 title: "Mailer Boxes for Subscription Brands: Sourcing from India at Scale"
 date: "2026-08-14"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["mailer boxes", "subscription box packaging", "custom printed boxes", "DTC packaging", "India export", "corrugated boxes"]
@@ -65,15 +66,14 @@ A mailer box programme from India typically works on this cycle:
 - Physical sample production and shipping: 8-12 working days
 - Sample approval: your internal review time
 - Production of full run: 20-28 working days (litho-laminated takes longer than flexo)
-- Sea freight to US East Coast: 22-28 days from Mundra Port
-- Sea freight to UK ports (Felixstowe): 18-22 days
+- Sea freight from Mundra Port: ask for the current estimate to your port
 
-For quarterly subscription box programmes, order 12-14 weeks ahead of your dispatch date. For monthly programmes, you will need a rolling inventory of at least two production runs in stock.
+For quarterly subscription box programmes, order at least one full box cycle ahead of your dispatch date. For monthly programmes, you will need a rolling inventory of at least two production runs in stock.
 
 The key discipline is decoupling your artwork/design calendar from your production calendar. Lock artwork 4 weeks before production begins. Production runs concurrently with your design finalisation for the following cycle.
 
 ![Sea freight container ship crossing the ocean transporting export goods from India to US and UK markets](https://images.pexels.com/photos/6958448/pexels-photo-6958448.jpeg?auto=compress&cs=tinysrgb&w=1200)
-*Sea freight from Mundra Port to US East Coast takes 22-28 days. Plan a rolling inventory of 12-14 weeks to keep the subscription programme running without stock-outs.*
+*Subscription dates are fixed but sailing times are not. Hold enough stock to cover a late vessel.*
 
 ## What to Ask a Supplier
 
@@ -100,7 +100,7 @@ Most established Indian manufacturers work to an MOQ of 5,000 units per size and
 
 **How long does it take to produce custom mailer boxes in India?**
 
-Production lead time from approved artwork and die-line to port loading is typically 20 to 30 working days for E-flute flexo-printed mailer boxes, and 25 to 35 working days for litho-laminated boxes. Add 22 to 28 days sea freight to US East Coast ports, or 18 to 22 days to UK ports. A first order including die-line approval and physical prototype should budget 10 to 14 weeks total from initial specification to warehouse receipt.
+Production lead time from approved artwork and die-line to port loading is typically 20 to 30 working days for E-flute flexo-printed mailer boxes, and 25 to 35 working days for litho-laminated boxes. Sea freight comes after that and depends on your port and current shipping conditions. A first order also needs time for die-line approval and a physical prototype, so begin well before your launch box.
 
 **What print methods are available for subscription mailer boxes from India?**
 

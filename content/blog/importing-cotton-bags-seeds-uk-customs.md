@@ -1,7 +1,7 @@
 ﻿---
 title: "Importing Cotton Bags for Seeds to the UK: Commodity Codes, Duty Rates and Customs Process"
 date: "2026-08-30"
-updated: "2026-12-22"
+updated: "2026-12-23"
 excerpt: "UK seed brands importing cotton bags from India face a straightforward customs process once you know the commodity code, the 0% duty rate under the UK-India trade agreement, and what documents your supplier must provide. This guide covers the complete UK customs process."
 tags: ["importing cotton bags seeds UK", "UK customs cotton bags India", "cotton bag import duty UK", "UK commodity code cotton bags seeds", "UK India trade agreement cotton bags duty", "UK seed packaging import India"]
 author: "Jash B."
@@ -113,7 +113,7 @@ The main UK ports for sea freight from India are:
 
 **London Gateway** - A modern deep-water port in the Thames Estuary that has grown as an alternative to Felixstowe, particularly for goods destined for the London and South East market.
 
-Sea freight transit time from Mundra (Gujarat) or JNPT (Mumbai) to Felixstowe is typically 22 to 28 days, varying by service and any transhipment routing via Colombo, Salalah, or European hubs.
+Sailing time from Mundra (Gujarat) or JNPT (Mumbai) varies by service, by season and by any transhipment via Colombo, Salalah, or European hubs. World events can change the route too, so work from a current estimate and not a fixed number of days.
 
 ![Stacks of multicoloured shipping containers at a major port terminal, showing the scale of international freight operations connecting India to UK importers](https://images.pexels.com/photos/12378286/pexels-photo-12378286.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *Container freight from India travels via established shipping lines on well-serviced routes to Felixstowe, Southampton and London Gateway. Booking through a freight forwarder with India experience gives access to negotiated rates and routing expertise.*
@@ -163,12 +163,12 @@ A typical first order timeline from inquiry to UK warehouse:
 - Air freight of sample to UK: 5-7 working days
 - Sample review and specification sign-off: your internal time
 - Production of full order: 20-30 working days
-- Sea freight Mundra to Felixstowe: 18-22 days
-- UK customs clearance and inland delivery: 2-5 working days
+- Sea freight Mundra to Felixstowe: current estimate given with your quote
+- UK customs clearance and inland delivery: ask your broker what to allow
 
-Allow 12-14 weeks for a first order. Eco-certified materials (GOTS, OCS) may add 5-8 days to production, as the manufacturer may need to pre-order certified inputs. For a full stage-by-stage breakdown of the import timeline covering both corrugated boxes and cotton bags, our [India packaging lead times guide](/blogs/india-packaging-lead-times-shipping-guide) details realistic figures for each step from enquiry through warehouse delivery.
+Eco-certified materials (GOTS, OCS) may add 5-8 days to production, as the manufacturer may need to pre-order certified inputs. For a full stage-by-stage breakdown of the import timeline covering both corrugated boxes and cotton bags, our [India packaging lead times guide](/blogs/india-packaging-lead-times-shipping-guide) explains each step from enquiry through warehouse delivery.
 
-Repeat orders, once specification is fixed, typically run 8-10 weeks from purchase order to delivery.
+Repeat orders are quicker once the specification is fixed, because the sample stages drop out.
 
 ## Questions to Ask Before Ordering
 
@@ -188,7 +188,7 @@ Repeat orders, once specification is fixed, typically run 8-10 weeks from purcha
 - Current UK-India preferential rate verified on the UK Trade Tariff tool
 - Customs broker appointed with India textile import experience
 - Supplier confirmed to provide: commercial invoice, packing list, bill of lading, Form A or REX statement of origin, and any certification documents
-- Sea freight transit time factored into your delivery planning (22 to 28 days from Gujarat ports to Felixstowe)
+- Sea freight transit time factored into your delivery planning (use the latest estimate, plus a buffer)
 - Import VAT recovery position confirmed with your accountant
 
 For the complete process of sourcing cotton bags from India, including factory vetting, sample ordering, and production lead times, see our [full sourcing guide for UK importers](/blogs/sourcing-cotton-seed-bags-from-india).

@@ -1,6 +1,7 @@
 ---
 title: "Corrugated Boxes for Apparel and Fashion Brands: Sourcing from India to USA and UK"
 date: "2026-09-28"
+updated: "2026-12-23"
 excerpt: "If you are sourcing corrugated boxes for fashion and apparel from India, this guide covers the box types, print options, and sizing specifics that clothing brands need. Factory-direct from Rajkot, FSC certified board, MOQ 5,000 units."
 tags: ["Corrugated Boxes", "Apparel Packaging", "Fashion Brands", "India Supplier", "Custom Printed Boxes"]
 author: "Jash B."
@@ -137,10 +138,9 @@ For a first corrugated box order from India, plan on the following:
 | Production, plain or single colour | 12 to 18 working days |
 | Production, multi-colour print | 15 to 25 working days |
 | Export documentation | 2 to 3 days |
-| Sea freight to US East Coast | 22 to 28 days |
-| Sea freight to UK | 18 to 22 days |
+| Sea freight to US or UK | Current estimate given with the quote |
 
-Repeat orders on confirmed specifications move significantly faster. Production for a repeat run is 10 to 15 working days, with no sampling stage required. For planning seasonal buying cycles, allow 10 to 12 weeks from purchase order to delivery for a new specification, and 7 to 8 weeks for a confirmed repeat.
+Repeat orders on confirmed specifications move significantly faster. Production for a repeat run is 10 to 15 working days, with no sampling stage required. For seasonal buying cycles, place the order as soon as the specification is fixed, because sailing times change with world shipping conditions and a late collection cannot be recovered at sea.
 
 For a detailed breakdown of what to prepare before requesting a quote, see our [corrugated box quote guide for US and UK importers](/blogs/corrugated-box-quote-india-what-to-know).
 

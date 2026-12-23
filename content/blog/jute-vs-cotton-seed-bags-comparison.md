@@ -2,6 +2,7 @@
 title: "Jute vs Cotton Bags for Seeds: Which Is Right for Your Operation?"
 excerpt: "Both jute and cotton are natural, biodegradable alternatives for seed packaging - but they are not interchangeable. A practical comparison for UK and US seed companies across durability, breathability, certifications, cost, and sustainability."
 date: "2026-07-28"
+updated: "2026-12-23"
 tags: ["jute vs cotton bags seeds", "cotton bags for seeds", "seed packaging comparison UK USA", "natural fibre seed bags", "sustainable seed packaging"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
@@ -182,7 +183,7 @@ When sourcing seed bags from an Indian manufacturer, the jute-vs-cotton decision
 
 **Jute bags from India:** India and Bangladesh are the world's two largest jute producers, and Indian factories in West Bengal (Kolkata) and Bihar produce jute sacking in large volumes at low per-unit cost. The key question to ask any Indian jute bag supplier: is the fabric JBO-treated? Request confirmation that the jute is JBO-free if the bags will be used with seed intended for food consumption or organic certification. JBO-free jute bags carry a small cost premium but are the only acceptable option for most US and UK seed companies.
 
-**Cotton bags from India:** Rajkot in Gujarat and Tirupur in Tamil Nadu are the main cotton bag production centres in India. Cotton bags suitable for seed company retail programmes - with OEKO-TEX certification, custom screen printing, and natural drawstring closures - are standard production items from these facilities. Lead time for custom-printed cotton bags is 25 to 35 working days from sample approval. Sea freight from India to UK ports (Felixstowe, Southampton) runs 18 to 25 days; to US East Coast ports, 25 to 30 days.
+**Cotton bags from India:** Rajkot in Gujarat and Tirupur in Tamil Nadu are the main cotton bag production centres in India. Cotton bags suitable for seed company retail programmes - with OEKO-TEX certification, custom screen printing, and natural drawstring closures - are standard production items from these facilities. Lead time for custom-printed cotton bags is 25 to 35 working days from sample approval. Sea freight to the UK or US is additional and varies with the route and season.
 
 **Combined orders:** Some seed companies order both from India - jute bags for bulk agricultural supply and cotton bags for retail-facing product lines. Whizzpack produces cotton bags; for jute, the recommendation is a specialist jute manufacturer in West Bengal or a trading company that handles both.
 

@@ -2,14 +2,14 @@
 title: "Heavy-Duty Corrugated Boxes from India: Double Wall, Triple Wall and What to Specify"
 excerpt: "Not every shipment fits in a standard single-wall box. If you are sourcing heavy-duty corrugated boxes from India, this guide covers double-wall and triple-wall construction, burst strength ratings, ECT values, and exactly what to specify to an Indian manufacturer for industrial and export applications."
 date: "2026-07-28"
-updated: "2026-12-22"
+updated: "2026-12-23"
 tags: ["heavy duty corrugated boxes", "triple wall boxes", "export packaging", "industrial boxes", "corrugated boxes India"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 ---
 
 
-If you are sourcing corrugated boxes from India for heavy industrial goods or long sea freight routes to the US or UK, standard single-wall construction will not be enough. When you are importing heavy machinery components, dense agricultural products, industrial tools, or goods that must survive multiple handling events across a 25-to-30-day ocean voyage, you need double-wall or triple-wall construction with verifiable strength ratings.
+If you are sourcing corrugated boxes from India for heavy industrial goods or long sea freight routes to the US or UK, standard single-wall construction will not be enough. When you are importing heavy machinery components, dense agricultural products, industrial tools, or goods that must survive multiple handling events across a long ocean voyage, you need double-wall or triple-wall construction with verifiable strength ratings.
 
 Heavy-duty corrugated boxes - double-wall and triple-wall constructions - are engineered for exactly these applications. This guide explains how they are built, how to read the specifications, what to look for when sourcing from Indian manufacturers, and how to match box construction to your actual shipping requirements.
 
@@ -151,7 +151,7 @@ India is a cost-effective source for heavy-duty corrugated boxes, with manufactu
 
 **MOQ:** Heavy-duty boxes (double and triple wall) typically have higher MOQs than standard boxes because the heavier board requires larger production runs for paper efficiency. Expect 1,000 to 5,000 units per size as a minimum.
 
-**Lead time:** 25 to 35 days from order confirmation to port of loading. Allow 18 to 22 days additional for sea freight to the US East Coast.
+**Lead time:** 25 to 35 days from order confirmation to port of loading. Sea freight is additional and depends on the destination port and the route.
 
 **Pallet packing:** Specify how the boxes should be palletised for sea freight, including maximum pallet height and whether stretch wrap and corner boards are required.
 

@@ -1,7 +1,7 @@
 ﻿---
 title: "Pizza Boxes from India: Sourcing Guide for US Pizzerias and Distributors"
 date: "2026-07-15"
-updated: "2026-12-22"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["pizza boxes", "pizza packaging", "corrugated boxes India", "food packaging import", "wholesale pizza boxes", "USA import"]
@@ -82,13 +82,13 @@ Most pizza box orders are shipped by sea freight in 20-foot or 40-foot container
 
 **Well-connected US destination ports from Mundra:**
 
-For US West Coast buyers, Los Angeles (USLAX) and Long Beach (USLGB) receive direct services from Mundra with transit times of approximately 18 to 22 days. For East Coast buyers, New York/New Jersey (USNYC) and Savannah, Georgia (USSAV) are the most efficient endpoints, with transit times of 22 to 28 days via Suez Canal routing.
+For US West Coast buyers, Los Angeles (USLAX) and Long Beach (USLGB) are the main entry ports. For East Coast buyers, New York/New Jersey (USNYC) and Savannah, Georgia (USSAV) are the usual choices. Sailing times change with the route and world shipping conditions, so ask for a current estimate to your port.
 
 If you are distributing to the Midwest, Savannah is often preferred because it connects efficiently to rail and trucking corridors into Chicago, Atlanta, and beyond.
 
 **Incoterms to use:** For a first import, FOB (Free on Board) is the most common starting point. The Indian manufacturer loads your goods onto the vessel at Mundra, and your freight forwarder handles everything from there. Once you build a relationship and volume, you can move to CIF (Cost, Insurance, Freight) if you prefer the supplier to arrange freight.
 
-**Lead time:** A standard production and shipping cycle from India to the US runs 6 to 10 weeks from order confirmation. This includes production (typically 2 to 4 weeks) plus vessel booking and transit. Plan your inventory accordingly, especially around Indian holidays (Diwali in October/November can slow production).
+**Lead time:** Production typically takes 2 to 4 weeks from order confirmation. Vessel booking and the voyage come after that and vary through the year. Plan your inventory accordingly, especially around Indian holidays (Diwali in October/November can slow production).
 
 ## Minimum Order Quantities
 
@@ -127,7 +127,7 @@ Importing directly from India for the first time involves a few first-time steps
 
 **Inspection.** You can arrange a third-party pre-shipment inspection (PSI) at the factory before goods are loaded. For a first order, this is worth doing. Companies like SGS, Bureau Veritas, and Intertek offer this service and will check dimensions, print quality, and board strength against your specification.
 
-**Buffer stock.** Because transit times are 3 to 6 weeks, you will need to maintain more inventory than you would if buying domestically. Work backwards from your weekly consumption to calculate how many weeks of stock you need to hold.
+**Buffer stock.** Because the boxes travel by sea and arrival dates can move, you will need to maintain more inventory than you would if buying domestically. Work backwards from your weekly consumption to calculate how many weeks of stock you need to hold.
 
 Once you have done one successful order, the process repeats itself. Most buyers find that after the first container, the second and third orders are straightforward.
 

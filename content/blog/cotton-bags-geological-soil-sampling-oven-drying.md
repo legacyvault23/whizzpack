@@ -11,6 +11,7 @@ tags:
   - Australia
   - barcode labels
 date: "2026-10-24"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash leads export sales at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for UK, US, and Australian buyers."
 ogImage: "https://images.pexels.com/photos/8851254/pexels-photo-8851254.jpeg?auto=compress&cs=tinysrgb&w=1200"
@@ -180,7 +181,7 @@ Key considerations for geological cotton bags sourced from India:
 
 Minimum order at Whizzpack is 5,000 units per SKU. Custom dimensions, custom print (sequential numbers or programme codes), and OEKO-TEX-compliant cotton are available at that minimum order. For a guide to sourcing cotton bags from India and what to include in your RFQ, see our [sourcing cotton bags from India guide](/blogs/sourcing-cotton-seed-bags-from-india).
 
-Sea freight lead times from Rajkot to Australia (Melbourne/Sydney) are approximately 18-24 days. Total lead time from order confirmation to delivery is typically 6-9 weeks including production.
+Bags for Australia ship by sea after production. Sailing time depends on the port and current shipping conditions, so order ahead of the field season and ask for the latest estimate with your quote. Our [Australia page](/packaging-australia) covers duty and order terms.
 
 ## What to Include in Your RFQ for Geological Sample Bags
 

@@ -1,6 +1,7 @@
 ﻿---
 title: "Muslin Bags Wholesale from India: A Buying Guide for US and UK Importers"
 date: "2026-08-07"
+updated: "2026-12-23"
 excerpt: "India is the world's largest producer of muslin fabric. If you are buying muslin bags wholesale for retail, herbs, tea, gifts, or agriculture, here is how to source them factory-direct."
 tags: ["Muslin Bags", "Cotton Bags", "Wholesale", "India Export", "Sustainable Packaging"]
 author: "Jash B."
@@ -140,9 +141,9 @@ For wholesale distributors placing an initial stocking order across multiple siz
 
 **Production lead time:** 15 to 20 working days for plain bags; 20 to 30 working days for printed bags.
 
-**Sea freight transit:** 22 to 28 days to US East Coast ports; 18 to 25 days to UK ports.
+**Sea freight:** depends on your port, the route and world shipping conditions. The latest estimate comes with your quote.
 
-**Total order-to-delivery:** 8 to 12 weeks for first orders. Establish a reorder schedule once you know your velocity.
+**Reordering:** Establish a reorder schedule once you know your velocity.
 
 ---
 
@@ -192,7 +193,7 @@ Muslin is a plain-weave cotton fabric typically produced at 60 to 160 GSM with a
 
 **How long does it take to receive a wholesale muslin bag order from India?**
 
-Production lead time for plain muslin bags is 15 to 20 working days; for printed bags, 20 to 30 working days. Sea freight transit from India is 18 to 25 days to UK ports (Felixstowe, Southampton) and 22 to 28 days to US East Coast ports. Total order-to-delivery time is 8 to 12 weeks for a first order. For repeat orders on established specifications, 6 to 8 weeks is typical. Plan your first order with a 12-week buffer and establish a reorder schedule once you have 8 weeks of stock remaining.
+Production lead time for plain muslin bags is 15 to 20 working days; for printed bags, 20 to 30 working days. Sea freight is added to that. We do not promise a fixed sailing time because it changes with world shipping conditions, but we share the latest estimate for your port with the quote. Leave a buffer on the first order, then set a reorder point from your own usage.
 
 ## Sourcing Muslin Bags from Whizzpack
 

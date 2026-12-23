@@ -1,6 +1,7 @@
 ---
 title: "Corrugated Boxes for Snack Food Brands: Sourcing Secondary Packaging from India"
 date: "2026-10-12"
+updated: "2026-12-23"
 excerpt: "UK and US snack food brands source corrugated secondary packaging from India for shelf-ready displays, e-commerce shipping, and transit outers. A practical guide to board grades, SRP specs, FSC certification, and lead times."
 tags: ["corrugated boxes snack food", "shelf ready packaging India", "food packaging secondary packaging", "SRP corrugated boxes", "FMCG packaging India", "snack brand corrugated boxes"]
 author: "Jash B."
@@ -119,10 +120,9 @@ At Whizzpack, the minimum order quantity for corrugated boxes is 5,000 units per
 
 - Production (plain or one-colour): 20 to 25 working days after order confirmation and approved artwork
 - Production (custom-printed, 2 to 4 colours): 25 to 35 working days
-- Sea freight to UK ports (Felixstowe, Southampton): 18 to 25 days
-- Sea freight to US East Coast (New York, Savannah): 22 to 30 days
+- Sea freight to UK or US ports: varies with the route and world shipping conditions, so the current estimate comes with your quote
 
-Total order-to-delivery for a first order: 8 to 12 weeks. For established reorder relationships on confirmed specifications, 6 to 8 weeks is typical.
+Reorders on a confirmed specification are quicker because there is no sample stage.
 
 ### Sampling
 
@@ -157,7 +157,7 @@ The minimum order quantity at Whizzpack is 5,000 units per specification (per si
 
 **How does sourcing corrugated boxes from India compare to a local UK supplier for a snack food brand?**
 
-Indian manufacturers offer significantly lower unit cost for medium-to-large production runs, full custom specification capability (any size, board grade, custom SRP engineering, full-colour print), and strong FSC and recycled content credentials. The trade-off is lead time: an Indian supplier requires 8 to 12 weeks total for a first order versus a few days from a local UK supplier. The practical approach for snack food brands is to use Indian suppliers for planned seasonal or new product launch runs, placed 14 to 16 weeks in advance, and maintain a small buffer stock from a local supplier for reactive top-up needs.
+Indian manufacturers offer significantly lower unit cost for medium-to-large production runs, full custom specification capability (any size, board grade, custom SRP engineering, full-colour print), and strong FSC and recycled content credentials. The trade-off is lead time: an order from India has to be made and then shipped by sea, while a local UK supplier may deliver in days. The practical approach for snack food brands is to use Indian suppliers for planned seasonal or new product launch runs, placed several months in advance, and maintain a small buffer stock from a local supplier for reactive top-up needs.
 
 ---
 

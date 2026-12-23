@@ -1,6 +1,7 @@
 ---
 title: "RSC Corrugated Boxes from India: UK and US Buyer Sourcing Guide"
 date: "2026-10-02"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["RSC corrugated boxes India UK US", "regular slotted carton India import", "RSC boxes sourcing guide UK buyers", "corrugated boxes India export USA", "RSC boxes MOQ lead times India"]
@@ -105,7 +106,7 @@ RSC is the dominant format for Amazon FBA and direct-to-consumer e-commerce fulf
 - **Label placement:** Ensure the box panel dimensions leave adequate clear zones for shipping labels and FNSKU barcodes without overlapping the artwork.
 - **Weight per box:** Amazon's standard FBA label requirements change at 50 lb (22.7 kg). Boxes above this weight require a "Team Lift" label. Specify the product weight per box when ordering so the factory can recommend the correct board grade and include space for the required label.
 
-For high-volume FBA replenishment (palletised inbound), RSC from India typically requires 8 to 16 weeks from specification to first warehouse delivery for a new customer. Repeat orders typically run 6 to 10 weeks.
+For high-volume FBA replenishment (palletised inbound), a new customer should allow for sampling, production, the voyage and customs before the first warehouse delivery. Repeat orders skip the sampling stage.
 
 ---
 
@@ -120,8 +121,7 @@ For high-volume FBA replenishment (palletised inbound), RSC from India typically
 | MOQ for custom printed RSC | 5,000 units per print configuration |
 | Production lead time (unprinted) | 15 to 20 working days |
 | Production lead time (printed) | 20 to 28 working days |
-| Sea freight Mundra to US East Coast | 26 to 32 days |
-| Sea freight Mundra to UK (Felixstowe) | 18 to 22 days |
+| Sea freight from Mundra | Current estimate given with the quote |
 | Sample lead time (air freight) | 8 to 12 working days |
 
 ---
@@ -132,7 +132,7 @@ Factory-direct RSC boxes from India typically land at 30 to 50% below equivalent
 
 The key conditions for this saving to hold:
 - Order volume is at least 3,000 to 5,000 units per specification (smaller volumes may not justify the freight cost per unit)
-- You have sufficient lead time (10 to 16 weeks for a first order)
+- You have sufficient lead time (a first order includes sampling, production and sea freight)
 - Your specification is fixed for the production run (mid-run changes are expensive)
 
 For buyers with consistent, predictable demand and sufficient order volumes, the economics of India-sourced RSC boxes are difficult to match domestically.

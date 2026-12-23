@@ -1,6 +1,7 @@
 ---
 title: "Pizza Box Supplier for Chicago and the Midwest: Deep Dish, Tavern Style and Detroit Style Boxes Delivered Factory-Direct"
 date: "2026-12-04"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["pizza box supplier Chicago", "deep dish pizza boxes", "pizza box supplier Illinois", "Detroit style pizza boxes", "pizza box supplier Midwest", "wholesale pizza boxes Milwaukee St Louis"]
@@ -23,13 +24,13 @@ Whizzpack manufactures corrugated pizza boxes in Rajkot, India, and delivers to 
 
 Chicago is inland, so every factory-direct pizza box order arrives in two legs: ocean to a coastal port, then intermodal rail to a Chicago rail terminal. There are three common routes:
 
-**Via New York / New Jersey.** Ocean transit from Mundra is about 22 to 28 days via the Suez Canal, followed by roughly 3 to 5 days of rail to Chicago. This is often the fastest overall route for Chicago.
+**Via New York / New Jersey.** The container sails to the East Coast, then moves to Chicago by rail.
 
-**Via Savannah, Georgia.** Similar ocean transit to the East Coast, with rail and truck corridors into Chicago, Atlanta, and the wider Midwest. Useful when East Coast vessel space is tight.
+**Via Savannah, Georgia.** Another East Coast option, with rail and truck corridors into Chicago, Atlanta, and the wider Midwest. Useful when East Coast vessel space is tight.
 
-**Via Los Angeles / Long Beach.** The shortest ocean leg (about 18 to 22 days) followed by 4 to 6 days of transcontinental rail. Popular for buyers whose forwarder has strong West Coast rail contracts.
+**Via Los Angeles / Long Beach.** A West Coast landing followed by transcontinental rail. Popular for buyers whose forwarder has strong West Coast rail contracts.
 
-Your freight forwarder will quote the routes side by side. We ship FOB Mundra or CIF to the port you choose. In practice, total time from order to a Chicago-area warehouse is 8 to 11 weeks including production, so Midwest buyers hold more buffer stock than coastal buyers.
+Your freight forwarder will quote the routes side by side. We ship FOB Mundra or CIF to the port you choose. The quickest route can change during the year, so compare current estimates each time. The rail leg adds a step, so Midwest buyers usually hold more buffer stock than coastal buyers.
 
 From the Chicago rail terminals, containers move by truck to distributor warehouses in Cook, DuPage, and Will counties, or onward to Milwaukee (about 90 miles), Indianapolis, and Detroit.
 
@@ -62,18 +63,18 @@ All dimensions are internal. Send us a sample box or a drawing with inside lengt
 
 ---
 
-## Delivery Times Across the Midwest
+## Delivery Routes Across the Midwest
 
-| Destination | Typical Route | Order to Warehouse |
-|-------------|---------------|--------------------|
-| Chicago and suburbs | NY/NJ, Savannah or LA/Long Beach plus rail | 8 to 11 weeks |
-| Milwaukee | Via Chicago rail, then truck | 8 to 11 weeks |
-| Detroit | NY/NJ plus rail, or via Chicago | 8 to 11 weeks |
-| Indianapolis | Via Chicago rail or Savannah | 8 to 11 weeks |
-| St. Louis | Rail from LA/Long Beach or via Chicago | 8 to 11 weeks |
-| Minneapolis-St. Paul | Rail via Chicago or from the West Coast | 9 to 12 weeks |
+| Destination | Typical Route |
+|-------------|---------------|
+| Chicago and suburbs | NY/NJ, Savannah or LA/Long Beach plus rail |
+| Milwaukee | Via Chicago rail, then truck |
+| Detroit | NY/NJ plus rail, or via Chicago |
+| Indianapolis | Via Chicago rail or Savannah |
+| St. Louis | Rail from LA/Long Beach or via Chicago |
+| Minneapolis-St. Paul | Rail via Chicago or from the West Coast |
 
-Order-to-warehouse includes 2 to 4 weeks of production, vessel booking, customs clearance, rail, and the final truck leg. Repeat orders on an approved specification skip the sampling stage and move faster.
+Plan for 2 to 4 weeks of production, then vessel booking, the voyage, customs clearance, rail, and the final truck leg. Ask for the latest sailing estimate with your quote. Repeat orders on an approved specification skip the sampling stage and move faster.
 
 Corrugated pizza boxes enter the US under HS code 4819.10. See our [US import duty guide for corrugated boxes](/blogs/corrugated-box-import-duty-us-hts-code) for the current position.
 
@@ -95,7 +96,7 @@ Deep dish boxes need 2.5 to 3 inches of internal depth and a stiff board. Whizzp
 Yes. We make rectangular Detroit style boxes to your pan size, commonly 8 x 10 and 10 x 14 inches, with vent holes and custom print. Delivery to Detroit is by East Coast port and rail, or via Chicago.
 
 **How long does delivery to Chicago take from a factory in India?**
-Typically 8 to 11 weeks from order confirmation to a Chicago-area warehouse, including production, ocean freight, rail, and customs. Repeat orders are faster.
+Production takes 2 to 4 weeks. Ocean freight, customs and rail to Chicago come after that, and those times change with world shipping conditions. We give the latest estimate with your quote. Repeat orders are faster because there is no sample stage.
 
 **What is the minimum order?**
 Factory-direct pricing is based on container loads. A 40 foot container holds roughly 15,000 to 25,000 pizza boxes depending on size and depth. Deep dish boxes take more space, so fewer fit per container. Smaller trial orders are possible by shared container at a higher unit cost.

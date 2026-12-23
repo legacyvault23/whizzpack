@@ -1,7 +1,7 @@
 ---
 title: "Corrugated Boxes from India for UK Businesses: What to Specify, What to Expect"
 date: "2026-11-13"
-updated: "2026-12-22"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash leads export sales at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for UK and US food and retail brands."
 tags:
@@ -105,7 +105,7 @@ The fastest-growing segment for factory-direct India sourcing. Requirements vary
 
 ## Lead Times from India to UK
 
-For a first order from an Indian corrugated manufacturer, plan on the following total timeline:
+For a first order from an Indian corrugated manufacturer, plan for the following stages:
 
 | Stage | Duration |
 |---|---|
@@ -114,11 +114,10 @@ For a first order from an Indian corrugated manufacturer, plan on the following 
 | Sample approval and order confirmation | 3-7 days |
 | Production (C flute RSC, printed) | 20-28 working days |
 | Container stuffing and inland freight to Mundra | 3-5 days |
-| Sea freight Mundra to Felixstowe | 18-22 days |
-| UK customs clearance and delivery | 3-5 working days |
-| **Total (first order)** | **8-13 weeks** |
+| Sea freight Mundra to Felixstowe | Varies; ask for the current estimate |
+| UK customs clearance and delivery | Depends on the port and your broker |
 
-Repeat orders with confirmed specification and artwork typically run 6-9 weeks from purchase order to UK warehouse delivery.
+Repeat orders skip the sample stages. We do not promise a fixed sailing time, because routes from India to the UK change with world shipping conditions. We share the latest estimate with each quote.
 
 **UK seasonal planning note:** Indian factories typically pause for Diwali (usually October/November) and other major Hindu festivals. For UK Christmas-critical stock, place orders no later than August to ensure delivery before mid-November.
 
@@ -207,7 +206,7 @@ UK import declarations are submitted through HMRC's Customs Declaration Service 
 
 Three UK ports handle most corrugated box container traffic from India:
 
-**Felixstowe (GBFXT)** is the UK's busiest container port and the default destination for most shipments from Mundra and JNPT. Direct vessel services from Mundra to Felixstowe run on weekly schedules with transit times of 18 to 22 days. From Felixstowe, road haulage connects efficiently to the Midlands, London, and the North.
+**Felixstowe (GBFXT)** is the UK's busiest container port and the default destination for most shipments from Mundra and JNPT. From Felixstowe, road haulage connects efficiently to the Midlands, London, and the North.
 
 **Southampton (GBSOU)** is an alternative for buyers in the South of England or those needing competitive berth availability. Transit times from Mundra are similar to Felixstowe.
 

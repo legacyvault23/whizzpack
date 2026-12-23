@@ -11,6 +11,7 @@ tags:
   - UK import
   - USA import
 date: "2026-10-26"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash leads export sales at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for UK and US food and retail brands."
 ogImage: "https://images.pexels.com/photos/29790215/pexels-photo-29790215.jpeg?auto=compress&cs=tinysrgb&w=1200"
@@ -132,7 +133,7 @@ India is a cost-competitive source for corrugated toy packaging for brands with 
 
 **Cost:** Indian corrugated box costs are substantially lower than UK or European production at equivalent quality. The saving is most pronounced for high-print boxes where plate amortisation and board costs combine to make UK production expensive at lower volumes.
 
-**Lead time:** Production lead time from Whizzpack is typically 18-28 days. Sea freight from Rajkot (via Mundra or JNPT) to Felixstowe is approximately 21-24 days, and to US ports (Los Angeles, New York) approximately 22-28 days. Total lead time from approved artwork to UK delivery is 6-8 weeks. Plan for this in your production calendar, particularly for seasonal toy launches.
+**Lead time:** Production lead time from Whizzpack is typically 18-28 days. Goods then ship by sea via Mundra or JNPT. Sailing times shift with routes and world events, so build a buffer into your calendar, particularly for seasonal toy launches.
 
 **Tariffs:** For UK buyers, corrugated boxes under commodity code 4819.10 are zero-rated under the UK Global Tariff. For US buyers, corrugated boxes from India (HTS 4819.10) currently carry a 10% Section 301 duty, lower than the rate on Chinese-origin packaging. See our [HTS code and US import duty guide for corrugated boxes](/blogs/corrugated-box-import-duty-us-hts-code) for current rates.
 
@@ -175,7 +176,7 @@ Minimum order at Whizzpack is 5,000 units per SKU. This applies to custom dimens
 
 **How long does it take to receive corrugated toy packaging from India?**
 
-Production lead time is 18-28 days. Sea freight to the UK (Felixstowe) is approximately 21-24 days. Total lead time from approved artwork to UK delivery is typically 6-8 weeks. For US buyers, allow 7-9 weeks.
+Production lead time is 18-28 days. Sea freight to the UK or US is added to that. We do not quote a fixed sailing time because it depends on world shipping conditions, but we share the latest estimate for your port with the quote.
 
 **Can corrugated toy packaging include die-cut windows?**
 

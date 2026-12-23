@@ -2,6 +2,7 @@
 title: "Cotton Bags for Organic Seed Farming: Materials, Certifications and Bulk Sourcing from India"
 excerpt: "Organic farms in the USA and UK require seed packaging free from synthetic contaminants with documented certification. This guide covers what makes cotton bags right for organic seed operations, what certifications matter (GOTS, USDA NOP, UK Organic), and how to source them from India at scale."
 date: "2026-08-05"
+updated: "2026-12-23"
 tags: ["cotton bags organic farming", "organic seed packaging UK USA", "GOTS cotton bags seeds", "USDA NOP seed packaging", "organic seed bags India export", "certified cotton bags organic farms"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
@@ -137,7 +138,7 @@ Cotton Bags for Seeds for organic farming are produced in India at significantly
 
 **Minimum Order Quantity:** Typically 3,000 to 5,000 units per size and specification for standard plain bags. Custom printed or certified organic bags may have higher MOQs (5,000 to 10,000 units) due to the setup requirements for certified dyestuff and printing processes.
 
-**Lead Time:** 25 to 35 days from order confirmation to port loading for standard orders. GOTS-certified production may add 5 to 10 days if the manufacturer needs to flush processing lines to prevent cross-contamination. Allow 18 to 22 days additional for sea freight to the US East Coast; 20 to 28 days to the UK. For UK buyers, our [Cotton Bags for Seeds UK buyers guide](/blogs/importing-cotton-bags-seeds-uk-customs) covers UK-specific port logistics, customs duty rates, and the certification documentation UK retailers typically require.
+**Lead Time:** 25 to 35 days from order confirmation to port loading for standard orders. GOTS-certified production may add 5 to 10 days if the manufacturer needs to flush processing lines to prevent cross-contamination. Sea freight to the US or UK is additional, so ask for the current sailing estimate. For UK buyers, our [Cotton Bags for Seeds UK buyers guide](/blogs/importing-cotton-bags-seeds-uk-customs) covers UK-specific port logistics, customs duty rates, and the certification documentation UK retailers typically require.
 
 **Samples:** Most Indian manufacturers will provide pre-production samples (typically 20 to 50 units) for quality approval before bulk production. Request samples with the exact material, weight, and drawstring specification you intend to order.
 

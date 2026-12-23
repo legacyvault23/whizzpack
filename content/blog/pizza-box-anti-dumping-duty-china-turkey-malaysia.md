@@ -1,6 +1,7 @@
 ---
 title: "Pizza Box Anti-Dumping Case 2026: What US Importers Need to Know"
 date: "2026-12-22"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["pizza box anti-dumping duty", "corrugated die-cut boxes investigation", "pizza boxes from Turkey", "pizza boxes from China", "pizza boxes from Malaysia", "pizza box import duty USA"]
@@ -132,7 +133,7 @@ If you move to a new country, get proof that the boxes are really made there:
 2. **Check each size against the table above.** Ask your broker about any item close to the limits.
 3. **Look at shipments due from late February.** Deposits depend on when goods enter the US, not on when you ordered them.
 4. **Read your supply contract.** Find out who pays if a new duty starts while goods are at sea.
-5. **Sample a second source now.** From India, plan on 5 to 7 days for samples by air, 15 to 20 working days for production, and then ocean transit. The full cycle is usually 6 to 10 weeks.
+5. **Sample a second source now.** From India, plan on 5 to 7 days for samples by air, 15 to 20 working days for production, and then ocean transit, which varies with the route and world shipping conditions. Ask for a current estimate now, so you know your real switching time.
 
 An order confirmed in early January would normally reach the US between mid-February and mid-March. Buyers who wait for the March or April decision may not have new stock until early summer.
 

@@ -2,7 +2,7 @@
 title: "Custom Printed Corrugated Boxes from India: Complete Buyer's Guide for E-Commerce Brands"
 excerpt: "Planning to source custom printed corrugated boxes from India? This guide covers print methods, eco-certifications, MOQ considerations, and how to choose the right manufacturer for your e-commerce brand."
 date: "2026-08-13"
-updated: "2026-12-22"
+updated: "2026-12-23"
 tags: ["corrugated boxes", "custom packaging", "e-commerce packaging", "India sourcing", "sustainable packaging"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
@@ -148,9 +148,9 @@ Typical production lead times for custom printed corrugated boxes from India:
 - **Large orders (10,000+ units):** 25 to 40 working days depending on complexity.
 - **Rush orders:** Some manufacturers accommodate 10 to 15 day production on simple designs for a premium.
 
-Sea freight from major Indian ports (JNPT Mumbai, Mundra, Chennai) to UK ports takes 18 to 28 days. Air freight is 3 to 5 days but economically viable only for small, high-value orders.
+Sea freight time from major Indian ports (JNPT Mumbai, Mundra, Chennai) depends on the route and current shipping conditions. Air freight is 3 to 5 days but economically viable only for small, high-value orders.
 
-Plan for a total lead time of 6 to 10 weeks from order placement to arrival at your warehouse. Buffer for customs clearance and inspection on first imports.
+Add production and the current sailing estimate together, then keep a buffer for customs clearance and inspection on first imports.
 
 ---
 
@@ -166,7 +166,7 @@ Here is a quick checklist for vetting a potential supplier:
 
 **4. References:** Ask for references from customers in your region (UK, USA, EU). A supplier experienced with export compliance reduces risk considerably.
 
-**5. Payment terms:** Standard export terms from India are 30% advance with purchase order, 70% against Bill of Lading. Letter of Credit is an option for very large orders.
+**5. Payment terms:** Ask when each payment is due. Whizzpack's terms are 50% advance, 30% when production is finished and 20% before shipping.
 
 **6. Communication responsiveness:** A supplier that responds within 24 hours during business hours (IST, UTC+5:30) and assigns a dedicated account manager is far easier to work with over the long term.
 

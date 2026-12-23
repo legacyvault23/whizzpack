@@ -1,7 +1,7 @@
 ---
 title: "Packaging Supplier in India: MOQ, Lead Times, and Factory-Direct Buying"
 date: "2026-10-02"
-updated: "2026-12-22"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["packaging supplier India", "India packaging MOQ", "packaging from India USA UK", "factory direct packaging India", "India packaging lead times"]
@@ -50,38 +50,29 @@ MOQ varies by product type and factory. The figures below are typical for establ
 
 These timelines start from purchase order confirmation and sample approval. A first order that requires a new sample takes an additional 2 to 4 weeks before production begins.
 
-**Sea freight transit (from major Indian ports to destination):**
+**Sea freight:** goods leave from Mundra or JNPT (Nhava Sheva). Sailing time depends on your port, the route, whether the service is direct, and world shipping conditions. For that reason we do not promise a fixed number of days. We share the latest estimate with your quote.
 
-| Route | Transit Time |
-|-------|-------------|
-| Mundra or JNPT to US East Coast (New York, Baltimore, Savannah) | 25 to 32 days |
-| Mundra or JNPT to US West Coast (Los Angeles, Long Beach) | 18 to 23 days |
-| Mundra to UK (Felixstowe, Southampton, London Gateway) | 18 to 22 days |
-| Mundra to Rotterdam (for European distribution) | 18 to 22 days |
-
-**Total order-to-warehouse timeline for a first order:**
-
-| Stage | Duration |
-|-------|---------|
-| Sample production and review | 2 to 4 weeks |
-| Production | 3 to 6 weeks |
-| Sea freight | 3 to 5 weeks |
-| Customs clearance and local delivery | 1 to 2 weeks |
-| **Total** | **10 to 17 weeks** |
-
-Repeat orders for established specifications typically run 8 to 12 weeks total, eliminating the sampling stage.
+**What to add up for a first order:** sample and review, production, the current sailing estimate, customs clearance, local delivery and a buffer. Repeat orders skip the sample stage. Our [lead times guide](/blogs/india-packaging-lead-times-shipping-guide) explains what can delay each step and how to set a reorder point.
 
 ---
 
 ## Payment Terms with Indian Packaging Suppliers
 
-Standard payment terms for factory-direct orders from Indian manufacturers:
+Terms differ between factories, but most ask for an advance and then the balance in stages. Get the stages in writing before you pay anything.
 
-**30% deposit, 70% balance before shipment** is the most common starting arrangement for a first order. The deposit is paid by wire transfer (SWIFT/IBAN) after purchase order confirmation. The balance is paid after the factory provides pre-shipment inspection results or photographs and before the bill of lading is released.
+**Whizzpack's payment terms:**
+
+| When | How much |
+|------|----------|
+| Advance, when you confirm the order | 50% |
+| When production is finished | 30% |
+| Before shipping | 20% |
+
+The second and third payments are good points to check the goods. If you want an independent inspection, book it for when production is finished, before the final payment.
 
 **Letter of Credit (LC at sight):** Some buyers use a confirmed LC for first orders. This protects both parties - the buyer does not pay until shipping documents are presented and the seller is guaranteed payment on compliant documents. LC documentation must be established through your bank before production begins. LCs add 7 to 14 days to the order timeline and banking fees typically run 0.5 to 1% of the order value.
 
-**30/70 with telegraphic transfer (TT):** After a successful first order, many buyers move to TT (bank wire transfer) terms: 30% on order placement, 70% on bill of lading copy. Some established relationships move to net 30 or 60 day terms, but this requires demonstrable order history.
+**Bank transfer (TT):** This is the usual payment method for export orders. Pay only to a bank account in the company's name, and confirm the account details by phone or video call before the first transfer.
 
 **Currency:** Invoicing is typically in USD, GBP, or EUR. Indian manufacturers will quote in any of these. The exchange rate risk falls on the manufacturer when they quote in your currency - most Indian factories account for this in their pricing.
 

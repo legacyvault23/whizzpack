@@ -1,7 +1,7 @@
 ---
 title: "Importing Corrugated Boxes from India to the US: Duties, Lead Times and What to Expect"
 date: "2026-11-13"
-updated: "2026-12-22"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash leads export sales at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for UK and US food and retail brands."
 tags:
@@ -99,26 +99,25 @@ Production lead time from an Indian corrugated manufacturer after artwork approv
 
 ## Step 5 - Sea Freight Transit to US Ports
 
-Ocean freight from India to US ports takes:
+Boxes leave from Mundra or JNPT (Nhava Sheva, Mumbai) and usually land at:
 
-- **US East Coast (New York, Baltimore, Savannah, Charleston):** 22-28 days from Mundra or JNPT (Nhava Sheva, Mumbai)
-- **US West Coast (Los Angeles, Long Beach, Seattle):** 25-32 days from Mundra
+- **US East Coast:** New York, Baltimore, Savannah or Charleston
+- **US West Coast:** Los Angeles, Long Beach or Seattle
 
-Add 5-7 working days for customs clearance and inland delivery after the vessel arrives at port.
+We do not give a fixed number of days for the voyage. Carriers change routes and schedules with weather, port congestion and world events. Ask for the current estimate when you get your quote, and again when production is finished.
 
-**Total timeline from order confirmation to US warehouse:**
+**What to add up from order confirmation to your US warehouse:**
 
-| Stage | Days |
+| Stage | Time |
 |---|---|
 | Production (standard RSC, first print run) | 20-28 days |
 | Container stuffing and inland freight to port | 3-5 days |
-| Sea freight to US East Coast | 22-28 days |
-| Customs clearance and delivery | 5-7 days |
-| **Total** | **50-68 days** |
+| Sea freight | Current estimate from your supplier or forwarder |
+| Customs clearance and delivery | Ask your customs broker for your port |
 
-For repeat orders with an established specification, production compresses to 15-20 days and total lead time is typically 45-55 days.
+For repeat orders with an established specification, production compresses to 15-20 days.
 
-**Practical implication:** US brands should reorder corrugated boxes when they have 65-75 days of stock remaining. Many FBA sellers and DTC brands set a reorder trigger at 2.5 months of sales cover.
+**Practical implication:** reorder while you still hold enough boxes to cover production, the voyage, clearance and a delay. Work out that number from your own weekly usage, and review it whenever sailing times change.
 
 ---
 
@@ -126,7 +125,7 @@ For repeat orders with an established specification, production compresses to 15
 
 A standard 40ft container holds approximately 20,000-30,000 RSC boxes, depending on box dimensions and whether boxes are nested (flat-packed inside each other, which significantly increases box count per container).
 
-If your order is below full container load (FCL), you will ship LCL (Less than Container Load). LCL consolidates your cargo with other importers' shipments in a shared container. LCL transit times are typically 5-10 days longer than FCL, and LCL per-unit freight costs are higher. At order volumes above approximately 2,000-3,000 large boxes, FCL often becomes more economical.
+If your order is below full container load (FCL), you will ship LCL (Less than Container Load). LCL consolidates your cargo with other importers' shipments in a shared container. LCL shipments usually take longer than FCL, because cargo is consolidated and separated at each end, and LCL per-unit freight costs are higher. At order volumes above approximately 2,000-3,000 large boxes, FCL often becomes more economical.
 
 **Incoterms:** Most Indian manufacturers quote FOB (Free on Board). This means the manufacturer loads your goods onto the vessel at the Indian port, and you are responsible for freight, insurance, and delivery from that point. EXW (Ex Works) puts more logistics responsibility on you; CIF (Cost, Insurance, Freight) means the manufacturer arranges and pays for freight to the destination port.
 
@@ -178,7 +177,7 @@ For a full breakdown of Amazon FBA corrugated specifications from India, see our
 
 **Ignoring monsoon season humidity.** June through September is India's monsoon. Corrugated board absorbs moisture and loses strength in humid conditions. For orders shipped during monsoon, specify moisture-resistant liner grades or request shrink-wrapped pallets.
 
-**Underestimating total lead time.** Many first-time importers budget 4 weeks from order to delivery. The correct budget is 10-14 weeks for a first order.
+**Underestimating total lead time.** Many first-time importers budget 4 weeks from order to delivery. A first order also needs a sample stage, the voyage, clearance and a buffer, so start several months ahead.
 
 **Not verifying test certificates.** Request ECT and burst strength test reports for every production batch. Reputable manufacturers supply these routinely.
 
@@ -241,7 +240,7 @@ Minimum order at Whizzpack is 5,000 units per SKU. This applies to custom dimens
 
 **How long does shipping take from India to the US?**
 
-Sea freight from Mundra (Gujarat) to US East Coast ports is 22-28 days. Add 20-28 working days for production after order confirmation. Total first-order lead time is typically 10-14 weeks.
+Production takes 20-28 working days after order confirmation. Sea freight from Mundra (Gujarat) is added to that. The time depends on your port, the route and world shipping conditions, so we share the latest estimate with each quote.
 
 **Are there import duties on corrugated boxes from India?**
 

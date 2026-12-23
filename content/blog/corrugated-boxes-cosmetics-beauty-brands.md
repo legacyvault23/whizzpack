@@ -2,6 +2,7 @@
 title: "Corrugated Boxes for Cosmetics and Beauty Brands: Sourcing Factory-Direct from India"
 excerpt: "Beauty brands in the UK, US, and EU are sourcing factory-direct corrugated packaging from India for better margins, custom printing, and sustainable options. Here is what to know before you source."
 date: "2026-08-29"
+updated: "2026-12-23"
 tags: ["corrugated boxes", "cosmetics packaging", "beauty brands", "sourcing from india", "custom packaging", "sustainable packaging"]
 author: "Whizzpack Team"
 ---
@@ -89,7 +90,7 @@ For direct-to-consumer beauty brands building a branded unboxing experience, see
 
 ![Worker sealing a corrugated shipping box with packaging tape, ready for cosmetics product shipment](https://images.pexels.com/photos/4246109/pexels-photo-4246109.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
-Once packed, cosmetics shipments face a demanding logistics chain: factory to port, sea freight typically 18-25 days from India to the UK or EU, port to warehouse, and then last-mile delivery. Each handoff introduces shock, compression, and humidity exposure.
+Once packed, cosmetics shipments face a demanding logistics chain: factory to port, several weeks at sea from India to the UK or EU, port to warehouse, and then last-mile delivery. Each handoff introduces shock, compression, and humidity exposure.
 
 Points buyers should confirm with their supplier before committing to production:
 
@@ -115,7 +116,7 @@ India has a large corrugated packaging manufacturing sector with strong export c
 
 **Sustainable sourcing.** Direct access to FSC-certified and recycled board, soy-ink printing, and aqueous coatings - without the markup that intermediaries typically add for eco-positioned options.
 
-Typical lead times for custom orders from India: 25-35 working days for production after artwork approval, plus 18-25 days sea freight to UK or EU ports.
+Typical lead times for custom orders from India: 25-35 working days for production after artwork approval. Sea freight is on top, and the time depends on the port and current shipping conditions.
 
 For a comprehensive guide to the import process, including documentation, incoterms, and customs duty, see [how to import corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).
 
@@ -128,7 +129,7 @@ Not all corrugated box manufacturers are set up for the cosmetics sector. Key in
 - **FSC certification.** If sustainability is a requirement, confirm the factory holds a valid FSC Chain-of-Custody certificate, not just the board mill.
 - **Sample lead time.** A factory that cannot supply physical samples within 2 weeks is likely not geared for responsive export supply.
 - **QC documentation.** Request a copy of their standard quality inspection checklist and any test reports for the board grades they supply.
-- **Payment terms.** Standard terms for India export are 30-50% advance, with the balance against bill of lading or letter of credit.
+- **Payment terms.** Ask what is due at each stage. Whizzpack works on 50% advance, 30% when production is finished and 20% before shipping.
 
 ## Is Factory-Direct India Sourcing Right for Your Brand?
 

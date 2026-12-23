@@ -10,6 +10,7 @@ tags:
   - food-safe packaging
   - India packaging
 date: "2026-10-20"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash leads export sales at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for UK and US food and retail brands."
 ogImage: "https://images.pexels.com/photos/15418271/pexels-photo-15418271.jpeg?auto=compress&cs=tinysrgb&w=1200"
@@ -106,7 +107,7 @@ Treat and snack brands have slightly different needs from main meal kibble brand
 
 ## Sourcing Corrugated Boxes from India
 
-Indian corrugated box manufacturers offer significant cost advantages over UK and European suppliers for high-volume orders. Lead times from Rajkot are typically 18-28 days production plus 21-28 days sea freight to the UK or US.
+Indian corrugated box manufacturers offer significant cost advantages over UK and European suppliers for high-volume orders. Production in Rajkot typically takes 18-28 days, with sea freight to the UK or US on top.
 
 Minimum order at Whizzpack is 5,000 units per SKU. Custom print, custom dimensions, and FSC certification are all available at that MOQ.
 
@@ -149,7 +150,7 @@ Minimum order at Whizzpack is 5,000 units per SKU. This applies to custom-dimens
 
 **How long does it take to receive corrugated boxes from India?**
 
-Pet food cartons are heavy for their size, so plan lead time around testing as well as production: allow a week for compression testing on the first sample, then about 18 to 28 days of production and 21 to 24 days of sea freight to Felixstowe.
+Pet food cartons are heavy for their size, so plan lead time around testing as well as production: allow a week for compression testing on the first sample, then about 18 to 28 days of production, then the voyage. Ask for the current sailing estimate, since it changes through the year.
 
 **Can Indian corrugated boxes carry the FSC label?**
 

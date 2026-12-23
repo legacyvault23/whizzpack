@@ -1,6 +1,7 @@
 ---
 title: "Corrugated Boxes for Wine and Spirits Brands: A Sourcing Guide from India"
 date: "2026-09-10"
+updated: "2026-12-23"
 excerpt: "Wine and spirits brands shipping glass bottles at scale face packaging demands that generic corrugated boxes rarely meet. A practical guide to flute grades, cell partitions, FSC certification, custom printing, and factory-direct sourcing from India."
 tags: ["corrugated boxes for wine", "wine packaging", "spirits packaging", "glass bottle packaging", "corrugated box suppliers India", "food packaging from India"]
 author: "Jash B."
@@ -11,7 +12,7 @@ imageAlt: "A wine bottle surrounded by grapes, roses and fruit on a dark wooden 
 
 ![A wine bottle surrounded by grapes, roses and fruit on a dark wooden surface, representing the premium wine products that require specialist corrugated secondary packaging from India](https://images.pexels.com/photos/1407846/pexels-photo-1407846.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
-If you are sourcing corrugated boxes for wine and spirits from India, you are working with one of the most technically demanding categories in corrugated packaging. A standard 12-bottle wine case must hold up to 18kg of glass and liquid under palletised sea freight, resist humidity inside a shipping container on a 22-day voyage to Felixstowe or a 28-day transit to the US East Coast, and arrive at a distributor or wine merchant with every bottle intact. Get the specification wrong on a 20,000-unit factory order and the losses compound fast.
+If you are sourcing corrugated boxes for wine and spirits from India, you are working with one of the most technically demanding categories in corrugated packaging. A standard 12-bottle wine case must hold up to 18kg of glass and liquid under palletised sea freight, resist humidity inside a shipping container on the voyage to the UK or US, and arrive at a distributor or wine merchant with every bottle intact. Get the specification wrong on a 20,000-unit factory order and the losses compound fast.
 
 Indian corrugated manufacturers - particularly those in Gujarat and Maharashtra - produce wine and spirits packaging to the compression and humidity standards that export logistics demand, at landed costs 30 to 40% below domestic UK or US sourcing. This guide covers what wine and spirits buyers need to specify when ordering from India.
 
@@ -99,11 +100,11 @@ Before confirming a production run for wine or spirits packaging, ask these ques
 
 ![Red wine being poured into a glass beside a wine bottle on a dark background, representing the premium wine products that wine and spirits brands pack in corrugated cases sourced from India](https://images.pexels.com/photos/2702805/pexels-photo-2702805.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
-Standard production lead times from an Indian corrugated manufacturer to UK or EU port run 35 to 45 days from approved artwork:
+After artwork approval, plan for these stages:
 
 - 7 to 10 days for plate making and pre-production approval
 - 10 to 15 days for the production run, including partition fabrication
-- 20 to 28 days sea freight transit from Mundra or JNPT to UK or EU ports
+- Sea freight from Mundra or JNPT, which varies with the destination port and the route
 
 Minimum order quantities for custom wine and spirits cases from India vary by complexity:
 

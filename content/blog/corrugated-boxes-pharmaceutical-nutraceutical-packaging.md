@@ -1,6 +1,7 @@
 ﻿---
 title: "Corrugated Boxes for Pharmaceutical and Nutraceutical Brands: Secondary Packaging Guide"
 date: "2026-08-21"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US, UK, and the Middle East. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["corrugated boxes", "pharmaceutical packaging", "nutraceutical packaging", "supplement packaging", "secondary packaging India", "food-grade corrugated", "export packaging", "health product packaging"]
@@ -112,7 +113,7 @@ For supplement brands that have reached a volume where direct import from a corr
 
 **Production order.** Standard production for a full container of corrugated boxes runs 18 to 28 working days from approved sample, depending on complexity and print specification.
 
-**Freight and clearance.** Ocean freight from Mundra or JNPT (Mumbai) to US East Coast ports averages 20 to 28 days. West Coast ports are similar. UK ports (Felixstowe, Southampton) run 20 to 25 days. Customs documentation - commercial invoice, packing list, bill of lading, certificate of origin - is prepared by our export team. A full walkthrough of the import process is in our guide on [how to import corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).
+**Freight and clearance.** Orders leave from Mundra or JNPT (Mumbai). Transit time depends on the destination port, the route and current shipping conditions, so we confirm the latest estimate at quote stage. Customs documentation - commercial invoice, packing list, bill of lading, certificate of origin - is prepared by our export team. A full walkthrough of the import process is in our guide on [how to import corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).
 
 **Ongoing supply.** After the first successful container, most supplement brands set up a rolling order cycle - typically one container every 4 to 8 weeks depending on consumption rate. The economics improve as volume grows and freight rates are optimised per container.
 

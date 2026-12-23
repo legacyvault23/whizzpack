@@ -2,7 +2,7 @@
 title: "Custom Printed Cotton Bags for Seed Brands: MOQ, Design, and Lead Times"
 excerpt: "If you sell seeds under your own brand, your packaging matters. This guide covers everything UK and US seed companies need to know about ordering custom printed cotton bags for seeds from India - MOQ, design specs, print methods, and lead times."
 date: "2026-07-28"
-updated: "2026-12-22"
+updated: "2026-12-23"
 tags: ["custom printed cotton bags seeds", "branded seed packaging UK USA", "retail seed bags India", "printed cotton bags seed brands", "cotton bags wholesale seed companies"]
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
@@ -143,12 +143,11 @@ Understanding the timeline for a custom cotton bag order from India is essential
 | Sample transit to USA/UK (courier) | 5 to 7 days |
 | Sample review and approval | 3 to 5 business days |
 | Production run | 15 to 25 days |
-| Sea freight to USA/UK | 18 to 22 days (East Coast USA), 14 to 18 days (UK) |
-| **Total from order to delivery** | **55 to 80 days** |
+| Sea freight to USA/UK | Current estimate given with your quote |
 
 The most common mistake first-time importers make is underestimating the total timeline. If you need bags for a spring planting season launch, you need to place your order in November or December at the latest.
 
-Air freight is available and reduces transit from 18 to 22 days to 5 to 7 days, but at significantly higher freight cost per unit. It is worth considering for sample shipments and urgent first orders while you establish the supply relationship.
+Air freight is available and is much quicker than sea freight, but at significantly higher freight cost per unit. It is worth considering for sample shipments and urgent first orders while you establish the supply relationship.
 
 ![Close-up of cotton bag fabric with screen-printed botanical design](https://images.pexels.com/photos/3850538/pexels-photo-3850538.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *Screen printing on natural cotton produces a warm, artisanal aesthetic that resonates with premium garden brands*

@@ -1,6 +1,7 @@
 ﻿---
 title: "Amazon FBA Corrugated Boxes from India: What You Need to Know Before You Order"
 date: "2026-08-07"
+updated: "2026-12-23"
 excerpt: "Sourcing Amazon FBA-compliant corrugated boxes from India can save US and UK sellers 35-50% on packaging costs. Here is what to specify and what to watch for."
 tags: ["Corrugated Boxes", "Amazon FBA", "Export Packaging", "USA", "UK"]
 author: "Jash B."
@@ -97,13 +98,13 @@ This is where many FBA sellers underestimate the timeline:
 
 **Production lead time:** 15 to 25 working days after order confirmation and artwork approval.
 
-**Sea freight transit:** 22 to 28 days from Mundra or Nhava Sheva (Mumbai) to US East Coast ports; 28 to 35 days to US West Coast. UK ports (Felixstowe, Southampton) are typically 22 to 26 days.
+**Sea freight:** goods leave from Mundra or Nhava Sheva (Mumbai). Sailing time depends on the port, the route and world shipping conditions, so ask for the current estimate with your quote.
 
-**Customs clearance and inland delivery:** allow 5 to 10 business days.
+**Customs clearance and inland delivery:** your customs broker can tell you what to allow at your port.
 
-**Total:** from placing an order to boxes in your hands, plan 8 to 12 weeks for a first order. Repeat orders with a standing specification can be compressed slightly, but the sea freight transit time is fixed.
+**Total:** add the sample stage, production, the current sailing estimate and clearance, then keep a buffer on top. Repeat orders skip the sample stage, but the voyage is the part nobody can shorten or guarantee.
 
-For FBA sellers, this means you need to plan corrugated box reorders when you have 12 to 16 weeks of stock remaining, not when you run out.
+For FBA sellers, this means reordering boxes while you still have enough stock to cover the full cycle plus a delay, not when you run out.
 
 ---
 
@@ -134,7 +135,7 @@ For sellers who want to make a verified sustainability claim, look for:
 For detailed corrugated specifications by box type, see our pages on [RSC corrugated boxes](/corrugated-boxes/rsc-boxes), [double wall corrugated boxes](/corrugated-boxes/double-wall), and [custom printed corrugated boxes](/corrugated-boxes/custom-printed).
 
 ![A large stack of shipping containers at an Indian port representing sea freight export for Amazon FBA box orders](https://images.unsplash.com/photo-1678182451047-196f22a4143e?w=900&auto=format&fit=crop&q=80)
-*Most FBA box orders from India ship via sea freight in 20ft or 40ft containers. Transit time from Indian ports to the US East Coast is 22 to 28 days.*
+*Most FBA box orders from India ship via sea freight in 20ft or 40ft containers. Ask for the current sailing estimate before you set your reorder date.*
 
 ---
 
@@ -158,7 +159,7 @@ Yes, provided you specify the correct board grade and test requirements. Indian 
 
 **How long does shipping take for FBA boxes sourced from India?**
 
-Sea freight from Mundra Port (Gujarat) takes approximately 22 to 28 days to US East Coast ports (New York, Baltimore, Savannah) and 18 to 22 days to UK ports. Add 18 to 25 working days for production after sample approval. Total timeline from purchase order to Amazon FBA warehouse is typically 8 to 12 weeks for a first order. Repeat orders with established specifications run 6 to 8 weeks.
+Production takes 18 to 25 working days after sample approval. Sea freight from Mundra comes on top, and the time varies with the port, the route and world shipping conditions, so we give the latest estimate with each quote. Repeat orders are quicker because the sample stage is already done.
 
 ---
 

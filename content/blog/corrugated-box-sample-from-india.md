@@ -1,6 +1,7 @@
 ---
 title: "How to Get a Corrugated Box Sample from India: Step-by-Step Process"
 date: "2026-10-02"
+updated: "2026-12-23"
 author: "Jash B."
 authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
 tags: ["corrugated box sample India", "corrugated box sample from India", "packaging sample India", "corrugated box manufacturer sample", "India packaging sample request"]
@@ -65,7 +66,7 @@ From the date you send a complete specification to the factory, the typical samp
 
 Some factories can fast-track samples in 3 to 5 days if you flag urgency. Standard air freight from Rajkot or Ahmedabad to the US East Coast runs 4 to 5 days door-to-door.
 
-This is significantly faster than the 4 to 6 weeks it takes to receive a production run, which is why the sample investment - typically 2 to 3 weeks of lead time - is worth making even if you are on a tight timeline.
+This is much faster than waiting for a full production run to arrive by sea, which is why the sample investment - typically 2 to 3 weeks of lead time - is worth making even if you are on a tight timeline.
 
 ---
 

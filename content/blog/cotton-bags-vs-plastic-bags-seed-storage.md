@@ -1,7 +1,7 @@
 ﻿---
 title: "Cotton Bags vs Plastic Bags for Seed Storage: Which Protects Germination Better?"
 date: "2026-08-07"
-updated: "2026-12-22"
+updated: "2026-12-23"
 excerpt: "Cotton bags let seeds breathe and release moisture; plastic bags trap humidity and reduce germination rates over time. Side-by-side comparison of breathability, storage lifespan, labeling options, cost per unit and UK and US retailer sustainability requirements."
 tags: ["cotton bags vs plastic bags seeds", "cotton bags for seeds", "eco-friendly seed packaging UK USA", "sustainable seed storage", "seed packaging UK USA comparison"]
 author: "Jash B."
@@ -129,7 +129,7 @@ The damage from poor breathability is not always visible on delivery. Seeds may 
 
 Two failure modes are most common with non-breathable packaging:
 
-**Condensation damage** - When temperature fluctuates during sea freight transit (20-35 days from India to the USA or UK), moisture inside a sealed bag condenses on the cooler inner wall and drips back onto the seed mass. Cotton bags eliminate this risk entirely: moisture exits through the fabric rather than pooling inside.
+**Condensation damage** - When temperature fluctuates during sea freight from India to the USA or UK, moisture inside a sealed bag condenses on the cooler inner wall and drips back onto the seed mass. Cotton bags eliminate this risk entirely: moisture exits through the fabric rather than pooling inside.
 
 **Fungal contamination** - High humidity inside non-breathable packaging creates ideal conditions for Aspergillus and Fusarium species. These moulds can reduce germination rates significantly even when contamination is not visible. Breathable cotton bags maintain a lower humidity microclimate that is far less hospitable to fungal growth.
 
