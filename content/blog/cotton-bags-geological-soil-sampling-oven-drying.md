@@ -66,7 +66,7 @@ The key variables to check are:
 
 **Closures:** Metal eyelets through which the drawstring passes are not suitable for oven drying. Metal conducts heat, becomes extremely hot, and can cause burns during removal. Eyelet-free drawstring channels stitched from the bag fabric itself are the correct construction for oven-use bags.
 
-![Plain cotton calico drawstring bag on clean marble surface, showing natural fabric and drawstring construction](https://images.pexels.com/photos/3850465/pexels-photo-3850465.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Plain natural cotton drawstring sample bag next to rock samples and drill cores](/cotton-bags/geological-sample-bag-wide.webp)
 
 ## Bag Specifications for Geological Sampling
 
