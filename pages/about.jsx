@@ -201,7 +201,7 @@ export default function About({ navHtml, footerHtml }) {
                   "Custom design support from our in-house team",
                   "Quality inspection before every shipment leaves our gate",
                   "MOQ 5,000 units with scalable volume pricing",
-                  "25-35 day lead time to USA/UK via sea freight"
+                  "Sea freight to your port from Mundra or Nhava Sheva"
                 ].map((item, i) => (
                   <li key={i}>
                     <span className="about-ck">
@@ -338,7 +338,7 @@ export default function About({ navHtml, footerHtml }) {
               <span className="stag">Our Location</span>
               <h2>Manufacturing in Rajkot, Gujarat - India's Industrial Heartland</h2>
               <p>Rajkot is one of India's fastest-growing industrial cities, located in Gujarat - the country's largest exporting state. Our factory sits in the GIDC Industrial Estate, a purpose-built zone designed for manufacturing and export logistics.</p>
-              <p>Proximity to Rajkot Airport, Kandla Port, and Mundra Port - two of India's top container ports - means your order reaches freight consolidation quickly. Most sea freight departures to USA and UK are within 48 hours of dispatch from our gate.</p>
+              <p>Proximity to Rajkot Airport, Kandla Port, and Mundra Port - two of India's top container ports - means your order reaches freight consolidation quickly. We share the latest sailing estimate for your port with every quote.</p>
               <ul>
                 <li><span className="about-ck"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5" stroke="#fff" strokeWidth="2" fill="none"/></svg></span>Plot 47, GIDC Industrial Estate, Rajkot, Gujarat 360001</li>
                 <li><span className="about-ck"><svg viewBox="0 0 12 12"><path d="M2 6l3 3 5-5" stroke="#fff" strokeWidth="2" fill="none"/></svg></span>Near Kandla Port and Mundra Port for fast sea freight</li>

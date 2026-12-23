@@ -64,7 +64,7 @@ const PAGES = {
       },
       {
         q: 'How long does it take to ship RSC boxes from India to the USA or UK?',
-        a: 'Production takes 18-25 working days from approved sample. Ocean freight from Mundra or JNPT to US East Coast ports averages 20-28 days. Total lead time for first orders is typically 7-9 weeks.',
+        a: 'Production takes 18-25 working days from approved sample. Sailing time depends on the port, the route and world shipping conditions, so we share the latest estimate with your quote.',
       },
     ],
   },
@@ -93,7 +93,7 @@ const PAGES = {
       { label: 'Lead Time', value: '20-28 working days from approved sample' },
     ],
     benefits: [
-      { title: 'Superior Compression Strength', body: 'BC flute double wall construction delivers 40-60% more Edge Crush strength compared to single wall C flute at comparable weights. Critical for stacked pallets in ocean containers where static loads are sustained for 3-6 weeks.' },
+      { title: 'Superior Compression Strength', body: 'BC flute double wall construction delivers 40-60% more Edge Crush strength compared to single wall C flute at comparable weights. Critical for stacked pallets in ocean containers where static loads are sustained for the whole voyage.' },
       { title: 'Vibration and Impact Protection', body: 'The double flute layer acts as a shock absorber, reducing transit damage for fragile goods including ceramics, glass, automotive components, and precision machinery parts.' },
       { title: 'Moisture Resistance Options', body: 'We offer water-resistant coated liners and fluting for export shipments passing through humid climates. Wax-coated and VCI (vapour corrosion inhibitor) variants available for metal components.' },
       { title: 'Recyclable and Biodegradable', body: 'All our double wall boxes use paper-based materials. No plastic laminates. Fully recyclable in standard paper waste streams in the USA and UK, meeting Extended Producer Responsibility (EPR) obligations for importers.' },
