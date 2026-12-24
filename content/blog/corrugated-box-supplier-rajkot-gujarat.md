@@ -1,15 +1,15 @@
 ---
 title: "Corrugated Box Suppliers in Rajkot, Gujarat: Buyer Guide"
 date: "2026-10-02"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["corrugated box supplier Rajkot", "corrugated boxes Gujarat India", "corrugated box manufacturer Rajkot Gujarat", "packaging supplier Rajkot India", "corrugated boxes India export USA UK"]
 excerpt: "Why so many corrugated boxes are made in Rajkot, Gujarat, what the factories produce, how to buy direct, and typical MOQ and port options."
-ogImage: "https://images.pexels.com/photos/3581368/pexels-photo-3581368.jpeg?auto=compress&cs=tinysrgb&w=1200"
+ogImage: "https://www.whizzpack.in/share/corrugated-boxes.jpg"
 ---
 
-![Aerial view of an Indian city with a historic fort and industrial district, representing Gujarat's manufacturing and export hub where corrugated boxes are produced for the USA and UK](https://images.pexels.com/photos/3581368/pexels-photo-3581368.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Printed corrugated shipping box made by Whizzpack in Rajkot](/Whizzpack-Box.webp)
 
 When US and UK buyers research corrugated box suppliers in India, Gujarat comes up immediately - and within Gujarat, Rajkot is one of the primary manufacturing centres. This guide explains why Gujarat concentrates so much of India's corrugated packaging production, what to expect from Rajkot-based manufacturers specifically, and how to source factory-direct from this region.
 
@@ -47,7 +47,7 @@ Rajkot-based corrugated manufacturers produce the full range of standard corruga
 
 ---
 
-![Corrugated boxes moving along a factory production line with an automatic sealing machine, representing the manufacturing capacity of Rajkot-based corrugated box producers exporting to the USA and UK](https://images.pexels.com/photos/6152271/pexels-photo-6152271.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Corrugated box production line with stacked board](https://images.unsplash.com/photo-1734357310900-4b513a3a5ae0?w=900&auto=format&fit=crop&q=80)
 
 ## Cotton Bags from Rajkot
 
@@ -93,9 +93,10 @@ The most reliable approaches for connecting with genuine factory-direct manufact
 
 | Parameter | Typical Range from Rajkot |
 |-----------|--------------------------|
-| MOQ - corrugated boxes | 3,000 to 10,000 units per specification |
-| MOQ - cotton bags | 5,000 units per design |
-| Production lead time | 18 to 30 working days |
+| MOQ - corrugated boxes | 5,000 units per size |
+| MOQ - cotton bags | 5,000 units per size and design |
+| Production time - corrugated boxes | 15 to 20 working days |
+| Production time - cotton bags | 18 to 24 working days |
 | Export ports | Mundra and Nhava Sheva |
 | Sailing time | Varies with port and route; ask for the current estimate |
 | Board grades available | 120/90/120 to 200/180/200 GSM |

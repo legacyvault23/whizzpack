@@ -1,9 +1,9 @@
 ---
 title: "Pizza Box Supplier for California and Texas"
 date: "2026-12-04"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["pizza box supplier Los Angeles", "pizza box supplier California", "pizza box supplier Houston", "pizza box supplier Dallas", "pizza box supplier Texas", "wholesale pizza boxes San Francisco"]
 excerpt: "Custom pizza boxes for Los Angeles, San Francisco, Houston, Dallas and Austin. See sizes, ports and what California's PFAS rules mean for your box."
 ogImage: "https://images.unsplash.com/photo-1630466913899-31fb06c6110e?w=1200&auto=format&fit=crop&q=80"
@@ -82,7 +82,7 @@ All sizes are inside dimensions. Custom sizes cost nothing extra to tool once we
 | Houston | Houston | Truck |
 | Dallas-Fort Worth, Austin, San Antonio | Houston or LA / Long Beach | Truck or rail |
 
-Plan for 2 to 4 weeks of production, then vessel booking, the voyage, customs clearance and the inland leg. We do not promise a fixed sailing time because routes and schedules change, but we share the latest estimate for your port with the quote. Repeat orders on an approved spec move faster.
+Plan for 15 to 20 working days of production, then vessel booking, the voyage, customs clearance and the inland leg. We do not promise a fixed sailing time because routes and schedules change, but we share the latest estimate for your port with the quote. Repeat orders on an approved spec move faster.
 
 Corrugated pizza boxes enter the US under HS code 4819.10. For the current duty position, see our [US import duty guide for corrugated boxes](/blogs/corrugated-box-import-duty-us-hts-code).
 

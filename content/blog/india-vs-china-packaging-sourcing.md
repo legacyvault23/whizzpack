@@ -1,15 +1,15 @@
 ---
 title: "India vs China: Sourcing Corrugated Boxes and Packaging"
 date: "2026-10-02"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["India vs China packaging", "source packaging from India", "corrugated boxes India vs China", "India packaging supplier", "packaging import India"]
 excerpt: "India or China for corrugated boxes? Compare tariffs, price, MOQ, lead times, quality and certificates, and see when each one makes sense."
 ogImage: "https://images.pexels.com/photos/906494/pexels-photo-906494.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 
-![Aerial view of a large shipping port with container cranes representing international packaging supply chains from India and China](https://images.pexels.com/photos/906494/pexels-photo-906494.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Shipping containers stacked at a terminal](https://images.pexels.com/photos/906494/pexels-photo-906494.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 US and UK buyers who have been sourcing corrugated boxes from China are increasingly asking the same question: does India make sense as an alternative? The answer depends on your specific situation - tariff exposure, order volumes, quality requirements, and what you are actually shipping - but there are clear patterns in where India wins, where China still leads, and where the two are roughly equivalent.
 
@@ -62,17 +62,17 @@ For UK buyers where tariffs are not a factor, Chinese and Indian pricing is broa
 
 This is an area where China currently has an advantage for smaller buyers.
 
-Chinese corrugated box suppliers - particularly those set up for e-commerce and small brand markets - often accept orders from 500 to 1,000 units. Indian manufacturers typically set MOQs of 3,000 to 10,000 units for custom-sized, custom-printed corrugated boxes.
+Chinese corrugated box suppliers - particularly those set up for e-commerce and small brand markets - often accept orders from 500 to 1,000 units. Indian export factories usually ask for more, because each order is made to its own size.
 
-If your order volumes are under 3,000 units, China is likely the more practical source. If you are ordering 5,000 units or more, India is competitive and typically has fewer intermediaries (broker layers) between the factory and the buyer.
+If you need fewer than 5,000 boxes of one size, a stock box from a local supplier is often simpler than any import. At 5,000 units or more, India is competitive and there are usually fewer brokers between you and the factory.
 
-At Whizzpack, our MOQ for corrugated boxes is 5,000 units. This is in line with most Gujarati corrugated manufacturers.
+At Whizzpack, our MOQ for corrugated boxes is 5,000 units per size.
 
 ---
 
 ## Lead Times: Similar, with Different Risk Profiles
 
-**Production lead time** from order confirmation to port loading is broadly similar: 18 to 28 working days from both countries for standard corrugated boxes.
+**Production lead time** from order confirmation to port loading is broadly similar in both countries for standard corrugated boxes. At Whizzpack it is 15 to 20 working days.
 
 **Sea freight transit:**
 
@@ -90,7 +90,7 @@ India's corrugated manufacturing industry - centred in Gujarat and Maharashtra -
 
 That said: both countries have good and bad factories. The correct process is the same regardless of source country: request test certificates, get physical samples, and verify before production.
 
-![A quality control inspector examining corrugated board at a manufacturing facility in India, checking for consistency in board grade and print registration](https://images.pexels.com/photos/7928414/pexels-photo-7928414.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Worker checking a stack of cut corrugated boards](https://images.unsplash.com/photo-1681726267019-ce6433fd7b49?w=900&auto=format&fit=crop&q=80)
 
 ---
 
@@ -130,13 +130,13 @@ India is typically the better source when:
 - You need FSC-certified board for UK EPR compliance
 - Communication clarity matters to your specification management process
 
-![Overhead view of workers in a large industrial warehouse between shelves of packaged goods, representing the factory-direct supply capacity of Indian packaging manufacturers serving US and UK buyers](https://images.pexels.com/photos/4481324/pexels-photo-4481324.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Overhead view of workers between shelves of boxed goods in a warehouse](https://images.pexels.com/photos/4481324/pexels-photo-4481324.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 ## When China May Still Win
 
 China typically remains the better source when:
 
-- Your order volume is under 3,000 units per SKU
+- Your order volume is well under 5,000 units per size
 - You need very short production lead times and have established relationships with Chinese factories
 - Your product is a standard commodity specification that many Chinese factories produce interchangeably
 - You are a UK buyer (no tariff advantage from India, so price and established relationships dominate)

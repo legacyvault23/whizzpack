@@ -86,7 +86,7 @@ export default function About({ navHtml, footerHtml }) {
         .about-ck{width:20px;height:20px;border-radius:50%;background:#0F1F4B;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
         .about-ck svg{width:10px;height:10px}
         .about-img{border-radius:16px;overflow:hidden;box-shadow:0 20px 50px rgba(15,31,75,.15)}
-        .about-img img{width:100%;height:380px;object-fit:cover;display:block}
+        .about-img img{width:100%;height:380px;object-fit:contain;background:#fff;display:block}
         @media(max-width:860px){.about-img img{height:240px}}
 
         .certifications{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
@@ -176,8 +176,8 @@ export default function About({ navHtml, footerHtml }) {
             </div>
             <div className="about-img">
               <img
-                src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=800&auto=format&fit=crop&q=80"
-                alt="Whizzpack corrugated box manufacturing facility in Rajkot, Gujarat, India"
+                src="/Whizzpack-Box.webp"
+                alt="Printed corrugated shipping box made by Whizzpack"
                 width="800" height="380"
                 loading="lazy"
               />
@@ -214,8 +214,8 @@ export default function About({ navHtml, footerHtml }) {
             </div>
             <div className="about-img">
               <img
-                src="https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=800"
-                alt="Corrugated boxes packed and ready for export shipping from India"
+                src="/cotton-bags/bulk-sack-wide.webp"
+                alt="Woven cotton sack printed with the Whizzpack logo"
                 width="800" height="380"
                 loading="lazy"
               />
@@ -238,7 +238,7 @@ export default function About({ navHtml, footerHtml }) {
             {[
               {
                 title: "Pre-Shipment Inspection",
-                desc: "You approve a sample before bulk production, and we inspect every order before it is packed. Test reports are available on request.",
+                desc: "You approve a sample before bulk production. We then check the size, print, strength and packing of every order before loading.",
                 icon: <path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
               },
               {
@@ -247,8 +247,8 @@ export default function About({ navHtml, footerHtml }) {
                 icon: <><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></>
               },
               {
-                title: "OEKO-TEX Compliant",
-                desc: "Our Cotton Bags for Seeds are available in OEKO-TEX compliant materials - free from harmful substances, ideal for organic and food-safe applications.",
+                title: "OEKO-TEX Fabric Option",
+                desc: "Cotton bags can be made with fabric from OEKO-TEX certified suppliers. Tell us at quote stage if your buyer needs the certificate.",
                 icon: <><path d="M12 22V12M5 17l7 5 7-5M5 12l7 5 7-5M5 7l7 5 7-5M12 2l7 5-7 5L5 7l7-5z"/></>
               },
               {
@@ -258,12 +258,12 @@ export default function About({ navHtml, footerHtml }) {
               },
               {
                 title: "Eco-Friendly Materials",
-                desc: "Corrugated boxes made with recycled kraft liner. Cotton Bags for Seeds use 100% natural cotton - biodegradable, sustainable, and GOTS-compatible.",
+                desc: "Corrugated boxes made with recycled kraft liner. Cotton bags use 100% natural cotton. GOTS certified organic cotton is available through our certified supply partners.",
                 icon: <><path d="M12 22V12M5 17l7 5 7-5"/><path d="M5 12l7 5 7-5"/></>
               },
               {
-                title: "Pre-Shipment Inspection",
-                desc: "Every order undergoes a full pre-shipment quality inspection - dimensions, print, burst strength, and packaging integrity verified before loading.",
+                title: "PFAS-Free Pizza Boxes",
+                desc: "Our pizza boxes are made without PFAS, and we can share proof for your order. Ask for it with your quote.",
                 icon: <><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></>
               }
             ].map((cert, i) => (
@@ -301,8 +301,8 @@ export default function About({ navHtml, footerHtml }) {
               },
               {
                 n: "03",
-                title: "Custom Design to Doorstep",
-                desc: "Share your brief and our design team handles the rest. From structural engineering to final print approval, we manage your order from first sketch to your receiving dock."
+                title: "Custom Design to Shipping",
+                desc: "Share your brief and our design team handles the rest. From structural engineering to final print approval, we manage your order from first sketch until it ships to your port."
               },
               {
                 n: "04",
@@ -312,7 +312,7 @@ export default function About({ navHtml, footerHtml }) {
               {
                 n: "05",
                 title: "Sustainable Packaging Options",
-                desc: "Recycled kraft liner, biodegradable cotton bags, GOTS-compatible materials and OEKO-TEX compliant cotton. We help you source packaging that meets sustainability targets."
+                desc: "Recycled kraft liner, biodegradable cotton bags, GOTS certified cotton and OEKO-TEX certified fabric options. We help you source packaging that meets sustainability targets."
               },
               {
                 n: "06",

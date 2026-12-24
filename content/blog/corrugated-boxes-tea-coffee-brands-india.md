@@ -1,7 +1,7 @@
 ---
 title: "Corrugated Boxes for Tea and Coffee Brands from India"
 date: "2026-09-09"
-updated: "2026-12-23"
+updated: "2026-12-24"
 excerpt: "Choose corrugated boxes for tea and coffee: flute grades, custom printing, certificates, MOQ and the questions to ask a manufacturer in India."
 tags: ["corrugated boxes for tea", "tea packaging", "coffee packaging", "food packaging from India", "corrugated box suppliers India", "tea brand packaging"]
 author: "Jash B."
@@ -85,15 +85,15 @@ Before confirming a production run for tea or coffee packaging, ask these questi
 
 An order from an Indian corrugated manufacturer goes through these stages after artwork approval:
 
-- Plate making and approval: about 7 to 10 days, shorter on reorders because plates are reused
-- Production: about 10 to 15 days
+- Production, including print plates: 15 to 20 working days
+- Reorders: the plates are reused, so there is no new artwork or sample stage
 - Sea freight: depends on the port, the route and current shipping conditions
 
 For seasonal blends and holiday gift tins, order as early as you can and leave a buffer for the voyage.
 
-The minimum order quantity for custom corrugated boxes from India varies by factory and box complexity. E flute custom print cartons typically require a minimum of 5,000 units per SKU. B or C flute wholesale cases can often run from 2,000 units.
+The minimum order at Whizzpack is 5,000 units per size and design, for E flute retail cartons and for B or C flute wholesale cases.
 
-Tea and coffee ranges often share one box size across many origins or blends. Using one die and changing only the print plate per variety keeps tooling cost down, and lets you combine varieties to reach the minimum order quantity.
+Tea and coffee ranges often share one box size across many origins or blends. Using one die and changing only the print plate per variety keeps tooling cost down.
 
 ## Frequently Asked Questions
 
@@ -111,11 +111,11 @@ Litho-laminate printing delivers the best results for premium tea and coffee pac
 
 **What is the MOQ for custom corrugated tea and coffee boxes from India?**
 
-Custom flexo-printed wholesale cases start at 5,000 units per design from Indian manufacturers. Litho-laminate retail cartons or premium gift boxes start at 1,000 to 2,000 units per design at higher per-unit cost. Plain unprinted cases run from 2,000 units per size. Brands with multiple SKUs - a range of tea varieties or coffee origins - can combine SKUs on a shared base print and manage variety-specific information through a stitched or glued label to reach minimum run requirements efficiently.
+The minimum is 5,000 units per size and design at Whizzpack, for plain cases, flexo-printed cases and litho-laminate gift boxes. If you sell many tea varieties or coffee origins, print one shared box and show the variety on a label. That way one order covers the whole range.
 
 **How long does shipping take for tea and coffee packaging from India to the UK or US?**
 
-Production lead time from approved artwork and board specification is 20 to 28 days. Sea freight from Mundra or JNPT (Mumbai) comes after that. The time depends on your port and world shipping conditions, so ask for the latest estimate with your quote. For quarterly reorders, place the next order while you still hold a full cycle of stock, so you never need air freight.
+Production lead time from approved artwork and board specification is 15 to 20 working days. Sea freight from Mundra or JNPT (Mumbai) comes after that. The time depends on your port and world shipping conditions, so ask for the latest estimate with your quote. For quarterly reorders, place the next order while you still hold a full cycle of stock, so you never need air freight.
 
 ## Why Source Corrugated Boxes from India
 

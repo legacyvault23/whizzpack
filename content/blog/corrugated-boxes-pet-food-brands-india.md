@@ -10,7 +10,7 @@ tags:
   - food-safe packaging
   - India packaging
 date: "2026-10-20"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
 authorBio: "Jash leads export sales at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for UK and US food and retail brands."
 ogImage: "https://images.pexels.com/photos/15418271/pexels-photo-15418271.jpeg?auto=compress&cs=tinysrgb&w=1200"
@@ -79,7 +79,7 @@ Shelf-ready packaging requires print quality good enough to represent the brand 
 
 **Flexographic printing:** 1-4 colour, lower plate setup cost, minimum order from 5,000 units, suitable for spot-colour brand logos and product information. Most shelf-ready pet food packaging from India uses 2-3 colour flexo.
 
-**Digital printing:** No plate cost, full colour, ideal for initial runs or where multiple SKUs differ only in flavour or variety. Digital minimum runs can be as low as 1,000 units, making it practical for product launches or limited editions.
+**Digital printing:** No plate cost, full colour, useful where multiple SKUs differ only in flavour or variety. It costs more per box than flexo on long runs, so compare both prices for your quantity.
 
 For shipping outers, most brands specify black-on-kraft with the brand name and barcode only. Full print is not needed on a box that goes into a warehouse and never reaches the consumer.
 
@@ -107,7 +107,7 @@ Treat and snack brands have slightly different needs from main meal kibble brand
 
 ## Sourcing Corrugated Boxes from India
 
-Indian corrugated box manufacturers offer significant cost advantages over UK and European suppliers for high-volume orders. Production in Rajkot typically takes 18-28 days, with sea freight to the UK or US on top.
+Indian corrugated box manufacturers offer significant cost advantages over UK and European suppliers for high-volume orders. Production in Rajkot takes 15 to 20 working days, with sea freight to the UK or US on top.
 
 Minimum order at Whizzpack is 5,000 units per SKU. Custom print, custom dimensions, and FSC certification are all available at that MOQ.
 
@@ -150,7 +150,7 @@ Minimum order at Whizzpack is 5,000 units per SKU. This applies to custom-dimens
 
 **How long does it take to receive corrugated boxes from India?**
 
-Pet food cartons are heavy for their size, so plan lead time around testing as well as production: allow a week for compression testing on the first sample, then about 18 to 28 days of production, then the voyage. Ask for the current sailing estimate, since it changes through the year.
+Pet food cartons are heavy for their size, so plan lead time around testing as well as production: allow a week for compression testing on the first sample, then 15 to 20 working days of production, then the voyage. Ask for the current sailing estimate, since it changes through the year.
 
 **Can Indian corrugated boxes carry the FSC label?**
 

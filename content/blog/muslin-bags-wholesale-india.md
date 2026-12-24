@@ -1,18 +1,18 @@
 ﻿---
 title: "Muslin Bags Wholesale from India: A Buyer's Guide"
 date: "2026-08-07"
-updated: "2026-12-23"
+updated: "2026-12-24"
 excerpt: "Buy muslin bags wholesale for herbs, tea, gifts, retail or seeds. Compare fabric weights, sizes, printing, MOQ, lead times and certificates."
 tags: ["Muslin Bags", "Cotton Bags", "Wholesale", "India Export", "Sustainable Packaging"]
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 ---
 
 Muslin bags have seen remarkable growth in the US and UK wholesale market over the past five years. What was once primarily an agricultural and food product packaging material is now used across a wide range of sectors: herb and spice packaging, tea brewing bags, retail gift bags, jewellery pouches, wedding favours, seed storage, and promotional merchandise.
 
 India produces more cotton muslin fabric than any other country. The combination of established spinning and weaving infrastructure, low labour costs, and proximity to raw cotton makes Indian muslin consistently the best value-for-money source for wholesale buyers globally. This guide explains what muslin bags are, how they are graded, and how to source them effectively from India.
 
-![Flat lay of natural undyed muslin drawstring bags of varying sizes arranged on a wooden surface](https://images.unsplash.com/photo-1589365278144-c9e705f843ba?w=900&auto=format&fit=crop&q=80)
+![Small natural drawstring bag laid flat](https://images.pexels.com/photos/3850539/pexels-photo-3850539.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *Natural unbleached muslin drawstring bags are the most versatile format for wholesale buyers. They can be used as-is, printed, or dyed to any brand colour.*
 
 ---
@@ -68,7 +68,7 @@ For finished sizes by product and a method to work out your own, see our [cotton
 - Size: 15cm x 20cm to 40cm x 55cm depending on seed volume
 - Printing: brand name, variety, lot number
 
-For more on the performance comparison between cotton and plastic in seed storage, see our guide on [cotton bags vs plastic bags for seed storage](/blogs/cotton-bags-vs-plastic-bags-seed-storage). For a detailed breakdown of construction, sizing, and closure options specific to seed applications, our [drawstring Cotton Bags for Seeds guide](/blogs/drawstring-cotton-seed-bags-guide) covers everything from fabric weight to cord specifications and print options.
+For more on the performance comparison between cotton and plastic in seed storage, see our guide on [cotton bags vs plastic bags for seed storage](/blogs/cotton-bags-vs-plastic-bags-seed-storage). For a detailed breakdown of construction, sizing, and closure options specific to seed applications, our [drawstring cotton bags for seeds guide](/blogs/drawstring-cotton-seed-bags-guide) covers everything from fabric weight to cord specifications and print options.
 
 ### Promotional Merchandise and Event Favours
 
@@ -105,7 +105,7 @@ Understanding the supply chain helps you ask better questions of potential suppl
 
 This integrated supply chain in India produces muslin bags at a fraction of the cost of equivalent manufacturing in the UK or US, even after sea freight and import duties.
 
-![A row of industrial weaving looms in a textile mill in India producing plain-weave cotton muslin fabric for export](https://images.unsplash.com/photo-1675176785803-bffbbb0cd2f4?w=900&auto=format&fit=crop&q=80)
+![Rows of yarn spools feeding a textile machine](https://images.unsplash.com/photo-1675176785803-bffbbb0cd2f4?w=900&auto=format&fit=crop&q=80)
 *Muslin is a plain-weave fabric - the simplest weave structure - woven on power looms in Gujarat and other cotton-producing states in India.*
 
 ---
@@ -128,20 +128,18 @@ For seed storage specifically: 100 to 120 GSM is the standard range. Below 80 GS
 
 ## Minimum Order Quantities and Lead Times for Wholesale Buyers
 
-**Minimum order quantities (MOQ)** from India for wholesale muslin bag orders:
+**Minimum order quantities (MOQ)** at Whizzpack for wholesale muslin bag orders:
 
 | Specification | MOQ |
 |--------------|-----|
-| Plain (unprinted), one size | 500 to 1,000 units |
-| Plain, multiple sizes (combined) | 2,000 to 3,000 units total |
-| Screen printed, 1 colour | 1,000 units per design |
-| Screen printed, 2 to 4 colours | 1,500 to 2,000 units per design |
-| OEKO-TEX certified fabric | Same MOQ as standard, with 15 to 25% price premium |
-| GOTS certified fabric | Same MOQ, with 20 to 35% price premium |
+| Plain (unprinted) | 5,000 units per size |
+| Screen printed, 1 to 4 colours | 5,000 units per size and design |
+| OEKO-TEX certified fabric | Same MOQ, higher fabric cost |
+| GOTS certified fabric | Same MOQ, higher fabric cost than OEKO-TEX |
 
-For wholesale distributors placing an initial stocking order across multiple sizes and weights, a total order of 5,000 to 10,000 units is the practical minimum for a cost-competitive per-unit price after sea freight is factored in.
+If you are a wholesaler starting with several sizes, begin with the two or three that sell most and order at least 5,000 of each. They can travel together in one shipment, which lowers the freight cost per bag.
 
-**Production lead time:** 15 to 20 working days for plain bags; 20 to 30 working days for printed bags.
+**Production time:** 18 to 24 working days from approved sample, for plain and printed bags.
 
 **Sea freight:** depends on your port, the route and world shipping conditions. The latest estimate comes with your quote.
 
@@ -155,7 +153,7 @@ When sourcing muslin bags from India for retail or food applications, the follow
 
 **OEKO-TEX Standard 100:** Tests the finished fabric for over 100 harmful substances. This is the standard most UK and US retailers require for textile products in food contact or children's product categories. Ask for the certificate number and verify it at oeko-tex.com.
 
-**GOTS (Global Organic Textile Standard):** Covers the entire supply chain from cotton growing through textile manufacturing. Required if you want to make an organic cotton claim on your product. See our guide on [organic Cotton Bags for Seeds](/cotton-seed-bags/organic) for more on GOTS certification in agricultural contexts.
+**GOTS (Global Organic Textile Standard):** Covers the entire supply chain from cotton growing through textile manufacturing. Required if you want to make an organic cotton claim on your product. See our guide on [organic cotton bags for seeds](/cotton-seed-bags/organic) for more on GOTS certification in agricultural contexts.
 
 **FSC or BCI (Better Cotton Initiative):** Covers the sourcing of the raw cotton fibre. BCI-certified cotton comes from farms that have met improved farming practice standards for water use, pesticide use, and worker welfare.
 
@@ -166,7 +164,7 @@ When sourcing muslin bags from India for retail or food applications, the follow
 Pricing for muslin bags from India depends on four main variables: GSM, size, quantity, and printing. Without specific numbers, the general structure is:
 
 - Unprinted, plain muslin bags are the lowest-cost option
-- Price per unit decreases significantly at 5,000 units vs 1,000 units
+- Price per bag falls as the quantity goes up, so ask for prices at 5,000, 10,000 and 20,000 units
 - Each print colour adds cost (screen setup plus ink cost)
 - Heavier GSM (120 vs 80) costs more due to greater fabric use per bag
 - OEKO-TEX or GOTS certified fabric carries a 15 to 25% premium over non-certified fabric
@@ -179,7 +177,7 @@ Request a quote with your specifications for accurate pricing. Always compare qu
 
 **What is the minimum order quantity for muslin bags wholesale from India?**
 
-For wholesale buyers sourcing muslin bags from India, minimum order quantities depend on specification. Plain unprinted muslin bags in a single size start at 500 to 1,000 units. Printed bags (one colour screen print) start at 1,000 units per design. For buyers placing an initial stocking order across multiple sizes or weights, a combined total of 5,000 units is the practical minimum for cost-competitive pricing after sea freight from India to UK or US ports. OEKO-TEX or GOTS certified fabric can be sourced at the same MOQ with a 15 to 35% price premium over non-certified fabric.
+The minimum at Whizzpack is 5,000 units per size and design, for plain and printed muslin bags. OEKO-TEX or GOTS certified fabric has the same minimum, but the fabric costs more. Several sizes can be shipped together to keep the freight cost per bag down.
 
 **What GSM muslin bag should I use for seed storage?**
 
@@ -195,13 +193,13 @@ Muslin is a plain-weave cotton fabric typically produced at 60 to 160 GSM with a
 
 **How long does it take to receive a wholesale muslin bag order from India?**
 
-Production lead time for plain muslin bags is 15 to 20 working days; for printed bags, 20 to 30 working days. Sea freight is added to that. We do not promise a fixed sailing time because it changes with world shipping conditions, but we share the latest estimate for your port with the quote. Leave a buffer on the first order, then set a reorder point from your own usage.
+Production lead time for plain muslin bags and for printed bags is 18 to 24 working days from approved sample. Sea freight is added to that. We do not promise a fixed sailing time because it changes with world shipping conditions, but we share the latest estimate for your port with the quote. Leave a buffer on the first order, then set a reorder point from your own usage.
 
 ## Sourcing Muslin Bags from Whizzpack
 
 Whizzpack manufactures cotton bags at our factory in Rajkot, including muslin and canvas specifications for agricultural, retail, and promotional applications. We export to wholesale buyers across the US and UK with full ECT and GSM documentation.
 
-![Industrial looms with large spools of white cotton thread used to produce plain-weave muslin fabric for wholesale bag manufacturing and export](https://images.unsplash.com/photo-1758270804188-8ca0b6d254bc?w=900&auto=format&fit=crop&q=80)
+![Industrial loom weaving white cotton fabric](https://images.unsplash.com/photo-1758270804188-8ca0b6d254bc?w=900&auto=format&fit=crop&q=80)
 *Printed muslin bags serve double duty as packaging and marketing material. A well-designed bag carries your brand through every use the customer finds for it.*
 
-Visit our [Cotton Bags for Seeds page](/cotton-seed-bags) to start a conversation about muslin bag specifications. We supply both agricultural formats and retail-grade bags, with printing and certification options available. For a complete guide to sourcing cotton bags factory-direct from India, including supplier evaluation, the sample process, and export documentation, see our [Cotton Bags for Seeds sourcing guide for US and UK buyers](/blogs/sourcing-cotton-seed-bags-from-india). Related product pages: [drawstring Cotton Bags for Seeds](/cotton-seed-bags/drawstring) and [custom printed Cotton Bags for Seeds](/cotton-seed-bags/custom-printed).
+Visit our [cotton bags for seeds page](/cotton-seed-bags) to start a conversation about muslin bag specifications. We supply both agricultural formats and retail-grade bags, with printing and certification options available. For a complete guide to sourcing cotton bags factory-direct from India, including supplier evaluation, the sample process, and export documentation, see our [cotton bags for seeds sourcing guide for US and UK buyers](/blogs/sourcing-cotton-seed-bags-from-india). Related product pages: [drawstring cotton bags for seeds](/cotton-seed-bags/drawstring) and [custom printed cotton bags for seeds](/cotton-seed-bags/custom-printed).

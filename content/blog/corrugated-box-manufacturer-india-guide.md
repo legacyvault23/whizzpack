@@ -1,17 +1,18 @@
 ﻿---
 title: "How to Find and Vet a Corrugated Box Manufacturer in India"
 date: "2026-08-07"
+updated: "2026-12-24"
 excerpt: "How to find a corrugated box manufacturer in India, tell a factory from a broker, ask the right questions and spot red flags before you order."
 tags: ["Corrugated Boxes", "India Manufacturing", "Sourcing Guide", "Export Packaging", "B2B"]
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 ---
 
 India has thousands of corrugated box manufacturers. The industry is concentrated in a handful of industrial clusters - Rajkot, Ahmedabad, and Surat in Gujarat; Pune and Nashik in Maharashtra; Delhi NCR; and Chennai - but manufacturers operate in almost every major city. For a US or UK importer looking to source factory-direct, the challenge is not finding suppliers. It is distinguishing the capable, reliable manufacturers from the brokers, the undercapitalised operations, and the factories that will underperform on quality once the first order is placed.
 
 This guide gives you the framework to evaluate corrugated box manufacturers in India before committing to an order.
 
-![A corrugated box factory in India filled with production machinery and stacks of finished boxes ready for export](https://images.unsplash.com/photo-1734357310900-4b513a3a5ae0?w=900&auto=format&fit=crop&q=80)
+![Corrugated box factory with production machinery and stacks of board](https://images.unsplash.com/photo-1734357310900-4b513a3a5ae0?w=900&auto=format&fit=crop&q=80)
 *A genuine corrugated box manufacturer will have visible production capacity - corrugator lines, die-cutting machines, and stitching/gluing lines. Ask to see the factory.*
 
 ---
@@ -86,7 +87,7 @@ Corrugated box export from India requires Phytosanitary certification (for woode
 "Can you provide references from US or UK buyers?"
 This is a reasonable request for any significant order. A manufacturer with no willingness to provide references should be treated with caution.
 
-![A worker performing quality inspection on finished corrugated boxes inside an Indian packaging factory](https://images.unsplash.com/photo-1681726267019-ce6433fd7b49?w=900&auto=format&fit=crop&q=80)
+![Worker checking a stack of cut corrugated boards](https://images.unsplash.com/photo-1681726267019-ce6433fd7b49?w=900&auto=format&fit=crop&q=80)
 *Quality control at the board level - checking GSM, burst strength, and ECT - determines whether the finished boxes will perform in transit. Ask for test reports with every sample order.*
 
 ---
@@ -155,7 +156,7 @@ Confirm what export documents are provided and who arranges freight.
 
 For reference on specific box types and specifications, see our pages on [RSC corrugated boxes](/corrugated-boxes/rsc-boxes), [double wall corrugated boxes](/corrugated-boxes/double-wall), and our broader [corrugated boxes sourcing guide](/corrugated-boxes).
 
-![A crane lifting shipping containers at an Indian port, the final step in the export supply chain to the USA and UK](https://images.unsplash.com/photo-1706499856012-14f062c72b49?w=900&auto=format&fit=crop&q=80)
+![A crane lifting shipping containers at a port](https://images.unsplash.com/photo-1706499856012-14f062c72b49?w=900&auto=format&fit=crop&q=80)
 *The final stage of the manufacturing supply chain is sea freight from an Indian port. Rajkot-based manufacturers typically use Mundra Port (Kutch) for container shipping to the US and UK.*
 
 ---
@@ -176,7 +177,7 @@ For export to the US and UK, look for: ECT (Edge Crush Test) and burst strength 
 
 **What is the typical MOQ when ordering corrugated boxes from an Indian manufacturer?**
 
-Most established Indian corrugated manufacturers work to an MOQ of 3,000 to 5,000 units per size and specification for standard RSC boxes. Custom die-cut boxes typically start at 5,000 units due to tooling setup costs. Custom printed boxes run 5,000 units and above per colour configuration. These figures reflect the batch economics of industrial corrugating - below these quantities, the setup cost per unit rises steeply.
+At Whizzpack the minimum is 5,000 units per size, for plain RSC boxes, die-cut boxes and printed boxes. Many Indian factories that export work close to this figure, because setting up the corrugating line, the cutting die and the print plates costs the same for a small run as for a large one. Below that quantity the setup cost per box rises steeply.
 
 **How long does it take to get samples from a corrugated box manufacturer in India?**
 
@@ -184,4 +185,4 @@ A capable Indian corrugated manufacturer sends physical samples by air freight w
 
 ---
 
-Whizzpack is a corrugated box manufacturer in Rajkot, Gujarat. We have been exporting to the US and UK for over a decade, with ECT and burst strength test certificates on every order and references from active buyers available on request. Visit our [corrugated boxes page](/corrugated-boxes) to discuss your specification and start the sample process.
+Whizzpack is a corrugated box manufacturer in Rajkot, Gujarat. We have exported to the US and UK since 2021, and we can share ECT and burst strength test reports for your order. Our [guide to buying corrugated boxes from Rajkot](/blogs/corrugated-box-supplier-rajkot-gujarat) explains what the city makes and how orders reach your port. Visit our [corrugated boxes page](/corrugated-boxes) to discuss your specification and start the sample process.

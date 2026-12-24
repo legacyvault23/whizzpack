@@ -1,12 +1,12 @@
 ---
 title: "Custom Printed Pizza Boxes for QSR Chains: A Buyer's Guide"
 date: "2026-11-26"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["pizza boxes", "custom pizza boxes", "QSR packaging", "food service packaging", "pizza chain packaging", "custom printed boxes", "food delivery packaging"]
 excerpt: "What pizza and QSR chains should know before ordering custom printed boxes: board, food-grade specs, print options, sizes and logistics."
-ogImage: "https://images.pexels.com/photos/4393021/pexels-photo-4393021.jpeg?auto=compress&cs=tinysrgb&w=1200"
+ogImage: "https://www.whizzpack.in/share/pizza-boxes.jpg"
 ---
 
 For a single-location pizzeria, the box is a container. (If you are comparing suppliers, see our [custom pizza boxes from India](/pizza-boxes) range.) For a pizza chain or QSR operator running ten, fifty, or five hundred locations, the box is a media channel. It carries the brand into every delivery bag, every car, and every kitchen table. The logo, the colour, the feel of the board, and whether the box holds up under heat and grease for thirty minutes are all things customers notice, even if they would not say so.
@@ -27,7 +27,7 @@ Litho-laminate is for brands that want photographic imagery, complex gradients, 
 
 **Food-safe inks.** This is not optional. Any printing on a food contact box must use food-safe, water-based inks that do not migrate through the board. Any supplier worth working with will confirm this in writing. If they cannot, that is a reason to look elsewhere.
 
-![Pizza boxes stacked in a restaurant kitchen ready for use with branded packaging](https://images.pexels.com/photos/4393021/pexels-photo-4393021.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Custom printed pizza box with a red check border and logo](/pizza-gallery/pizza-box-6.webp)
 *Flexo-printed pizza boxes give QSR chains consistent brand presentation across locations at high volumes.*
 
 ## Board and Food-Grade Specs That Actually Matter
@@ -106,4 +106,4 @@ For buyers also sourcing corrugated shipping cases or display-ready cartons, see
 
 ---
 
-*Whizzpack is a factory-direct packaging manufacturer in Rajkot, India, specialising in corrugated boxes and Cotton Bags for Seeds for B2B export to the US, UK, and worldwide.*
+*Whizzpack is a factory-direct packaging manufacturer in Rajkot, India, specialising in corrugated boxes and cotton seed bags for B2B export to the US, UK, and worldwide.*

@@ -1,18 +1,18 @@
 ﻿---
 title: "Amazon FBA Boxes from India: Size, Weight and Label Rules"
 date: "2026-08-07"
-updated: "2026-12-23"
+updated: "2026-12-24"
 excerpt: "FBA-compliant boxes from India can save US and UK sellers 35-50% on packaging. See the size, weight and label rules, and what to tell your supplier."
 tags: ["Corrugated Boxes", "Amazon FBA", "Export Packaging", "USA", "UK"]
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 ---
 
 Amazon FBA has strict packaging and labelling requirements. Sellers who source their corrugated boxes domestically in the US or UK often pay two to three times what they would pay for the same board specification sourced factory-direct from India. The savings are real, but getting FBA-compliant boxes from an overseas manufacturer requires knowing exactly what to specify - and what to watch for.
 
 This guide walks through Amazon's FBA corrugated box requirements, how to translate them into a factory specification, and what to ask an Indian manufacturer before placing your first order.
 
-![A large warehouse filled with lots of corrugated boxes ready for Amazon FBA fulfilment and distribution](https://images.pexels.com/photos/5025503/pexels-photo-5025503.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Stacked brown corrugated boxes](https://images.pexels.com/photos/5025503/pexels-photo-5025503.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *Amazon fulfilment centres receive millions of boxes every week. Getting the specification right before production saves costly returns and compliance failures.*
 
 ---
@@ -57,7 +57,7 @@ The FBA requirements above translate into specific corrugated box characteristic
 
 **Plain brown vs. printed:** FBA boxes can be plain kraft brown or printed. If you want your brand visible on the outside, specify one-colour or two-colour flexographic printing. Avoid printing that covers the entire panel if you need the FBA label area to remain clean white/kraft.
 
-![Open brown corrugated RSC boxes ready for packing in a fulfilment warehouse - the standard Amazon FBA box format](https://images.pexels.com/photos/27200468/pexels-photo-27200468.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Open corrugated RSC boxes with four flaps on top](https://images.pexels.com/photos/4498122/pexels-photo-4498122.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *RSC boxes are the standard Amazon FBA format. The four flaps on each end meet at the centre, providing a clean, secure closure that seals easily with standard tape.*
 
 ---
@@ -85,7 +85,7 @@ RSC (Regular Slotted Container) is the FBA-standard style. State "RSC" explicitl
 Plain / one colour / two colour / full colour. If printing your brand, provide artwork in AI or PDF format.
 
 **6. Quantity**
-Minimum order quantities for corrugated boxes in India typically start at 1,000 units per size. Orders of 5,000+ unlock better pricing. Most export orders arrive via sea freight in a 20ft or 40ft container.
+Our minimum is 5,000 units per size. Larger runs bring the price per box down. Most export orders arrive via sea freight in a 20ft or 40ft container.
 
 **7. Test certificates required**
 Request ECT test report, Burst Strength test report, and GSM test report for the finished board. A credible manufacturer will provide these with samples or on a per-batch basis.
@@ -96,7 +96,7 @@ Request ECT test report, Burst Strength test report, and GSM test report for the
 
 This is where many FBA sellers underestimate the timeline:
 
-**Production lead time:** 15 to 25 working days after order confirmation and artwork approval.
+**Production lead time:** 15 to 20 working days after order confirmation and artwork approval.
 
 **Sea freight:** goods leave from Mundra or Nhava Sheva (Mumbai). Sailing time depends on the port, the route and world shipping conditions, so ask for the current estimate with your quote.
 
@@ -134,7 +134,7 @@ For sellers who want to make a verified sustainability claim, look for:
 
 For detailed corrugated specifications by box type, see our pages on [RSC corrugated boxes](/corrugated-boxes/rsc-boxes), [double wall corrugated boxes](/corrugated-boxes/double-wall), and [custom printed corrugated boxes](/corrugated-boxes/custom-printed).
 
-![A large stack of shipping containers at an Indian port representing sea freight export for Amazon FBA box orders](https://images.unsplash.com/photo-1678182451047-196f22a4143e?w=900&auto=format&fit=crop&q=80)
+![Shipping containers stacked at a port](https://images.unsplash.com/photo-1678182451047-196f22a4143e?w=900&auto=format&fit=crop&q=80)
 *Most FBA box orders from India ship via sea freight in 20ft or 40ft containers. Ask for the current sailing estimate before you set your reorder date.*
 
 ---
@@ -159,7 +159,7 @@ Yes, provided you specify the correct board grade and test requirements. Indian 
 
 **How long does shipping take for FBA boxes sourced from India?**
 
-Production takes 18 to 25 working days after sample approval. Sea freight from Mundra comes on top, and the time varies with the port, the route and world shipping conditions, so we give the latest estimate with each quote. Repeat orders are quicker because the sample stage is already done.
+Production takes 15 to 20 working days after sample approval. Sea freight from Mundra comes on top, and the time varies with the port, the route and world shipping conditions, so we give the latest estimate with each quote. Repeat orders are quicker because the sample stage is already done.
 
 ---
 

@@ -1,17 +1,17 @@
 ---
 title: "Bulk Corrugated Boxes for US Brands, Direct from India"
 date: "2026-09-22"
-updated: "2026-12-23"
+updated: "2026-12-24"
 excerpt: "How US brands buy corrugated boxes in bulk from an Indian factory: container loads, quality checks, lead times and what drives the cost of a box."
 tags: ["Corrugated Boxes", "Bulk Sourcing", "US Importer", "India Supplier", "Factory Direct"]
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 ogImage: "https://images.pexels.com/photos/1427541/pexels-photo-1427541.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 
 US brands buying corrugated boxes in volume have three main sourcing options: domestic purchase, import from China, or import from India. For orders above 10,000 units per run, factory-direct from India consistently delivers the best combination of unit cost, quality documentation, and supply chain resilience. This guide explains what bulk sourcing from an Indian corrugated box manufacturer actually involves.
 
-![Stacks of corrugated cardboard boxes in a warehouse ready for bulk export orders](https://images.pexels.com/photos/1427541/pexels-photo-1427541.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Stacks of shipping containers at a port terminal](https://images.pexels.com/photos/1427541/pexels-photo-1427541.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *Bulk corrugated box orders from India are typically fulfilled on FCL or partial FCL basis, shipped by sea to US East or West Coast ports.*
 
 ---
@@ -56,7 +56,7 @@ The concern about quality consistency at scale is reasonable. Here is what a pro
 
 ## Lead Times for Bulk Orders from India
 
-![A large container ship loaded with cargo shipping from India to the United States](https://images.pexels.com/photos/2253877/pexels-photo-2253877.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Loaded container ship at sea](https://images.unsplash.com/photo-1605745341112-85968b19335b?w=900&auto=format&fit=crop&q=80)
 *Sailing times from India to the US change with the route and world shipping conditions. Get the current estimate before you fix a delivery date.*
 
 For planning purposes, a bulk corrugated box order from India follows this timeline:

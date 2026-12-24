@@ -1,7 +1,7 @@
 ---
 title: "Corrugated Boxes from India for UK Businesses: Full Guide"
 date: "2026-11-13"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
 authorBio: "Jash leads export sales at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for UK and US food and retail brands."
 tags:
@@ -18,7 +18,7 @@ UK businesses sourcing corrugated boxes from India typically save 35 to 50 perce
 
 This guide covers exactly what a UK buyer needs to tell an Indian corrugated manufacturer, how UK retailer packaging standards translate into box specifications, and what a first order looks like in practice.
 
-![Workers loading corrugated boxes onto pallets in a warehouse, representing the factory-direct supply chain from India to UK businesses](https://images.pexels.com/photos/4483608/pexels-photo-4483608.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Warehouse aisle with boxes on pallet racking](https://images.pexels.com/photos/4483608/pexels-photo-4483608.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 ---
 
@@ -101,7 +101,7 @@ The fastest-growing segment for factory-direct India sourcing. Requirements vary
 
 ---
 
-![Corrugated boxes with branded printing stacked in a modern UK fulfilment warehouse, representing the DTC and e-commerce packaging market that UK brands source from India](https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Custom printed corrugated box with a brand logo on two sides](/blog-images/custom-printed-box.webp)
 
 ## Lead Times from India to UK
 
@@ -112,7 +112,7 @@ For a first order from an Indian corrugated manufacturer, plan for the following
 | Sample production | 7-10 working days |
 | Air freight samples to UK | 5-7 days |
 | Sample approval and order confirmation | 3-7 days |
-| Production (C flute RSC, printed) | 20-28 working days |
+| Production (C flute RSC, printed) | 15 to 20 working days |
 | Container stuffing and inland freight to Mundra | 3-5 days |
 | Sea freight Mundra to Felixstowe | Varies; ask for the current estimate |
 | UK customs clearance and delivery | Depends on the port and your broker |
@@ -198,8 +198,8 @@ UK import declarations are submitted through HMRC's Customs Declaration Service 
 
 **Documents to request from your Indian supplier:** commercial invoice (stating unit price, total value, currency), packing list (carton count, gross weight, net weight), bill of lading (original or telex release), and a packing specification confirming board grade and recycled content (required for UK EPR reporting).
 
-![Stacked corrugated boxes in a warehouse ready for export to UK importers](https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=900&auto=format&fit=crop&q=80)
-*Factory-direct corrugated boxes from India allow UK importers to control specification and reduce per-unit costs at volume.*
+![Shipping containers stacked at a freight terminal](https://images.pexels.com/photos/12378286/pexels-photo-12378286.jpeg?auto=compress&cs=tinysrgb&w=1200)
+*Every container needs a customs entry before UK Customs will release it.*
 
 ## UK Port Logistics: What to Know
 
@@ -263,4 +263,4 @@ To request a quote or samples, [contact us](/#contact) with:
 
 We will respond within 24 hours with a landed-cost estimate and arrange samples before any production commitment.
 
-![Sea freight container ship loaded for the Mundra to Felixstowe route, representing the standard logistics for corrugated box imports from India to the UK](https://images.pexels.com/photos/1427107/pexels-photo-1427107.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Container terminal seen from above](https://images.pexels.com/photos/1427107/pexels-photo-1427107.jpeg?auto=compress&cs=tinysrgb&w=1200)

@@ -1,19 +1,20 @@
 ﻿---
 title: "Cotton Seed Bag Sizes and Weights: Size Chart and GSM Guide"
 date: "2026-08-30"
+updated: "2026-12-24"
 excerpt: "Cotton seed bag size chart from 8 x 12 cm pouches to 50 x 70 cm bulk sacks, with fabric weights from 80 to 280 GSM, weaves and closures."
 tags: ["cotton bags for seeds specifications", "seed bag sizes UK USA", "cotton bag GSM guide", "fabric weight cotton bags seeds", "custom cotton bags seed companies", "cotton bag specifications India"]
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
-ogImage: "https://images.pexels.com/photos/13924869/pexels-photo-13924869.jpeg?auto=compress&cs=tinysrgb&w=1200"
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
+ogImage: "https://images.pexels.com/photos/35161303/pexels-photo-35161303.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 
 Most inquiries for cotton bags for seeds arrive with incomplete specifications. A buyer sends "natural cotton drawstring bag, medium size" and expects a quote. What they actually need is a document that covers fabric weight, weave type, bag dimensions, seam construction, drawstring material, thread type, and print requirements. The gap between a vague inquiry and a clear specification is where most sourcing problems start.
 
 This guide is for seed companies and agricultural buyers in the UK and US who want to nail their spec before engaging a supplier. A complete specification on the first inquiry shortens the sample process, reduces back-and-forth, and results in a first bulk shipment that matches what was ordered.
 
-![Close-up of raw cotton fibre showing natural texture and colour used in manufacturing cotton bags for seeds](https://images.pexels.com/photos/13924869/pexels-photo-13924869.jpeg?auto=compress&cs=tinysrgb&w=1200)
-*Raw cotton fibre is the base material for all Cotton Bags for Seeds. The fibre quality, spinning consistency and weave type are the primary determinants of how the finished bag performs in storage and at point of sale.*
+![Open cotton boll on the plant](https://images.pexels.com/photos/35161303/pexels-photo-35161303.jpeg?auto=compress&cs=tinysrgb&w=1200)
+*Raw cotton fibre is the base material for all cotton bags for seeds. The fibre quality, spinning consistency and weave type are the primary determinants of how the finished bag performs in storage and at point of sale.*
 
 ---
 
@@ -43,7 +44,7 @@ For agricultural seed distributors moving bulk volumes of large-seed crops, 200 
 
 ## Weave Types Explained
 
-The weave type affects breathability, print registration, surface texture and structural integrity. The three most common weaves for Cotton Bags for Seeds are:
+The weave type affects breathability, print registration, surface texture and structural integrity. The three most common weaves for cotton bags for seeds are:
 
 **Muslin / Cheesecloth (plain weave, open structure)**
 Very lightweight and highly breathable. The open weave allows maximum air circulation, which benefits long-term seed storage but provides minimal protection against dust, insects, or handling abrasion. Used for sample pouches, retail sachets, and gift packaging where aesthetics and breathability matter more than durability.
@@ -139,7 +140,7 @@ A complete specification for cotton bags for seeds should cover:
 9. **Print details**: number of colours, placement, Pantone references, ink type
 10. **Certifications required**: OEKO-TEX Standard 100, GOTS, or none
 
-![Close-up of natural cotton canvas fabric texture showing woven structure appropriate for heavy-duty seed bag applications](https://images.pexels.com/photos/6757420/pexels-photo-6757420.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Plain natural cotton seed bag with a sewn top hem](/blog-images/plain-cotton-seed-bag.webp)
 *Natural canvas fabric at 200+ GSM provides the structural integrity needed for bulk agricultural seed bags. The tight weave resists tearing and abrasion through repeated filling and handling cycles.*
 
 ---
@@ -158,4 +159,4 @@ For guidance on ordering samples to verify your specification before committing 
 
 ---
 
-Whizzpack manufactures Cotton Bags for Seeds to custom specifications in Rajkot, Gujarat, for seed companies and agricultural buyers across the UK and US. We produce bags in fabric weights from 80 GSM muslin to 280 GSM heavy canvas, with natural cotton drawstrings, OEKO-TEX compliant and GOTS certified options, and full custom screen printing. Contact us at [contact@whizzpack.in](mailto:contact@whizzpack.in) or visit our [cotton bags for seeds page](/cotton-seed-bags) to discuss your specification and request samples.
+Whizzpack manufactures cotton bags for seeds to custom specifications in Rajkot, Gujarat, for seed companies and agricultural buyers across the UK and US. We produce bags in fabric weights from 80 GSM muslin to 280 GSM heavy canvas, with natural cotton drawstrings, OEKO-TEX compliant and GOTS certified options, and full custom screen printing. Contact us at [contact@whizzpack.in](mailto:contact@whizzpack.in) or visit our [cotton bags for seeds page](/cotton-seed-bags) to discuss your specification and request samples.

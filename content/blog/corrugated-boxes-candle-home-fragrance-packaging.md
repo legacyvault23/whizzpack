@@ -1,9 +1,9 @@
 ﻿---
 title: "Corrugated Boxes for Candle and Home Fragrance Brands"
 date: "2026-08-25"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US, UK, and the Middle East. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US, UK, and the Middle East. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["corrugated boxes", "candle packaging", "home fragrance packaging", "secondary packaging India", "glass packaging protection", "custom printed boxes", "export packaging", "eco-friendly packaging"]
 excerpt: "Protect glass candles and diffusers in transit. Compare shipper cartons, dividers and mailer boxes, with flute grades and custom print options."
 ogImage: "https://images.unsplash.com/photo-1595246135406-803418233494?w=1200&q=80"
@@ -15,7 +15,7 @@ For most candle and fragrance brands, the primary packaging is glass: a jar, a v
 
 Getting the secondary packaging specification right is not just about protection. It is also about the brand experience at the point of sale, the sustainability credentials for eco-conscious consumers and retailers, and the economics of importing packaging at the volumes a growing candle brand requires.
 
-![Corrugated secondary packaging for candle and home fragrance brand shipments](https://images.unsplash.com/photo-1595246135406-803418233494?w=1200&q=80)
+![Kraft gift boxes of the kind used for candle and home fragrance sets](https://images.unsplash.com/photo-1595246135406-803418233494?w=1200&q=80)
 
 ## Why Corrugated is the Standard for Candle Secondary Packaging
 
@@ -57,7 +57,7 @@ E-flute is the standard for shelf-ready trays in this category. The thinner boar
 
 Direct-to-consumer candle brands selling through their own websites or subscription models need packaging that protects during last-mile delivery while delivering a premium unboxing experience. Printed mailer boxes with kraft or white interior surfaces and branded inner printing are standard in this segment. We cover this format in detail in our guide on [mailer boxes for subscription brands sourced from India](/blogs/mailer-boxes-subscription-brands-india).
 
-![Eco-friendly corrugated packaging with recycled kraft liner for sustainable candle brands](https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80)
+![Printed corrugated mailer box for candles and home fragrance orders](/blog-images/mailer-box.webp)
 
 ## Flute Specification for Candle and Fragrance Packaging
 
@@ -89,7 +89,7 @@ Biodegradability is also a relevant claim in this consumer segment. Standard cor
 
 ## The Import Process for Candle and Fragrance Brands
 
-![Pallet of corrugated box shipments ready for export from India to USA and UK buyers](https://images.unsplash.com/photo-1553413077-190dd305871c?w=1200&q=80)
+![Warehouse aisle with boxed goods on pallet racking](https://images.unsplash.com/photo-1553413077-190dd305871c?w=1200&q=80)
 
 For candle and fragrance brands that have reached the volume where direct import makes financial sense, the process follows a predictable sequence.
 
@@ -97,7 +97,7 @@ For candle and fragrance brands that have reached the volume where direct import
 
 **Sampling.** Physical samples including partition sets are produced and shipped air freight within 7 to 10 working days of specification agreement. This stage allows the brand's team to test the partition fit with actual glass containers, check print colour matching, and verify the carton structure under load.
 
-**Production.** Standard production for a full container runs 18 to 28 working days from approved sample. Orders involving litho-lamination require an additional 5 to 7 working days.
+**Production.** Production takes 15 to 20 working days from approved sample. Litho-laminated boxes have an extra printing and gluing step, so confirm the finish date with your quote.
 
 **Freight.** Ship candles by sea outside peak summer where possible: container temperatures can soften soy and paraffin wax. Sailing time varies with the route, so ask for the current estimate before you fix a launch date. See our [US import guide](/blogs/importing-corrugated-boxes-from-india-to-usa) for the full process.
 
@@ -118,4 +118,4 @@ If you are unsure about flute grade or partition configuration, describe the gla
 
 ## Getting Started
 
-To request samples or a quote, [contact us through our enquiry form](/corrugated-boxes#enquiry). We respond to candle and fragrance packaging enquiries within 24 hours. If you sell candles in a gift bag, we also make [printed cotton pouches](/cotton-dust-bags) and can quote for both together.
+To request samples or a quote, [contact us through our enquiry form](/corrugated-boxes#contact). We respond to candle and fragrance packaging enquiries within 24 hours. If you sell candles in a gift bag, we also make [printed cotton pouches](/cotton-dust-bags) and can quote for both together.

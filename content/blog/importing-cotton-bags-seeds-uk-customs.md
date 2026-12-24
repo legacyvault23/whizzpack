@@ -1,11 +1,11 @@
 ﻿---
 title: "Importing Cotton Bags to the UK: Commodity Codes and Duty"
 date: "2026-08-30"
-updated: "2026-12-23"
+updated: "2026-12-24"
 excerpt: "Cotton bags from India can enter the UK at 0% duty under the trade agreement. See the commodity code, documents, VAT and customs steps."
 tags: ["importing cotton bags seeds UK", "UK customs cotton bags India", "cotton bag import duty UK", "UK commodity code cotton bags seeds", "UK India trade agreement cotton bags duty", "UK seed packaging import India"]
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 ogImage: "https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=1200&q=80&auto=format&fit=crop"
 ---
 
@@ -36,7 +36,7 @@ If you are importing cotton bags combined with other packaging materials in the 
 
 The full UK commodity code for woven cotton packing bags is **6305 20 00 90** (knitted cotton bags use 6305 20 00 10). Under the UK Global Tariff, the standard rate on this code is **6%**, and that is what cotton bags from China pay.
 
-Since the UK-India Comprehensive Economic and Trade Agreement came into force on **15 July 2026**, cotton bags of Indian origin enter the UK at **0%**, as listed for India on the UK Trade Tariff. Before July 2026, Indian goods used the Developing Countries Trading Scheme (DCTS) Standard Preferences, which on this code meant 4.8%, so the agreement removed the last of the duty.
+Since the UK-India Comprehensive Economic and Trade Agreement came into force on **15 July 2026**, cotton bags of Indian origin enter the UK at **0%**, as listed for India on the UK Trade Tariff. Before July 2026, Indian goods used the Developing Countries Trading Scheme (DCTS) Standard Preferences, which on this code meant 4.8%, so the agreement removed the last of the duty. For the trade numbers behind this, see [where the UK buys its cotton bags](/blogs/uk-cotton-bag-imports-by-country-india-china).
 
 **How to claim the 0% rate:**
 
@@ -115,7 +115,7 @@ The main UK ports for sea freight from India are:
 
 Sailing time from Mundra (Gujarat) or JNPT (Mumbai) varies by service, by season and by any transhipment via Colombo, Salalah, or European hubs. World events can change the route too, so work from a current estimate and not a fixed number of days.
 
-![Stacks of multicoloured shipping containers at a major port terminal, showing the scale of international freight operations connecting India to UK importers](https://images.pexels.com/photos/12378286/pexels-photo-12378286.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Shipping containers stacked at a freight terminal](https://images.pexels.com/photos/12378286/pexels-photo-12378286.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *Container freight from India travels via established shipping lines on well-serviced routes to Felixstowe, Southampton and London Gateway. Booking through a freight forwarder with India experience gives access to negotiated rates and routing expertise.*
 
 ---
@@ -148,7 +148,7 @@ Most freight forwarders offer customs clearance as part of their service. Altern
 
 Broker costs are typically a few hundred pounds per declaration - a small fraction of the order value and well worth the compliance assurance, particularly on a first import.
 
-![Aerial view of a large container ship being loaded at an Indian port terminal with cranes, representing the start of the sea freight journey for cotton bags from India to UK seed companies](https://images.pexels.com/photos/3057963/pexels-photo-3057963.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Container ship being loaded at a terminal, seen from above](https://images.pexels.com/photos/3057963/pexels-photo-3057963.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *Container loading at Gujarat's ports connects Indian manufacturers directly to UK buyers. Mundra Port, operated by Adani Ports, is one of India's largest container terminals and handles significant volumes of textile and packaging exports to the UK.*
 
 ---
@@ -162,11 +162,11 @@ A typical first order timeline from inquiry to UK warehouse:
 - Sample production: 5-10 working days (longer for GOTS-certified samples)
 - Air freight of sample to UK: 5-7 working days
 - Sample review and specification sign-off: your internal time
-- Production of full order: 20-30 working days
+- Production of full order: 18 to 24 working days
 - Sea freight Mundra to Felixstowe: current estimate given with your quote
 - UK customs clearance and inland delivery: ask your broker what to allow
 
-Eco-certified materials (GOTS, OCS) may add 5-8 days to production, as the manufacturer may need to pre-order certified inputs. For a full stage-by-stage breakdown of the import timeline covering both corrugated boxes and cotton bags, our [India packaging lead times guide](/blogs/india-packaging-lead-times-shipping-guide) explains each step from enquiry through warehouse delivery.
+If you need GOTS or OCS certified cotton, say so in your first message, because the certified fabric has to be booked before production starts. For a full stage-by-stage breakdown of the import timeline covering both corrugated boxes and cotton bags, our [India packaging lead times guide](/blogs/india-packaging-lead-times-shipping-guide) explains each step from enquiry through warehouse delivery.
 
 Repeat orders are quicker once the specification is fixed, because the sample stages drop out.
 
@@ -195,4 +195,4 @@ For the complete process of sourcing cotton bags from India, including factory v
 
 ---
 
-Whizzpack exports Cotton Bags for Seeds directly to UK importers from our factory in Rajkot, Gujarat. We provide the complete documentation set required for UK customs clearance, including OEKO-TEX and GOTS certificates, Form A certificates of origin, and pre-shipment inspection support. To discuss an import inquiry, contact us at [contact@whizzpack.in](mailto:contact@whizzpack.in) or visit our [cotton bags for seeds page](/cotton-seed-bags).
+Whizzpack exports cotton bags for seeds directly to UK importers from our factory in Rajkot, Gujarat. We provide the complete documentation set required for UK customs clearance, including OEKO-TEX and GOTS certificates, Form A certificates of origin, and pre-shipment inspection support. To discuss an import inquiry, contact us at [contact@whizzpack.in](mailto:contact@whizzpack.in) or visit our [cotton bags for seeds page](/cotton-seed-bags).

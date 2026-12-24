@@ -1,7 +1,7 @@
 ---
 title: "How to Import Corrugated Boxes from India to the USA"
 date: "2026-11-13"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
 authorBio: "Jash leads export sales at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for UK and US food and retail brands."
 tags:
@@ -18,7 +18,7 @@ US brands that switch packaging supply from domestic or Chinese sources to India
 
 This guide walks through every step of importing corrugated boxes from India to the US, from placing your first inquiry to receiving boxes at your warehouse or Amazon FBA facility.
 
-![Aerial view of a busy US port with shipping containers being unloaded from cargo ships, representing the import process for corrugated boxes from India](https://images.pexels.com/photos/1427107/pexels-photo-1427107.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Container terminal seen from above](https://images.pexels.com/photos/1427107/pexels-photo-1427107.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 ---
 
@@ -82,16 +82,16 @@ Corner crush resistance: Apply thumb pressure to the bottom corner of the assemb
 
 ---
 
-![Stack of brown corrugated RSC boxes in a fulfilment warehouse, representing the standard corrugated box format used for Amazon FBA and US import shipments from India](https://images.pexels.com/photos/5025503/pexels-photo-5025503.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Stacked brown corrugated boxes](https://images.pexels.com/photos/5025503/pexels-photo-5025503.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 ## Step 4 - Production Lead Times From India
 
-Production lead time from an Indian corrugated manufacturer after artwork approval and order confirmation is typically **18-28 working days** for a standard RSC order. Factors that extend this:
+At Whizzpack, production takes **15 to 20 working days** after artwork approval and order confirmation. Ask any supplier whether these steps are included in the time they quote:
 
-- First-ever run with a new die (die tooling takes 3-5 working days)
-- Custom print in four colours (platemaking takes 5-7 working days)
-- FSC-certified board specification (requires certified board to be sourced - add 3-5 days)
-- Large orders requiring multiple press runs (add 5-10 days depending on volume)
+- Making a new cutting die for a first order
+- Making print plates, which takes longer for four colours than for one
+- Booking FSC-certified board, if you need it
+- Splitting a very large order into several runs
 
 **Production schedule planning:** For a first order, build in 10-15% extra time beyond the manufacturer's stated lead time. Indian public holidays (Diwali, Republic Day, Independence Day, Holi) can pause production for 1-5 working days depending on when your order falls.
 
@@ -110,12 +110,12 @@ We do not give a fixed number of days for the voyage. Carriers change routes and
 
 | Stage | Time |
 |---|---|
-| Production (standard RSC, first print run) | 20-28 days |
+| Production | 15 to 20 working days |
 | Container stuffing and inland freight to port | 3-5 days |
 | Sea freight | Current estimate from your supplier or forwarder |
 | Customs clearance and delivery | Ask your customs broker for your port |
 
-For repeat orders with an established specification, production compresses to 15-20 days.
+Repeat orders skip the sample and artwork stages, so you only need to plan for production, the voyage and clearance.
 
 **Practical implication:** reorder while you still hold enough boxes to cover production, the voyage, clearance and a delay. Work out that number from your own weekly usage, and review it whenever sailing times change.
 
@@ -197,7 +197,7 @@ Your first order from a new supplier will require more communication and longer 
 
 Importers who struggle with Indian suppliers typically skipped this documentation step early on. The solution is clarity at the start, not switching suppliers.
 
-If your requirements include cotton bags alongside corrugated boxes, see our guide on [sourcing Cotton Bags for Seeds from India](/blogs/sourcing-cotton-seed-bags-from-india) for the same practical approach applied to fabric packaging.
+If your requirements include cotton bags alongside corrugated boxes, see our guide on [sourcing cotton bags for seeds from India](/blogs/sourcing-cotton-seed-bags-from-india) for the same practical approach applied to fabric packaging.
 
 ## Trade Glossary: Corrugated Box Terms for Importers
 
@@ -240,7 +240,7 @@ Minimum order at Whizzpack is 5,000 units per SKU. This applies to custom dimens
 
 **How long does shipping take from India to the US?**
 
-Production takes 20-28 working days after order confirmation. Sea freight from Mundra (Gujarat) is added to that. The time depends on your port, the route and world shipping conditions, so we share the latest estimate with each quote.
+Production takes 15 to 20 working days after order confirmation and artwork approval. Sea freight from Mundra (Gujarat) is added to that. The time depends on your port, the route and world shipping conditions, so we share the latest estimate with each quote.
 
 **Are there import duties on corrugated boxes from India?**
 

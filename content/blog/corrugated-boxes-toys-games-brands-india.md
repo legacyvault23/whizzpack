@@ -11,7 +11,7 @@ tags:
   - UK import
   - USA import
 date: "2026-10-26"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
 authorBio: "Jash leads export sales at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for UK and US food and retail brands."
 ogImage: "https://images.pexels.com/photos/29790215/pexels-photo-29790215.jpeg?auto=compress&cs=tinysrgb&w=1200"
@@ -67,7 +67,7 @@ Toy retail packaging is one of the most print-intensive categories in corrugated
 
 **Flexographic printing** is the standard for toy corrugated. Modern flexo in 4-6 colours delivers vibrant results on E flute board. Plate costs are a one-time investment per design; subsequent runs have no plate cost. For brands with multiple SKUs that share a structural format but differ in design (different characters, game editions, product variants), flexo is the most cost-effective approach once past the initial setup.
 
-**Digital printing** is used for smaller runs, product launches, and SKUs with frequent design updates. No plate cost, full colour, minimum runs of 1,000-2,000 units in most plants. The per-unit cost is higher than flexo at volume, but the absence of plate investment makes it economic for new brands or seasonal designs.
+**Digital printing** is used for samples, product launches, and SKUs with frequent design updates. There is no plate cost and it prints in full colour. The cost per box is higher than flexo on long runs, so compare both prices for your quantity.
 
 **Spot colours** matter in toy packaging more than in most categories. Brand colours for major toy IP (licensed character products, franchise games) are often specified as Pantone references and must match across production runs and between carton and inner packaging. Confirm with your manufacturer that they can hold tight colour tolerances on spot colours across runs.
 
@@ -133,7 +133,7 @@ India is a cost-competitive source for corrugated toy packaging for brands with 
 
 **Cost:** Indian corrugated box costs are substantially lower than UK or European production at equivalent quality. The saving is most pronounced for high-print boxes where plate amortisation and board costs combine to make UK production expensive at lower volumes.
 
-**Lead time:** Production lead time from Whizzpack is typically 18-28 days. Goods then ship by sea via Mundra or JNPT. Sailing times shift with routes and world events, so build a buffer into your calendar, particularly for seasonal toy launches.
+**Lead time:** Production lead time from Whizzpack is 15 to 20 working days. Goods then ship by sea via Mundra or JNPT. Sailing times shift with routes and world events, so build a buffer into your calendar, particularly for seasonal toy launches.
 
 **Tariffs:** For UK buyers, corrugated boxes under commodity code 4819.10 are zero-rated under the UK Global Tariff. For US buyers, corrugated boxes from India (HTS 4819.10) currently carry a 10% Section 301 duty, lower than the rate on Chinese-origin packaging. See our [HTS code and US import duty guide for corrugated boxes](/blogs/corrugated-box-import-duty-us-hts-code) for current rates.
 
@@ -176,7 +176,7 @@ Minimum order at Whizzpack is 5,000 units per SKU. This applies to custom dimens
 
 **How long does it take to receive corrugated toy packaging from India?**
 
-Production lead time is 18-28 days. Sea freight to the UK or US is added to that. We do not quote a fixed sailing time because it depends on world shipping conditions, but we share the latest estimate for your port with the quote.
+Production lead time is 15 to 20 working days. Sea freight to the UK or US is added to that. We do not quote a fixed sailing time because it depends on world shipping conditions, but we share the latest estimate for your port with the quote.
 
 **Can corrugated toy packaging include die-cut windows?**
 

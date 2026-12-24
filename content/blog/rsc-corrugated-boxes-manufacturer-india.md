@@ -1,15 +1,15 @@
 ---
 title: "RSC Boxes from India: Sizes, Specs and Buyer's Guide"
 date: "2026-10-02"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["RSC corrugated boxes India UK US", "regular slotted carton India import", "RSC boxes sourcing guide UK buyers", "corrugated boxes India export USA", "RSC boxes MOQ lead times India"]
 excerpt: "How to order RSC boxes from India: standard sizes, board grades, flutes, printing, MOQ and lead times, and how the cost compares with local supply."
-ogImage: "https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1200"
+ogImage: "https://www.whizzpack.in/share/corrugated-boxes.jpg"
 ---
 
-![Rows of flat-cut regular slotted cartons on a factory production line in India, ready for folding and export to US and UK buyers](https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Regular slotted corrugated box with a printed logo](/blog-images/rsc-box.webp)
 
 The RSC (Regular Slotted Carton) is the most widely used corrugated box format globally - the familiar box where all four top and bottom flaps meet at the centre when closed. If you are buying corrugated boxes in bulk from India for US or UK import, RSC is almost certainly the format you need. For specs, sizes and a quote from an RSC box manufacturer, see our [RSC boxes page](/corrugated-boxes/rsc-boxes). This guide covers RSC construction, how to specify one correctly for Indian manufacture, and what factory-direct supply looks like from Gujarat.
 
@@ -48,7 +48,7 @@ A complete RSC specification for an Indian manufacturer includes:
 
 ---
 
-![Overhead view of warehouse workers between shelves stacked with packaged goods, representing the factory-direct supply and stock management capacity of Indian RSC corrugated box manufacturers](https://images.pexels.com/photos/4481323/pexels-photo-4481323.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Warehouse workers walking between shelves of boxed goods](https://images.pexels.com/photos/4481323/pexels-photo-4481323.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 ## Standard RSC Sizes for Export from India
 
@@ -64,7 +64,7 @@ There is no universal standard for RSC dimensions - boxes are made to fit the pr
 | 600 x 500 x 500 mm | Agricultural products, food items |
 | 800 x 600 x 600 mm | Large or heavy industrial goods |
 
-For products that do not fit standard dimensions, Indian manufacturers produce custom sizes at no meaningful price premium at orders of 3,000 units or above. The tooling cost for a new RSC die is typically included in the per-unit price at those volumes.
+For products that do not fit standard dimensions, every order is made to your own dimensions from 5,000 units per size. At that quantity a custom size costs about the same as a common one.
 
 ---
 
@@ -87,11 +87,11 @@ Custom printed RSC boxes are the most common printed corrugated format ordered b
 **What to specify for printed RSC boxes:**
 
 - **Liner type:** White-top liner (white-coated kraft) gives the cleanest print surface for branded boxes. Brown kraft liner is standard for utilitarian export boxes with minimal printing (address, country of origin, fragile text).
-- **Print method:** Flexographic printing (up to 4 Pantone colours) is standard. For photo-quality or full-colour artwork, offset litho laminate is available - a sheet is printed offset and then laminated to the corrugated board. Litho laminate is more expensive and adds 5 to 7 working days to lead time.
+- **Print method:** Flexographic printing (up to 4 Pantone colours) is standard. For photo-quality or full-colour artwork, offset litho laminate is available - a sheet is printed offset and then laminated to the corrugated board. Litho laminate costs more because it adds a printing and gluing step.
 - **Print area:** Specify which panels require printing. Most branded RSC boxes print all four side panels plus the top flaps. Printing the bottom flaps is usually unnecessary.
 - **Pantone references:** Provide Pantone Coated (C) references for each colour. Water-based flexo inks are standard on corrugated.
 
-Custom printed RSC boxes from India for UK and US brands typically require a minimum of 5,000 units per print configuration. For smaller quantities (under 2,000 units) where custom printing is required, digital printing on E-flute board is an option worth discussing with the factory.
+The minimum for custom printed RSC boxes at Whizzpack is 5,000 units per size and design. If you have many small products, print one shared box with your logo and use labels for the product details.
 
 ---
 
@@ -110,17 +110,15 @@ For high-volume FBA replenishment (palletised inbound), a new customer should al
 
 ---
 
-![Close-up cross-section view of dark corrugated board layers showing the flute structure of RSC box material, representing the quality of board construction available from Indian corrugated box manufacturers](https://images.pexels.com/photos/1555199/pexels-photo-1555199.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Edges of stacked corrugated boards showing the flute layers](https://images.pexels.com/photos/1555199/pexels-photo-1555199.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 ## MOQ and Lead Times for RSC Boxes from India
 
-| Parameter | Typical Range |
+| Parameter | At Whizzpack |
 |-----------|--------------|
-| MOQ for standard RSC sizes | 3,000 to 5,000 units |
-| MOQ for custom sizes | 5,000 to 8,000 units |
-| MOQ for custom printed RSC | 5,000 units per print configuration |
-| Production lead time (unprinted) | 15 to 20 working days |
-| Production lead time (printed) | 20 to 28 working days |
+| MOQ, plain boxes | 5,000 units per size |
+| MOQ, printed boxes | 5,000 units per size and design |
+| Production time, plain or printed | 15 to 20 working days from approved sample |
 | Sea freight from Mundra | Current estimate given with the quote |
 | Sample lead time (air freight) | 8 to 12 working days |
 
@@ -131,7 +129,7 @@ For high-volume FBA replenishment (palletised inbound), a new customer should al
 Factory-direct RSC boxes from India typically land at 30 to 50% below equivalent domestic pricing in the US and UK, even after sea freight, import duty, and customs clearance costs are included. The gap is wider for larger formats and higher board grades, where raw material cost is a bigger component of the price.
 
 The key conditions for this saving to hold:
-- Order volume is at least 3,000 to 5,000 units per specification (smaller volumes may not justify the freight cost per unit)
+- Order volume is at least 5,000 units per size (smaller volumes may not justify the freight cost per unit)
 - You have sufficient lead time (a first order includes sampling, production and sea freight)
 - Your specification is fixed for the production run (mid-run changes are expensive)
 

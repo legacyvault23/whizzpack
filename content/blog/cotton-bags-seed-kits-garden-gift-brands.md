@@ -1,11 +1,11 @@
 ---
 title: "Cotton Bags for Seed Kits and Garden Gift Brands"
 date: "2026-12-02"
-updated: "2026-12-23"
+updated: "2026-12-24"
 excerpt: "Cotton bags for seed kits and garden gifts: bag types, sizes, fabric weight, printing, certificates and how to order in time for peak gift season."
 tags: ["cotton bags seed kits", "garden gift brand packaging India", "cotton bags grow your own kits", "branded cotton bags UK USA", "seed kit packaging supplier India", "OEKO-TEX cotton bags gift brands"]
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 ogImage: "https://images.pexels.com/photos/3850478/pexels-photo-3850478.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 
@@ -75,7 +75,7 @@ Gift-grade cotton bags for seed kits are almost always specified in the 80 to 15
 
 Print quality is where many Indian suppliers fall short of gift-brand requirements, and where sample evaluation before committing to a production run is non-negotiable.
 
-**Screen printing** is standard for 1 to 4 colour designs on cotton. For logos, plant illustrations, and text-heavy designs, screen printing gives clean, durable results. Each colour is a separate screen and a separate cost, so simpler designs (1 or 2 colours) are significantly more cost-efficient at smaller quantities. Minimum quantity for screen printing is typically 500 bags per design per colour combination.
+**Screen printing** is standard for 1 to 4 colour designs on cotton. For logos, plant illustrations, and text-heavy designs, screen printing gives clean, durable results. Each colour is a separate screen and a separate cost, so simpler designs (1 or 2 colours) cost less. The minimum for printed bags at Whizzpack is 5,000 per size and design.
 
 **Water-based inks** are the correct specification for bags that will contact seeds or food crops. Oil-based inks are still used by some lower-tier suppliers. Always specify water-based inks explicitly and confirm this in writing with your supplier.
 
@@ -123,9 +123,9 @@ When specifying sizes, state internal dimensions (the usable space inside the ba
 
 ## Minimum Order Quantities and Economics
 
-The MOQ for custom-printed cotton drawstring bags from India typically starts at 500 units per design and colour combination. At 500 units, the cost per bag is higher than at 5,000 units, but the initial outlay is proportionate to what most gift brands need for a first production run.
+The minimum order at Whizzpack is 5,000 bags per size and design. The setup work for a print run, such as making the screens and matching the ink, is the same for a small run as for a large one, so this is the point where the price per bag starts to make sense.
 
-For brands building a range of 6 to 12 bag designs (an advent calendar set, for example), the minimum across the full range becomes 3,000 to 6,000 bags. At this volume, the economics of India sourcing are significantly better than ordering from a domestic printer or European supplier, particularly when print quality and fabric certification are taken into account.
+If you sell a range of kits, you do not need a separate printed bag for each one. Print one bag with your brand on it, then use a swing tag, sticker or belly band for the variety name. A brand with ten kits can cover all of them with a single order. The same idea works for a seed advent calendar: one bag design with 24 numbered tags.
 
 **Pricing variables** for custom printed bags from India:
 
@@ -136,7 +136,7 @@ For brands building a range of 6 to 12 bag designs (an advent calendar set, for 
 - Certification requirement (OEKO-TEX adds a premium vs non-certified)
 - Order quantity (the main lever -- doubling quantity typically reduces unit cost by 15 to 25%)
 
-Request a formal quotation with unit price breakdowns at multiple quantity levels. Indian exporters typically provide pricing at 500, 1,000, 5,000, and 10,000 units. Seeing the price curve helps brands decide whether to order a larger initial quantity or test the market with a smaller run.
+Request a formal quotation with unit price breakdowns at multiple quantity levels. Ask for prices at 5,000, 10,000 and 20,000 units, so you can see how much a larger first order would save.
 
 ---
 
@@ -147,11 +147,10 @@ Gift brand buyers face a tighter sourcing calendar than agricultural buyers. Chr
 | Stage | Duration |
 |-------|----------|
 | Quotation and artwork approval | 1 to 2 weeks |
-| Blank sample production | 5 to 7 working days |
-| Printed sample production | 7 to 10 working days |
+| Sample production, plain or printed | Date confirmed with your quote |
 | Courier shipping of samples to US or UK | 4 to 6 days |
 | Sample review and approval | 1 to 5 days |
-| Production of approved order | 15 to 25 working days |
+| Production of approved order | 18 to 24 working days |
 | Sea freight to US or UK | Varies with route and season |
 | Customs clearance and delivery | Depends on port and distance |
 

@@ -1,6 +1,7 @@
 ---
 title: "ECT Rating vs Mullen Burst Test: Box Strength Explained"
 date: "2026-10-31"
+updated: "2026-12-24"
 excerpt: "What ECT and Mullen burst ratings measure, why the US moved to ECT, how UK buyers specify strength, and which one to put on your box order."
 tags: ["corrugated boxes", "ECT rating", "burst strength", "box specification", "UK import", "US import", "corrugated packaging"]
 coverImage: "/cover-corrugated-box-ect-rating-vs-burst-strength.jpg"
@@ -31,7 +32,7 @@ The Edge Crush Test (ECT) measures the stacking strength of corrugated board. A 
 
 A box rated **32 ECT** can withstand 32 pounds of force per lineal inch along its top edge before it collapses.
 
-![Close-up view of stacked corrugated board edges showing the layered structure that gives boxes their edge compression strength](https://images.pexels.com/photos/17260158/pexels-photo-17260158.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Edges of stacked corrugated boards, the part tested in an edge crush test](https://images.pexels.com/photos/28316095/pexels-photo-28316095.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 ECT was developed to better reflect real-world shipping conditions. In modern supply chains, boxes spend most of their life stacked: in trucks, in shipping containers, on warehouse racking, and in fulfilment centre shelving. The relevant failure mode is not puncture resistance - it is the bottom box in a pallet stack being crushed by the weight above it. ECT directly measures this failure mode.
 
@@ -119,7 +120,7 @@ Water-based printing inks and soy-based coatings are standard at quality Indian 
 
 ## Minimum Order and Lead Times
 
-Whizzpack supplies corrugated boxes to UK and US buyers from a minimum order quantity of 5,000 units. Custom-printed options, FSC-certified board, and ECT and burst strength test reports are all available. Standard production lead time from confirmed specification to ready-for-shipment is 18-22 working days.
+Whizzpack supplies corrugated boxes to UK and US buyers from a minimum order quantity of 5,000 units. Custom-printed options, FSC-certified board, and ECT and burst strength test reports are all available. Standard production lead time from confirmed specification to ready-for-shipment is 15 to 20 working days.
 
 [Contact Whizzpack](/about) with your product weight, box dimensions, and destination market to receive a board grade recommendation and sample before committing to a full order.
 
@@ -129,6 +130,6 @@ Whizzpack supplies corrugated boxes to UK and US buyers from a minimum order qua
 
 - **Mullen Burst** measures puncture resistance in psi or kPa. It was the dominant standard until the 1990s and remains in use in some UK industrial and older supply chain specifications.
 - **ECT** measures stacking strength in lb/in or kN/m. It is the primary standard for US retail, Amazon FBA, and most modern UK and EU corrugated packaging specifications.
-- **Indian manufacturers** can supply to either standard. Always request a test certificate specifying the exact test method (TAPPI T 811 for ECT, TAPPI T 810 for Mullen Burst) rather than accepting a declared rating alone.
+- **Indian manufacturers** can supply to either standard. Always request a test certificate specifying the exact test method (TAPPI T 811 for ECT, TAPPI T 810 for Mullen Burst) rather than accepting a declared rating alone. Our [guide to box quality and certificates](/blogs/corrugated-boxes-quality-certification-india) shows which papers to ask for.
 - For US buyers: **32 ECT minimum** for standard boxes. For UK buyers: specify ECT in kN/m or board composition with a BCT minimum in kN.
 - Recycled content and FSC-certified board grades are available at the same ECT ratings as virgin kraft - sustainable packaging does not require a trade-off on structural performance.

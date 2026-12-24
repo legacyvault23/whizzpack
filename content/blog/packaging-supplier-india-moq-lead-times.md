@@ -1,15 +1,15 @@
 ---
 title: "Packaging Supplier in India: MOQ, Lead Times and Payment"
 date: "2026-10-02"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["packaging supplier India", "India packaging MOQ", "packaging from India USA UK", "factory direct packaging India", "India packaging lead times"]
 excerpt: "What to check before you order from a packaging supplier in India: MOQ, production time, payment terms, factory or broker, and common mistakes."
-ogImage: "https://images.pexels.com/photos/1797428/pexels-photo-1797428.jpeg?auto=compress&cs=tinysrgb&w=1200"
+ogImage: "https://images.pexels.com/photos/10834810/pexels-photo-10834810.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 
-![Wide-angle view of a modern Indian packaging manufacturing facility showing production lines and stacked finished goods ready for export](https://images.pexels.com/photos/1797428/pexels-photo-1797428.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Corrugated boxes stacked high in a warehouse](https://images.pexels.com/photos/10834810/pexels-photo-10834810.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 US and UK buyers exploring India as a packaging source have the same set of practical questions: what is the minimum I need to order, how long does it take, what do I pay upfront, and how do I find a factory directly rather than going through a broker? This guide answers all of them in plain terms.
 
@@ -17,20 +17,20 @@ US and UK buyers exploring India as a packaging source have the same set of prac
 
 ## Minimum Order Quantities (MOQ) for Packaging from India
 
-MOQ varies by product type and factory. The figures below are typical for established manufacturers exporting to the US and UK:
+MOQ varies by factory. These are the minimums at Whizzpack:
 
-| Product Type | Typical MOQ | Notes |
+| Product Type | MOQ | Notes |
 |-------------|-------------|-------|
-| Corrugated boxes (RSC, standard sizes) | 3,000 to 5,000 units | Per size and specification |
-| Corrugated boxes (custom die-cut) | 5,000 to 10,000 units | Higher due to tooling cost |
+| Corrugated boxes (RSC) | 5,000 units | Per size and specification |
+| Corrugated boxes (custom die-cut) | 5,000 units | Per size and die |
 | Custom printed corrugated boxes | 5,000 units | Per colour configuration |
-| Double wall corrugated boxes | 3,000 to 5,000 units | Per size |
+| Double wall corrugated boxes | 5,000 units | Per size |
 | Cotton bags for seeds (plain) | 5,000 units | Per size |
 | Cotton bags for seeds (custom printed) | 5,000 units per design | Per screen print design |
 | Muslin bags (plain, unprinted) | 5,000 units | Per size |
-| Mailer boxes (e-commerce) | 3,000 to 5,000 units | Per size and print configuration |
+| Mailer boxes (e-commerce) | 5,000 units | Per size and print design |
 
-**Why MOQs exist:** Indian manufacturers run production on batch equipment. The minimum order represents the smallest batch that covers the setup cost - die configuration, ink mixing, board run - while producing usable economics for both sides. Smaller quantities can sometimes be accommodated by paying a setup surcharge, but this rarely produces cost-effective per-unit pricing at less than 1,000 units.
+**Why MOQs exist:** Indian manufacturers run production on batch equipment. The minimum order represents the smallest batch that covers the setup cost - die configuration, ink mixing, board run - while producing usable economics for both sides. A smaller run carries the same setup cost, so the price per unit rises quickly.
 
 **Combining products to reach MOQ:** If you want both corrugated boxes and cotton bags from the same factory, each product type meets its own MOQ independently. A factory that produces both (Whizzpack is one example) can consolidate them into a single shipment, reducing freight cost per product.
 
@@ -38,15 +38,13 @@ MOQ varies by product type and factory. The figures below are typical for establ
 
 ## Lead Times: Production and Sea Freight
 
-**Production lead time** (from confirmed purchase order to port loading):
+**Production lead time** at Whizzpack, from approved sample:
 
 | Product | Production Lead Time |
 |---------|---------------------|
-| Standard corrugated boxes (unprinted) | 15 to 20 working days |
-| Custom printed corrugated boxes | 20 to 28 working days |
-| Double wall / heavy duty corrugated | 20 to 30 working days |
-| Plain cotton bags for seeds | 15 to 25 working days |
-| Custom printed cotton bags | 25 to 35 working days |
+| Corrugated boxes, plain or printed | 15 to 20 working days |
+| Double wall and heavy duty boxes | 15 to 20 working days |
+| Cotton bags, plain or printed | 18 to 24 working days |
 
 These timelines start from purchase order confirmation and sample approval. A first order that requires a new sample takes an additional 2 to 4 weeks before production begins.
 
@@ -78,7 +76,7 @@ The second and third payments are good points to check the goods. If you want an
 
 ---
 
-![Natural cotton drawstring bag representing one of the packaging products available factory-direct from Indian packaging suppliers alongside corrugated boxes and mailer boxes](https://images.pexels.com/photos/3850532/pexels-photo-3850532.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Two small cotton drawstring bags, one natural and one blue](https://images.pexels.com/photos/3850532/pexels-photo-3850532.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 ## Factory-Direct vs Broker: What Is the Difference?
 
@@ -120,7 +118,7 @@ Beyond MOQ and lead time, evaluate potential Indian suppliers on:
 
 ---
 
-![Cotton bags for seeds and corrugated boxes stacked together in an Indian export factory warehouse, representing the multi-product packaging capability available from a single Indian supplier](https://images.pexels.com/photos/2226458/pexels-photo-2226458.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Container ship at a terminal, seen from above](https://images.pexels.com/photos/2226458/pexels-photo-2226458.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 Whizzpack manufactures corrugated boxes and cotton bags for seeds at our factory in Rajkot, Gujarat. We supply US and UK importers factory-direct with a minimum order of 5,000 units for corrugated boxes and cotton bags. Full quality documentation (ECT, burst strength, GSM certificates) is provided with every shipment.
 

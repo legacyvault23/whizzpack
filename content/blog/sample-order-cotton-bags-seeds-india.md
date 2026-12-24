@@ -1,11 +1,11 @@
 ﻿---
 title: "How to Order Cotton Seed Bag Samples from India"
 date: "2026-08-30"
-updated: "2026-12-23"
+updated: "2026-12-24"
 excerpt: "How to order cotton seed bag samples: what to write in the brief, how long they take, what to check on arrival and how to give clear feedback."
 tags: ["sample order cotton bags seeds India", "cotton bag samples UK USA", "pre-production sample seed bags", "how to order seed bag samples India", "cotton bag supplier sample process"]
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 ogImage: "https://images.pexels.com/photos/31112229/pexels-photo-31112229.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 
@@ -28,7 +28,7 @@ The pre-production sample answers questions that cannot be answered any other wa
 
 Each of these is a specification that looks correct on paper but may require physical verification. The sample stage is where you discover the gaps between the spec and the reality of production.
 
-![Workers in a textile factory in India inspecting and checking rolled fabric products before packing for export](https://images.pexels.com/photos/31112229/pexels-photo-31112229.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Textile workers checking rolled fabric products before packing](https://images.pexels.com/photos/31112229/pexels-photo-31112229.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *Quality inspection at the factory level is the supplier's responsibility. Pre-shipment inspection by a third-party agency is the buyer's responsibility. Pre-production sampling sits between the two: it is a collaborative process that gives the buyer direct visibility into what the production run will deliver.*
 
 ---
@@ -128,7 +128,7 @@ Plan your sample timeline backwards from your required production delivery date.
 - Hold its shape without bulging at the seams
 - Be comfortable to carry if it will be handled by customers
 
-![A factory worker in protective clothing checking and organising textile packages before export from an Indian manufacturing facility](https://images.pexels.com/photos/32399796/pexels-photo-32399796.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Textile worker sorting packed fabric products](https://images.pexels.com/photos/32399796/pexels-photo-32399796.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *Factory-level quality checking covers production consistency and finish. Your own physical inspection on sample arrival is a different kind of check: it confirms the specification was correctly understood and that the bag works as intended for your specific seed product.*
 
 ---
@@ -181,4 +181,4 @@ For the technical specification decisions you need to make before your sample br
 
 ---
 
-Whizzpack produces pre-production samples for all custom Cotton Bag for Seeds orders. Our standard sample lead time is 10 to 15 working days for printed bags, with DHL courier dispatch. To start your sample process, contact us at [contact@whizzpack.in](mailto:contact@whizzpack.in) or visit our [cotton bags for seeds page](/cotton-seed-bags) to send an inquiry.
+Whizzpack produces pre-production samples for all custom cotton seed bag orders. We confirm the sample date as soon as we have your size, fabric and artwork, and we send samples by courier. To start your sample process, contact us at [contact@whizzpack.in](mailto:contact@whizzpack.in) or visit our [cotton bags for seeds page](/cotton-seed-bags) to send an inquiry.

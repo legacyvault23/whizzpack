@@ -2,69 +2,108 @@
 import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
+import { ProductGuideStyles, GuideTable, SampleAndOrder, RelatedReading } from '../../components/ProductGuide';
 
 const PAGES = {
   'rsc-boxes': {
     title: 'RSC Box Manufacturer India, Cartons for USA & UK | Whizzpack',
     description: 'RSC box manufacturer in Rajkot, India. Regular slotted cartons (FEFCO 0201) in single and double wall, 23 to 48 ECT, custom sizes. MOQ 5,000 per size.',
     h1: 'RSC Box Manufacturer: Regular Slotted Corrugated Boxes (RSC)',
-    subtitle: 'The most versatile corrugated box style for export shipping - manufactured factory-direct from Rajkot, India',
+    subtitle: 'The standard shipping carton, made to your exact size in Rajkot, India, and shipped flat to your port',
     tag: 'RSC Boxes',
-    ogImage: 'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1200&auto=format&fit=crop&q=80',
+    overviewTitle: 'What an RSC box is, and when to choose it',
+    image: '/corrugated-boxes/rsc-box.webp',
+    imageAlt: 'Closed kraft RSC corrugated box with a two colour Whizzpack logo printed on the long side',
     intro: [
-      'The Regular Slotted Container (RSC) is the world\'s most widely used corrugated box style, and for good reason. With four flaps meeting at the center to form the top and bottom, RSC boxes deliver consistent performance, flat-pack efficiently for ocean freight, and are accepted by virtually every carrier worldwide.',
-      'At Whizzpack, we manufacture RSC boxes in all standard flute types - A, B, C, E, and BC double wall - using virgin kraft fibre and recycled content blends. Every batch ships with full specification sheets and GSM reports, giving importers in the USA and UK the documentation they need for customs and quality control.',
+      'A Regular Slotted Container (RSC, FEFCO 0201) is the plain shipping carton most warehouses already use. It has four flaps at the top and four at the bottom, and the two long flaps meet in the middle so one strip of tape closes it. There is very little paper waste, so it is normally the lowest cost box style for a given size and strength.',
+      'Choose an RSC box when the box is there to protect and move your product. If the box is also the gift or the unboxing moment, look at a mailer or a printed die-cut box instead. We make RSC boxes in A, B, C and E flute and in BC double wall, to your inside dimensions.',
     ],
     specs: [
-      { label: 'Box Style', value: 'FEFCO 0201 / RSC' },
-      { label: 'Flute Types', value: 'A, B, C, E, BC (double wall)' },
+      { label: 'Box Style', value: 'FEFCO 0201 (RSC)' },
+      { label: 'Flute Types', value: 'A, B, C, E and BC (double wall)' },
       { label: 'Wall Construction', value: 'Single wall (3-ply) and double wall (5-ply)' },
-      { label: 'Bursting Strength', value: '150 - 400 GSM' },
+      { label: 'Burst Factor', value: '14 BF to 30 BF, depending on ply and liner' },
       { label: 'ECT Rating', value: '23 ECT to 48 ECT' },
-      { label: 'Liner Options', value: 'Kraft, test liner, white top' },
-      { label: 'Size Range', value: 'Custom: up to 1200mm x 800mm x 800mm' },
+      { label: 'Liner Weight', value: '150 to 400 GSM' },
+      { label: 'Liner Options', value: 'Brown kraft, test liner or white top' },
+      { label: 'Size Range', value: 'Custom, up to 1200 x 800 x 800 mm' },
       { label: 'MOQ', value: '5,000 units per size' },
-      { label: 'Lead Time', value: '18-25 working days from approved sample' },
-      { label: 'Certifications', value: 'FSC available on request, test reports with every order' },
+      { label: 'Production Time', value: '15 to 20 working days from approved sample' },
+      { label: 'Papers', value: 'Test reports with every order, FSC board on request' },
     ],
+    guide: {
+      tag: 'Choose the Board',
+      title: 'Which board does your product need?',
+      text: 'Start from the packed weight of one box, then think about how high the boxes will be stacked. Use this as a first guess. We confirm the board after you share the weight, size and stacking height.',
+      head: ['Packed weight', 'Board to start with', 'Good for'],
+      rows: [
+        ['Up to 5 kg', 'B flute, 3-ply', 'Small goods, cans, boxes that need a cleaner print'],
+        ['5 to 15 kg', 'C flute, 3-ply, 32 ECT', 'Most export cartons, clothing, homeware, dry food'],
+        ['15 to 20 kg', 'C flute with heavier liners, 44 ECT', 'Books, bottles, dense goods on a single pallet'],
+        ['Above 20 kg', 'BC double wall, 5-ply', 'Machine parts, tall pallet stacks, long sea routes'],
+      ],
+      note: 'Boxes lose part of their strength in damp containers. If your goods sit at sea for weeks or in a humid warehouse, go one step stronger than the table suggests.',
+    },
     benefits: [
-      { title: 'Flat-Pack Freight Savings', body: 'RSC boxes ship flat, reducing ocean freight volume by up to 80% compared to pre-assembled boxes - a critical cost advantage for USA and UK importers on 20ft and 40ft container orders.' },
-      { title: 'Eco-Friendly Materials', body: 'We use FSC-traceable virgin kraft and recycled kraft liners. Our fluting medium is sourced from certified mills. Biodegradable, recyclable, and OEKO-TEX safe - RSC boxes from Whizzpack meet UK and EU packaging waste regulations.' },
-      { title: 'Consistent Kraft GSM', body: 'Each production run is tested for bursting strength and ECT before shipment. GSM reports, test certificates, and photos ship with every order - giving importers the paperwork needed for carrier compliance.' },
-      { title: 'Custom Die-Cut Sizes', body: 'Our in-house die-cutting allows non-standard inner dimensions to within 1mm tolerance. Ideal for buyers sourcing boxes for specific product SKUs, subscription boxes, or custom insert trays.' },
+      { title: 'Ships flat, so freight costs less', body: 'RSC boxes travel folded flat and are opened at your warehouse. Flat boxes take up to 80% less container space than boxes that are already set up.' },
+      { title: 'Made to your inside size', body: 'Give us the length, width and height inside the box. We work out the cutting size, so the product fits without extra filling material or a tight lid.' },
+      { title: 'Tested before it leaves', body: 'We check bursting strength and ECT on each production run and send the test report with the order, so your team can compare it with the sample you approved.' },
+      { title: 'Easy to recycle', body: 'The box is paper with water-based ink, so it goes in the normal cardboard bin. Recycled liners and FSC board are available if your retailer asks for them.' },
     ],
+    benefitsTitle: 'Why importers use RSC boxes',
+    applicationsTitle: 'What buyers pack in RSC boxes',
+    applicationsText: 'The same box style works for many products. What changes is the board grade, the size and any inserts.',
     applications: [
-      'General export shipping and fulfilment',
-      'Consumer electronics packaging',
-      'Pharmaceutical and nutraceutical export',
-      'Apparel and fashion export from India',
-      'Food-grade corrugated (dry goods, spices)',
-      'E-commerce subscription boxes',
+      'Export cartons and warehouse stock',
+      'Consumer electronics with inserts',
+      'Supplements and pharmacy goods',
+      'Clothing and home textiles',
+      'Packed dry food and spices',
+      'E-commerce and Amazon shipments',
     ],
+    sampleTitle: 'What to check on your sample box',
+    sampleChecks: [
+      { title: 'Fit.', body: 'Pack your real product with its inserts. It should not rattle, and the flaps should close flat without force.' },
+      { title: 'Flaps.', body: 'The two outer flaps should meet in the middle with no gap and no overlap.' },
+      { title: 'Folds.', body: 'Open and fold the box a few times. The outer paper should not crack along the fold lines.' },
+      { title: 'Stacking.', body: 'Put weight on a packed box for a day, close to what the bottom box on a pallet will carry, and look for bulging sides.' },
+      { title: 'Tape.', body: 'Close it with the tape your warehouse uses and check that it holds on the paper surface.' },
+    ],
+    quoteNeeds: 'Send the inside size (L x W x H), packed weight, how high you stack, any print, quantity and destination port.',
+    readingTitle: 'More help with RSC boxes',
+    reading: [
+      { href: '/blogs/rsc-corrugated-boxes-manufacturer-india', label: 'Buying RSC boxes from India: sizes, print and terms' },
+      { href: '/blogs/b-flute-vs-c-flute-vs-e-flute-corrugated-boxes', label: 'B, C or E flute: which one to order' },
+      { href: '/blogs/corrugated-box-sizes-grades-buyers-guide', label: 'Box sizes and board grades explained' },
+      { href: '/blogs/corrugated-boxes-quality-certification-india', label: 'How to check box quality before you pay' },
+      { href: '/corrugated-boxes/double-wall', label: 'Need more strength? See double wall boxes' },
+      { href: '/pizza-boxes', label: 'Food delivery? See pizza boxes' },
+    ],
+    ctaTitle: 'Ready to order RSC boxes?',
     faqs: [
       {
         q: 'What is the difference between B flute and C flute RSC boxes?',
-        a: 'B flute (3.5mm thick) is stiffer and better for stacking, making it ideal for canned goods and retail shelf display. C flute (4mm) offers better cushioning and is the most common choice for general export shipping. Both are available in RSC style from Whizzpack.',
+        a: 'C flute is about 4mm thick. It stacks better and cushions more, so it is the usual choice for export cartons. B flute is about 3mm thick. It resists crushing and punctures well and gives a smoother print, which suits cans and retail display boxes. We make RSC boxes in both.',
       },
       {
         q: 'What is the minimum order quantity for RSC corrugated boxes?',
-        a: 'Our standard MOQ is 5,000 units per size. For mixed-size orders sharing the same flute type and kraft specification, we can discuss combining quantities across SKUs.',
+        a: 'The minimum is 5,000 units per size. If you need several sizes, send us the full list with quantities and we will quote them together so they can travel in one container.',
       },
       {
-        q: 'Can you manufacture RSC boxes to exact inner dimensions I specify?',
-        a: 'Yes. We manufacture to your exact inner dimensions (L x W x H). Our design team will calculate the correct blank size and test carton compression before finalising production.',
+        q: 'Can you make RSC boxes to the exact inside dimensions I need?',
+        a: 'Yes. Every order is made to your inside length, width and height. Corrugated board is thick and folds with small variations, so the usual tolerance is about 3mm either way. Tell us if your product needs a closer fit and we will confirm it on the sample.',
       },
       {
         q: 'Do your RSC boxes meet ISTA or ASTM packaging standards?',
-        a: 'Our boxes are produced to ECT and bursting strength standards consistent with ISTA 2A and ASTM D4169 requirements. Specific test reports can be arranged for orders requiring formal certification.',
+        a: 'ISTA and ASTM D4169 tests are done on the packed box with your product inside, not on an empty box. We make the board to the ECT and burst strength you ask for, and we can arrange a third-party lab test of the packed sample if your retailer or Amazon needs a report.',
       },
       {
-        q: 'What documentation do you provide with each shipment?',
-        a: 'Every order includes a packing list, commercial invoice, GSM test report, and production photos. Certificate of Origin, phytosanitary certificate, and GST invoices are provided for all export consignments.',
+        q: 'What documents come with each shipment?',
+        a: 'You receive the commercial invoice, packing list, bill of lading, certificate of origin and the board test report. If your buyer or customs broker needs another document, tell us before production starts.',
       },
       {
-        q: 'How long does it take to ship RSC boxes from India to the USA or UK?',
-        a: 'Production takes 18-25 working days from approved sample. Sailing time depends on the port, the route and world shipping conditions, so we share the latest estimate with your quote.',
+        q: 'How long does an RSC box order take?',
+        a: 'Production takes 15 to 20 working days from the approved sample. Sailing time depends on the port, the route and world shipping conditions, so we share the latest estimate with your quote.',
       },
     ],
   },
@@ -73,59 +112,102 @@ const PAGES = {
     title: 'Double Wall Corrugated Boxes from India, 5-Ply | Whizzpack',
     description: 'Factory-direct double wall corrugated boxes from Rajkot, India. BC and EB flute, 5-ply, ECT 44-51, for heavy export goods. MOQ 5,000.',
     h1: 'Double Wall Corrugated Boxes',
-    subtitle: 'Heavy-duty 5-ply construction for industrial export and fragile goods - factory-direct from India',
+    subtitle: 'Strong 5-ply boxes for heavy, fragile or tall-stacked goods, made to your size in Rajkot, India',
     tag: 'Double Wall',
-    ogImage: 'https://images.unsplash.com/photo-1553413077-190dd305871c?w=1200&auto=format&fit=crop&q=80',
+    overviewTitle: 'When you need double wall',
+    image: '/corrugated-boxes/double-wall-box.webp',
+    imageAlt: 'Double wall corrugated box with the two layers of fluting visible at the corner',
     intro: [
-      'Double wall corrugated boxes use two layers of fluted medium bonded between three liner boards, creating a 5-ply construction that delivers significantly greater compression strength than single wall boxes of the same size. This makes them the preferred choice for heavy industrial goods, fragile items, and products that must survive long ocean freight journeys to the USA, UK, and European markets.',
-      'Whizzpack manufactures double wall boxes in BC flute (the most common heavy-duty combination), EB flute for extreme compression strength, and custom profiles on request. All boxes are produced using high GSM kraft liners and tested for ECT (Edge Crush Test) and BCT (Box Compression Test) before dispatch.',
+      'A double wall box has two layers of fluting between three flat liners, which makes it 5-ply. It holds more weight and keeps its shape longer under a stack than a single wall box of the same size. That matters most for the bottom boxes in a container, which carry the load for the whole voyage.',
+      'Move to double wall when one packed box weighs more than about 20 kg, when pallets are stacked two or three high, or when a broken item costs far more than the box. For lighter goods, single wall is cheaper, takes less space and is usually enough.',
     ],
     specs: [
-      { label: 'Box Style', value: 'FEFCO 0201 (RSC), die-cut, or custom style' },
-      { label: 'Flute Combination', value: 'BC flute (standard), EB flute (heavy duty)' },
-      { label: 'Wall Construction', value: '5-ply (3 liners + 2 fluting mediums)' },
-      { label: 'Total Wall Thickness', value: '7mm (BC) to 8mm (EB)' },
+      { label: 'Box Style', value: 'FEFCO 0201 (RSC), die-cut or custom style' },
+      { label: 'Flute Combination', value: 'BC flute (standard) or EB flute (thinner, better print)' },
+      { label: 'Wall Construction', value: '5-ply: 3 liners and 2 fluting layers' },
+      { label: 'Wall Thickness', value: 'BC about 6 to 7 mm, EB about 4 mm' },
       { label: 'ECT Rating', value: '44 ECT to 51 ECT' },
-      { label: 'Box Compression Test', value: 'Up to 700 kgf (on request)' },
-      { label: 'Max Load Capacity', value: 'Up to 35 kg per carton (design dependent)' },
-      { label: 'Liner GSM', value: '150 - 400 GSM kraft or test liner' },
+      { label: 'Box Compression Test', value: 'Up to 700 kgf, depending on box size' },
+      { label: 'Load per Box', value: 'Up to 35 kg, depending on box size and board' },
+      { label: 'Liner Weight', value: '150 to 400 GSM kraft or test liner' },
       { label: 'MOQ', value: '5,000 units per size' },
-      { label: 'Lead Time', value: '20-28 working days from approved sample' },
+      { label: 'Production Time', value: '15 to 20 working days from approved sample' },
     ],
+    guide: {
+      tag: 'BC or EB',
+      title: 'BC flute or EB flute?',
+      text: 'Both are double wall, but they do different jobs. Most export buyers need BC. EB is for buyers who want a strong box that still looks good on a shelf or takes less room.',
+      head: ['', 'BC flute', 'EB flute'],
+      rows: [
+        ['Thickness', 'About 6 to 7 mm', 'About 4 mm'],
+        ['Stacking strength', 'Highest of the two', 'Lower than BC with the same liners'],
+        ['Cushioning', 'Better for fragile and heavy goods', 'Moderate'],
+        ['Print surface', 'Fine for logos and handling marks', 'Smoother, better for detailed print'],
+        ['Space when flat', 'Fewer boxes per pallet', 'More boxes per pallet'],
+        ['Typical use', 'Machine parts, ceramics, long sea freight', 'Retail packs, wine gift boxes, small heavy items'],
+      ],
+      note: 'If you are replacing a box you already buy, send us one. We can measure the board and quote the same construction, or suggest a lighter one if it is stronger than you need.',
+    },
     benefits: [
-      { title: 'Superior Compression Strength', body: 'BC flute double wall construction delivers 40-60% more Edge Crush strength compared to single wall C flute at comparable weights. Critical for stacked pallets in ocean containers where static loads are sustained for the whole voyage.' },
-      { title: 'Vibration and Impact Protection', body: 'The double flute layer acts as a shock absorber, reducing transit damage for fragile goods including ceramics, glass, automotive components, and precision machinery parts.' },
-      { title: 'Moisture Resistance Options', body: 'We offer water-resistant coated liners and fluting for export shipments passing through humid climates. Wax-coated and VCI (vapour corrosion inhibitor) variants available for metal components.' },
-      { title: 'Recyclable and Biodegradable', body: 'All our double wall boxes use paper-based materials. No plastic laminates. Fully recyclable in standard paper waste streams in the USA and UK, meeting Extended Producer Responsibility (EPR) obligations for importers.' },
+      { title: 'More stacking strength', body: 'Our double wall boxes are rated 44 to 51 ECT. A common single wall export box is 32 ECT. The higher rating lets you stack pallets with less risk of the bottom row giving way.' },
+      { title: 'Better protection from knocks', body: 'Two fluting layers absorb more of the shock when a box is dropped or hit by a forklift. For glass, ceramics and machined parts, add inserts so items cannot touch each other.' },
+      { title: 'Options for damp routes', body: 'We can add a water-resistant coating for humid ports and long voyages. Wax-coated and VCI options for metal parts can be quoted too. Wax-coated board is harder to recycle, so choose it only when you need it.' },
+      { title: 'Can replace some wooden crates', body: 'Heavy board boxes are lighter than wood, fold flat after use and avoid the heat treatment stamp that wooden crates need at the border.' },
     ],
+    benefitsTitle: 'What you get for the extra board',
+    applicationsTitle: 'What buyers ship in double wall boxes',
+    applicationsText: 'Double wall makes sense where the goods are heavy, fragile or stored in tall stacks.',
     applications: [
-      'Automotive parts and components export',
-      'Heavy machinery and equipment shipping',
-      'Ceramic and glass products (fragile goods)',
-      'Industrial tools and hardware',
-      'Heavy consumer appliances',
-      'Palletised export cargo requiring stacking strength',
+      'Automotive parts',
+      'Machinery and spare parts',
+      'Ceramics and glassware',
+      'Tools and hardware',
+      'Small kitchen appliances',
+      'Goods stored on tall pallets',
     ],
+    sampleTitle: 'What to check on your sample box',
+    sampleChecks: [
+      { title: 'Edge of the board.', body: 'Look at a cut edge. You should see two separate fluting layers, evenly shaped and not crushed.' },
+      { title: 'Inside size.', body: 'The wall is thicker than single wall, so the outside of the box is larger for the same inside size. Check that it still fits your pallet and racks.' },
+      { title: 'Folds.', body: 'Thick board can crack if the fold lines are weak. Fold all flaps and check the outer paper.' },
+      { title: 'Loaded test.', body: 'Pack it to full weight, lift it by the bottom and by the hand holes if you have them, and leave it stacked overnight.' },
+      { title: 'Test report.', body: 'Compare the ECT and compression figures with what your warehouse or carrier asks for.' },
+    ],
+    quoteNeeds: 'Send the inside size, packed weight, pallet size, how many boxes high you stack, quantity and destination port. If you have a target ECT or compression figure, include it.',
+    readingTitle: 'More help with strong boxes',
+    reading: [
+      { href: '/blogs/single-wall-vs-double-wall-corrugated-boxes', label: 'Single wall or double wall: how to decide' },
+      { href: '/blogs/heavy-duty-corrugated-boxes-export-shipping', label: 'Heavy-duty boxes for export shipping' },
+      { href: '/blogs/corrugated-box-ect-rating-vs-burst-strength', label: 'ECT and burst strength in plain words' },
+      { href: '/blogs/corrugated-boxes-electronics-brands-india', label: 'Boxes for electronics brands' },
+      { href: '/corrugated-boxes/rsc-boxes', label: 'Lighter goods? See RSC boxes' },
+      { href: '/packaging-australia', label: 'Shipping to Australia? Read this first' },
+    ],
+    ctaTitle: 'Ready to order double wall boxes?',
     faqs: [
       {
-        q: 'What is BC flute and why is it used for heavy-duty boxes?',
-        a: 'BC flute combines B flute (stacking strength) and C flute (cushioning) in a single 5-ply board. The result is a board that resists both compression from stacking and impact damage - making it the standard choice for industrial export packaging.',
+        q: 'What is BC flute and why is it used for heavy boxes?',
+        a: 'BC flute joins a layer of B flute and a layer of C flute in one 5-ply board, about 6 to 7mm thick. C flute gives stacking strength and cushioning. B flute resists crushing and punctures and gives a better surface for print. Together they suit heavy goods on long sea routes.',
       },
       {
         q: 'How much weight can a double wall corrugated box hold?',
-        a: 'This depends on box dimensions and liner specification. A typical double wall RSC box (400mm x 300mm x 300mm) with 150GSM kraft liners can safely hold 20-30 kg when properly sealed and stacked on a pallet. We provide load calculations for each order.',
+        a: 'It depends on the box size and the liners. As a guide, a 400 x 300 x 300 mm double wall box with 150 GSM kraft liners holds about 20 to 30 kg when it is sealed well and stacked on a pallet. Send us your packed weight and stacking height and we will recommend the board for your order.',
       },
       {
-        q: 'Can double wall boxes be custom printed?',
-        a: 'Yes. We offer 1-2 colour flexo printing on double wall boxes. For full-colour branded packaging, we recommend our custom printed corrugated box option which covers litho-laminated and CMYK print options.',
+        q: 'Can double wall boxes be printed?',
+        a: 'Yes. One or two colour flexo print works well on BC flute for logos, handling marks and barcodes. If you need photo-quality print on a strong box, ask us about EB flute or a litho-laminated outer sheet.',
       },
       {
-        q: 'Do you offer pallet quantities with stretch wrap included?',
-        a: 'Yes. We can palletise, stretch-wrap, and affix pallet labels to match your warehouse receiving requirements. Pallet specs (EUR/CHEP/Custom) and carton configuration per pallet can be specified at order stage.',
+        q: 'Can you pack the boxes on pallets for us?',
+        a: 'Yes. We can stack the flat boxes on pallets, stretch wrap them and add your labels. Tell us the pallet size your warehouse accepts, such as 1200 x 1000 mm for the UK or 48 x 40 inches for the USA, before production starts.',
       },
       {
-        q: 'What is the difference between ECT and bursting strength ratings?',
-        a: 'ECT (Edge Crush Test) measures how much top-to-bottom pressure a box can withstand before collapsing - relevant for stacking on pallets. Bursting Strength (Mullen Test) measures resistance to puncture. Both metrics are tested and reported for each Whizzpack production run.',
+        q: 'What is the difference between ECT and bursting strength?',
+        a: 'ECT (Edge Crush Test) shows how much stacking pressure the edge of the board can take, so it matters for pallets and containers. Bursting strength (Mullen test) shows how well the flat side resists being pushed through or punctured. We test both on each production run.',
+      },
+      {
+        q: 'How long does a double wall order take to produce?',
+        a: 'Production takes 15 to 20 working days after you approve the sample. We share the latest sailing estimate for your port with the quote, because voyage times change through the year.',
       },
     ],
   },
@@ -134,63 +216,102 @@ const PAGES = {
     title: 'Custom Printed Corrugated Boxes with Logo, India | Whizzpack',
     description: 'Factory-direct custom printed corrugated boxes from India. 1 to 4 colour flexo print, litho-laminate options. MOQ 5,000.',
     h1: 'Custom Printed Corrugated Boxes',
-    subtitle: 'Branded corrugated packaging with eco-friendly flexo and litho printing - factory-direct from Rajkot, India',
+    subtitle: 'Boxes with your logo, colours and artwork, printed and made in Rajkot, India, with a free sample first',
     tag: 'Custom Printed',
-    ogImage: 'https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=1200&auto=format&fit=crop&q=80',
+    overviewTitle: 'Print that suits your product and budget',
+    image: '/corrugated-boxes/custom-printed-box.webp',
+    imageAlt: 'Kraft corrugated box printed with a two colour logo on the front panel and the lid',
     intro: [
-      'Custom printed corrugated boxes transform standard shipping packaging into a brand touchpoint. Whether you need a simple two-colour logo print for export identification, full-colour e-commerce unboxing packaging, or FSC-certified retail shelf-ready units, Whizzpack\'s in-house printing facility in Rajkot, Gujarat delivers consistent colour matching across large production runs.',
-      'We use water-based flexo inks on all standard runs - biodegradable, non-toxic, and safe for food-adjacent applications. For premium retail packaging, litho-laminated boxes with CMYK photographic printing are available. All artwork is proofed digitally before plate production, and a pre-production colour proof is supplied for every new design.',
+      'A printed box does two jobs. It protects your product, and it is often the first thing your customer sees. You do not always need full colour for that. A clean one or two colour logo on brown kraft looks good, costs less and suits most shipping boxes.',
+      'If the box sits on a shop shelf or is part of the gift, full colour litho print on a white surface is worth the extra cost. We offer both, send a digital proof before any plates are made, and give you a free sample to approve before production.',
     ],
     specs: [
-      { label: 'Print Method', value: 'Flexographic (standard), litho-laminate (premium)' },
-      { label: 'Colours', value: '1 to 4 colours (Pantone matched); CMYK for litho' },
-      { label: 'Ink Type', value: 'Water-based, eco-friendly, food-safe available' },
-      { label: 'Print Area', value: 'All 4 sides + top/bottom flaps (full wrap available)' },
-      { label: 'Flute Options', value: 'B, C, E, BC double wall' },
-      { label: 'Surface', value: 'Natural kraft, white top kraft, coated white' },
-      { label: 'Minimum Artwork Detail', value: '2mm stroke / 8pt text (flexo)' },
-      { label: 'Colour Tolerance', value: 'Delta-E ≤ 2.0 from approved Pantone reference' },
+      { label: 'Print Method', value: 'Flexo (standard) or litho-laminate (full colour)' },
+      { label: 'Colours', value: '1 to 4 Pantone colours for flexo, CMYK for litho' },
+      { label: 'Ink Type', value: 'Water-based' },
+      { label: 'Print Area', value: 'All four sides and the flaps, inside print on request' },
+      { label: 'Flute Options', value: 'B, C, E and BC double wall' },
+      { label: 'Surface', value: 'Brown kraft, white top kraft or coated white' },
+      { label: 'Smallest Detail (flexo)', value: '2 mm lines and 8 pt text' },
+      { label: 'Colour Check', value: 'Matched to your Pantone reference and approved sample' },
       { label: 'MOQ', value: '5,000 units per design' },
-      { label: 'Lead Time', value: '22-30 working days from artwork approval' },
+      { label: 'Production Time', value: '15 to 20 working days from artwork approval' },
     ],
+    guide: {
+      tag: 'Print Method',
+      title: 'Flexo or litho-laminate?',
+      text: 'This choice affects your cost more than anything else in the artwork. Pick the simplest method that does the job.',
+      head: ['', 'Flexo print', 'Litho-laminate'],
+      rows: [
+        ['How it works', 'Ink goes straight onto the board', 'A printed sheet is glued onto the board'],
+        ['Best for', 'Logos, text, solid shapes, barcodes', 'Photos, gradients, small detail'],
+        ['Colours', '1 to 4', 'Full colour'],
+        ['Cost', 'Lower. Each colour needs its own plate', 'Higher. Adds a printed sheet and a gluing step'],
+        ['Typical boxes', 'Shipping cartons, mailers, food boxes', 'Gift boxes, cosmetics, retail display'],
+        ['Reorders', 'Plates are kept and used again', 'Same artwork files are used again'],
+      ],
+      note: 'Colours look darker and warmer on brown kraft than on your screen. If an exact brand colour matters, ask for white top board or print a white base first.',
+    },
     benefits: [
-      { title: 'Eco-Friendly Water-Based Inks', body: 'All flexo printing uses water-based inks free from VOCs (volatile organic compounds). Boxes remain fully recyclable and biodegradable after printing - an increasingly important requirement for UK and EU importers under Extended Producer Responsibility (EPR) regulations.' },
-      { title: 'Consistent Pantone Colour Matching', body: 'We calibrate printing plates to Pantone references and run densitometry checks during every production run. Delta-E colour deviation is measured and reported, ensuring brand colour consistency across 10,000+ unit orders.' },
-      { title: 'FSC-Certified Board Available', body: 'For brands requiring sustainability credentials, we offer FSC-certified corrugated board on all print formats. FSC chain-of-custody documentation is provided, supporting GOTS and OEKO-TEX supply chain audits for fashion and textile importers.' },
-      { title: 'Pre-Production Proofing', body: 'Every new design receives a digital colour proof within 3 working days. Physical printed samples from actual production plates are available before full-run commitment - eliminating colour surprises on large orders.' },
+      { title: 'You approve before we print', body: 'You get a digital proof on the exact box layout, then a free physical sample. Production starts only after you say yes in writing.' },
+      { title: 'Colour matched to your brand', body: 'Give us your Pantone numbers. The printed sample you approve becomes the standard for the whole order.' },
+      { title: 'Still easy to recycle', body: 'Water-based ink does not stop the box from being recycled with other cardboard. Plastic film lamination does make recycling harder, so ask for a water-based coating instead if this matters to you.' },
+      { title: 'Room for the useful details', body: 'We can print barcodes, recycling marks, handling signs, batch panels and country of origin text along with your branding, so you do not need extra stickers.' },
     ],
+    benefitsTitle: 'How we keep printed orders safe',
+    applicationsTitle: 'Where printed boxes work well',
+    applicationsText: 'Most buyers use printed boxes where the customer opens the box or sees it on a shelf.',
     applications: [
-      'E-commerce unboxing and DTC brands',
-      'Retail shelf-ready display packaging',
-      'Branded subscription box programmes',
-      'Export identification and compliance printing',
-      'Food and beverage packaging (water-based inks)',
-      'Pharmaceutical secondary packaging',
+      'Online brands and unboxing',
+      'Subscription boxes',
+      'Shelf-ready retail packs',
+      'Cosmetics and candles',
+      'Packed food and drinks',
+      'Shipping cartons with clear marks',
     ],
+    sampleTitle: 'What to check on your printed sample',
+    sampleChecks: [
+      { title: 'Colour in daylight.', body: 'Compare it with your Pantone book or an approved item near a window, not on a screen.' },
+      { title: 'Small text.', body: 'Read every line, including the barcode number and the country of origin. Scan the barcode with a phone.' },
+      { title: 'Position.', body: 'Check that the logo is centred after the box is folded and that nothing important sits on a fold or under tape.' },
+      { title: 'Rubbing.', body: 'Rub the print with a dry cloth. Ink should not come off on your hands or on a neighbouring box.' },
+      { title: 'Colour overlap.', body: 'Where two colours meet, look for white gaps or blurred edges.' },
+    ],
+    quoteNeeds: 'Send the box size, number of print colours, which sides are printed, your artwork file (AI, PDF or EPS), quantity and destination port. No artwork yet? A sketch and your logo are enough to start.',
+    readingTitle: 'More help with printed boxes',
+    reading: [
+      { href: '/blogs/custom-printed-corrugated-boxes-ecommerce-guide', label: 'Custom printed boxes for online brands' },
+      { href: '/blogs/mailer-boxes-subscription-brands-india', label: 'Mailer boxes for subscription brands' },
+      { href: '/blogs/corrugated-box-quote-india-what-to-know', label: 'What to send when you ask for a quote' },
+      { href: '/blogs/corrugated-boxes-cosmetics-beauty-brands', label: 'Boxes for cosmetics and beauty brands' },
+      { href: '/pizza-boxes', label: 'Printed pizza boxes' },
+      { href: '/cotton-dust-bags', label: 'Matching cotton pouches for the inside' },
+    ],
+    ctaTitle: 'Ready to order custom printed boxes?',
     faqs: [
       {
         q: 'What file format should I send for artwork?',
-        a: 'We accept Adobe Illustrator (.ai), PDF (print-ready, vector), and EPS files. For litho-laminated boxes, high-resolution TIFF or PSD files at 300 DPI are required. Our design team can send a die-line template for your box dimensions before artwork creation.',
+        a: 'Adobe Illustrator (.ai), print-ready PDF or EPS files work best because the lines stay sharp at any size. For litho print with photos, send images at 300 DPI. We can send you a flat layout of your box first, so your designer can place everything correctly.',
       },
       {
-        q: 'Can you match my brand\'s Pantone colour exactly?',
-        a: 'We print to Pantone Solid Coated references for flexo jobs. Delta-E deviation is typically within 2.0. For critical brand colours, we run press proofs before committing to full production. Litho-laminated options achieve tighter colour accuracy for premium applications.',
+        q: 'Can you match my brand\'s Pantone colour?',
+        a: 'Yes, we print flexo jobs to Pantone Solid Coated references. Paper colour changes the result, so the same ink looks different on brown kraft and on white board. That is why you approve a printed sample before we start, and that sample becomes the standard for the full order.',
       },
       {
         q: 'Are your printed boxes safe for food products?',
-        a: 'Our water-based inks are food-safe for dry goods and food-adjacent applications (outer packaging). For direct-contact food packaging, we can specify food-grade liners and inks compliant with FDA and EU 10/2011 food contact regulations.',
+        a: 'Printed boxes are fine as the outer pack for food that is already wrapped, in a bag or in a jar. If food will touch the box itself, tell us at the start. The board, inner liner and ink then need to be food grade for your country, and we will quote that version with the supporting papers.',
       },
       {
         q: 'What is the difference between flexo printing and litho-laminated boxes?',
-        a: 'Flexo printing applies ink directly to the corrugated board - cost-effective, fast, and sufficient for logos and solid colour designs. Litho-laminated boxes print on a separate sheet of paper that is then laminated onto the corrugated board, allowing photographic-quality CMYK imagery at higher cost and longer lead time.',
+        a: 'Flexo prints ink directly on the corrugated board. It costs less and is right for logos, text and solid colours. Litho-laminate prints a separate paper sheet in full colour and glues it to the board. It gives photo quality at a higher cost.',
       },
       {
-        q: 'Can I order multiple different designs at the same MOQ?',
-        a: 'The 5,000-unit MOQ applies per design and box size combination. If two designs share the same board specification and box dimensions, discuss this with our team - we may be able to combine plate costs and reduce the effective MOQ per design.',
+        q: 'Can I order several designs?',
+        a: 'Yes. The minimum is 5,000 units per design and box size. If your designs share the same box size, tell us, because they can use the same cutting tool and often the same board.',
       },
       {
-        q: 'Do printed corrugated boxes affect recyclability?',
-        a: 'No. Water-based inks used in flexo printing are fully compatible with paper recycling processes. Boxes can be placed in standard paper/cardboard recycling streams in the USA and UK without any pre-processing. This is verified by our FSC chain-of-custody documentation.',
+        q: 'Can printed corrugated boxes be recycled?',
+        a: 'Yes. Boxes printed with water-based ink go into normal cardboard recycling in the USA and UK. Boxes with a plastic film on the outside are harder to recycle, so choose a water-based coating if you want to avoid that.',
       },
     ],
   },
@@ -234,7 +355,7 @@ export default function CorrugatedBoxVariant({ navHtml, footerHtml, page, slug }
           "addressCountry": "IN"
         }
       },
-      "image": page.ogImage
+      "image": `https://www.whizzpack.in${page.image}`
     },
     {
       "@context": "https://schema.org",
@@ -284,8 +405,8 @@ export default function CorrugatedBoxVariant({ navHtml, footerHtml, page, slug }
         .vp-intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
         @media(max-width:860px){.vp-intro-grid{grid-template-columns:1fr}}
         .vp-intro-img{border-radius:16px;overflow:hidden;box-shadow:0 20px 50px rgba(15,31,75,.15)}
-        .vp-intro-img img{width:100%;height:360px;object-fit:cover;display:block}
-        @media(max-width:860px){.vp-intro-img img{height:220px}}
+        .vp-intro-img img{width:100%;height:380px;object-fit:cover;display:block;background:#fff}
+        @media(max-width:860px){.vp-intro-img img{height:280px}}
 
         .vp-specs-table{width:100%;border-collapse:collapse;margin-top:32px;border-radius:12px;overflow:hidden;box-shadow:0 4px 20px rgba(15,31,75,.08)}
         .vp-specs-table tr:nth-child(odd){background:#fff}
@@ -320,6 +441,7 @@ export default function CorrugatedBoxVariant({ navHtml, footerHtml, page, slug }
         .vp-related-link{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.8);padding:9px 20px;border-radius:8px;font-size:.85rem;font-weight:600;text-decoration:none;transition:background .2s}
         .vp-related-link:hover{background:rgba(255,255,255,.16)}
       `}</style>
+      <ProductGuideStyles />
 
       {/* Hero */}
       <section className="vp-hero">
@@ -345,15 +467,15 @@ export default function CorrugatedBoxVariant({ navHtml, footerHtml, page, slug }
           <div className="vp-intro-grid">
             <div>
               <div className="vp-section-tag">Overview</div>
-              <h2>{page.h1} from Whizzpack</h2>
+              <h2>{page.overviewTitle}</h2>
               {page.intro.map((p, i) => <p key={i}>{p}</p>)}
             </div>
             <div className="vp-intro-img">
               <img
-                src={page.ogImage}
-                alt={`${page.h1} manufactured by Whizzpack, Rajkot India`}
-                width="600"
-                height="360"
+                src={page.image}
+                alt={page.imageAlt}
+                width="1200"
+                height="1200"
                 loading="lazy"
               />
             </div>
@@ -366,7 +488,7 @@ export default function CorrugatedBoxVariant({ navHtml, footerHtml, page, slug }
         <div className="wrap">
           <div className="vp-section-tag">Specifications</div>
           <h2>Technical Specifications</h2>
-          <p>All specifications are for standard production runs. Custom requirements are accommodated on request - contact our team for a tailored quote.</p>
+          <p>These are the usual ranges. Every order is made to your own size and board, so ask if you need something outside them.</p>
           <table className="vp-specs-table">
             <tbody>
               {page.specs.map((row, i) => (
@@ -380,11 +502,13 @@ export default function CorrugatedBoxVariant({ navHtml, footerHtml, page, slug }
         </div>
       </section>
 
+      <GuideTable guide={page.guide} />
+
       {/* Benefits */}
       <section className="vp-section">
         <div className="wrap">
           <div className="vp-section-tag">Why Whizzpack</div>
-          <h2>Key Advantages for US and UK Importers</h2>
+          <h2>{page.benefitsTitle}</h2>
           <div className="vp-benefits-grid">
             {page.benefits.map((b, i) => (
               <div className="vp-benefit-card" key={i}>
@@ -400,8 +524,8 @@ export default function CorrugatedBoxVariant({ navHtml, footerHtml, page, slug }
       <section className="vp-section">
         <div className="wrap">
           <div className="vp-section-tag">Applications</div>
-          <h2>Common Use Cases</h2>
-          <p>Our {page.tag.toLowerCase()} are used across a wide range of industries by importers in the USA, UK, Europe, and beyond.</p>
+          <h2>{page.applicationsTitle}</h2>
+          <p>{page.applicationsText}</p>
           <div className="vp-apps-grid">
             {page.applications.map((app, i) => (
               <div className="vp-app-chip" key={i}>
@@ -412,6 +536,8 @@ export default function CorrugatedBoxVariant({ navHtml, footerHtml, page, slug }
           </div>
         </div>
       </section>
+
+      <SampleAndOrder page={page} productionTime="15 to 20 working days" />
 
       {/* FAQ */}
       <section className="vp-section">
@@ -429,17 +555,20 @@ export default function CorrugatedBoxVariant({ navHtml, footerHtml, page, slug }
         </div>
       </section>
 
+      <RelatedReading title={page.readingTitle} links={page.reading} />
+
       {/* CTA */}
       <section className="vp-cta-section">
         <div className="wrap">
-          <h2>Ready to Source {page.tag}?</h2>
+          <h2>{page.ctaTitle}</h2>
           <p>
-            Get factory-direct pricing from our Rajkot manufacturing facility. We supply importers in the USA, UK, Europe, and worldwide with consistent quality and full export documentation.
+            Send us your box details and we will reply within 24 hours with a quote and a free sample offer. You buy straight from the factory in Rajkot, with all the export papers included.
           </p>
           <a href="/#contact" className="vp-btn vp-btn-primary" style={{display:'inline-flex',margin:'0 auto'}}>Request a Quote</a>
           <div className="vp-related">
             <Link href="/corrugated-boxes" className="vp-related-link">All Corrugated Boxes</Link>
             <Link href="/cotton-seed-bags" className="vp-related-link">Cotton Bags for Seeds</Link>
+            <Link href="/cotton-tote-bags" className="vp-related-link">Cotton Tote Bags</Link>
             <Link href="/about" className="vp-related-link">About Whizzpack</Link>
             <Link href="/blogs" className="vp-related-link">Packaging Guides</Link>
           </div>

@@ -2,18 +2,18 @@
 title: "India Packaging Lead Times: From Order to Warehouse"
 excerpt: "How long packaging from India takes at each stage: quote, sample, production, inspection and shipping. See what you can plan and what can change."
 date: "2026-08-05"
-updated: "2026-12-23"
+updated: "2026-12-24"
 tags: ["packaging lead times India", "import packaging from India", "sourcing packaging India", "corrugated boxes lead time", "Cotton Bags for Seeds lead time"]
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 ---
 
 
 One of the most common questions from buyers new to sourcing packaging from India is: "How long does this actually take?" The answer involves several sequential stages  -  supplier evaluation, sampling, production, sea freight, and customs  -  each with its own timeline. Some of these can be planned to the week. Sea freight cannot. Getting this wrong leads to stock-outs, rushed air freight, or delayed product launches.
 
-This guide takes you through each stage from first enquiry to goods in your warehouse, covering both corrugated boxes and Cotton Bags for Seeds from India.
+This guide takes you through each stage from first enquiry to goods in your warehouse, covering both corrugated boxes and cotton bags for seeds from India.
 
-![Container ship loaded with cargo at an Indian port ready for export to USA and UK](https://images.unsplash.com/photo-1494412685616-a5d310fbb07d?w=1200&q=80&auto=format&fit=crop)
+![Container yard seen from above](https://images.unsplash.com/photo-1494412685616-a5d310fbb07d?w=1200&q=80&auto=format&fit=crop)
 *Sailing times from India to the USA and UK change with routes, seasons and world events*
 
 ---
@@ -52,7 +52,7 @@ The more specific your specification, the faster and more accurate the quotation
 **What happens:** Before committing to bulk production, most buyers request pre-production samples. The manufacturer produces a small quantity (typically 20 to 100 units) to the specified dimensions, construction, and print requirements, then ships them for your approval.
 
 
-![Workers at an Indian packaging manufacturing facility producing goods for export to USA and UK](https://images.unsplash.com/photo-1605732562742-3023a888e56e?w=1200&q=80&auto=format&fit=crop)
+![Courier delivering a sample parcel for signature](https://images.pexels.com/photos/7362897/pexels-photo-7362897.jpeg?auto=compress&cs=tinysrgb&w=1200)
 **Realistic timeline:**
 - Sample production: 7 to 14 days after specification is confirmed
 - Sample shipment to USA/UK: 5 to 10 days by courier (DHL, FedEx)
@@ -66,23 +66,21 @@ Total sampling stage: **2 to 4 weeks** including transit and approval.
 
 ---
 
-## Stage 3: Production (3–5 Weeks)
+## Stage 3: Production (3 to 5 Weeks)
 
 **What happens:** After sample approval, you issue a purchase order and the manufacturer begins bulk production.
 
-**Realistic production timelines:**
+**Whizzpack production times, counted from approved sample and artwork:**
 
 | Product | Standard Timeline | Variables That Extend It |
 |---------|------------------|--------------------------|
-| Corrugated boxes, single-wall, no print | 18–22 days | Custom sizes, heavy board grades |
-| Corrugated boxes, single-wall, printed | 22–28 days | Multi-colour printing, white liner |
-| Corrugated boxes, double/triple-wall | 25–35 days | Board weight, custom construction |
-| Cotton Bags for Seeds, plain/unprinted | 20–25 days | Custom sizes, canvas weight |
-| Cotton Bags for Seeds, custom printed | 25–35 days | Certification requirements (GOTS) |
-| Mixed order (boxes + bags) | 28–35 days | Dependent on longer-lead item |
+| Corrugated boxes, plain or printed | 15 to 20 working days | Special paper grades, very large orders |
+| Corrugated boxes, double or triple wall | 15 to 20 working days | Heavy board that is not in stock |
+| Cotton bags, plain or printed | 18 to 24 working days | Unusual fabric weight, GOTS certified cotton |
+| Mixed order (boxes and bags) | 18 to 24 working days | The bags set the finish date |
 
 **What affects production time most:**
-- **Board/fabric availability:** If the specific paper grade or cotton fabric weight is not in the manufacturer's current stock, they order from their paper mill or fabric supplier first. This is common for non-standard specifications and adds 5 to 10 days.
+- **Board/fabric availability:** If the specific paper grade or cotton fabric weight is not in the manufacturer's current stock, they order from their paper mill or fabric supplier first. Ask about stock before you confirm an unusual specification.
 - **Print complexity:** Multi-colour flexographic printing requires plate preparation and press setup. One-colour printing is significantly faster than four-colour.
 - **Order size:** Very large orders (100,000+ units) may require multiple production runs and extend the timeline.
 - **Factory load:** January–March and September–October are peak production periods for Indian manufacturers. Allow additional time for orders placed during these windows.
@@ -106,7 +104,7 @@ For established suppliers with multiple completed orders and a quality track rec
 **What happens:** After production is complete and inspected, the manufacturer arranges export packing, palletisation, and documentation. The goods are transported from the factory to the port, cleared through Indian export customs, and loaded onto the vessel.
 
 
-![Cargo containers stacked at an Indian export port ready for sea freight departure](https://images.unsplash.com/photo-1605732562084-f528a2154616?w=1200&q=80&auto=format&fit=crop)
+![Containers stacked at a port](https://images.unsplash.com/photo-1605732562084-f528a2154616?w=1200&q=80&auto=format&fit=crop)
 **Key documents for USA and UK imports:**
 - Commercial invoice
 - Packing list
@@ -161,7 +159,7 @@ Ask twice: once with the quote, so you can plan, and again when production is fi
 
 Buying for another market? See [cotton bags for Europe](/cotton-bags-europe) and [packaging for Australia](/packaging-australia) for order terms, duty and paperwork.
 
-For UK-specific detail on port options, customs duty rates, and EPR compliance documentation for both corrugated boxes and cotton bags, see our [corrugated boxes UK import guide](/blogs/corrugated-boxes-india-for-uk-businesses) and [Cotton Bags for Seeds UK buyers guide](/blogs/importing-cotton-bags-seeds-uk-customs).
+For UK-specific detail on port options, customs duty rates, and EPR compliance documentation for both corrugated boxes and cotton bags, see our [corrugated boxes UK import guide](/blogs/corrugated-boxes-india-for-uk-businesses) and [cotton bags for seeds UK buyers guide](/blogs/importing-cotton-bags-seeds-uk-customs).
 
 **How to avoid delays here:** send the invoice, packing list, bill of lading and certificate of origin to your broker while the goods are still at sea.
 
@@ -173,7 +171,7 @@ For UK-specific detail on port options, customs duty rates, and EPR compliance d
 |-------|-------------|--------------|
 | Supplier enquiry and quotation | 1–2 weeks |  -  (supplier already selected) |
 | Sampling and approval | 2–4 weeks |  -  (specification already approved) |
-| Production | 3–5 weeks | 3–5 weeks |
+| Production | 15 to 24 working days | 15 to 24 working days |
 | Pre-shipment inspection | 0–1 week | 0–1 week (optional) |
 | Export documentation and port | Depends on the next vessel | Depends on the next vessel |
 | Sea freight transit | Ask for the current estimate | Ask for the current estimate |
@@ -209,9 +207,9 @@ For the vast majority of packaging sourcing from India, sea freight via FCL (Ful
 ## Further Reading
 
 - [How to import corrugated boxes from India: Complete importer guide](/blogs/importing-corrugated-boxes-from-india-to-usa)
-- [Cotton Bags for Seeds sourcing guide for USA and UK buyers](/blogs/sourcing-cotton-seed-bags-from-india)
+- [Cotton bags for seeds sourcing guide for USA and UK buyers](/blogs/sourcing-cotton-seed-bags-from-india)
 - [Why import packaging from India](/blogs/packaging-supplier-india-moq-lead-times)
 
 ---
 
-Whizzpack exports corrugated boxes and Cotton Bags for Seeds from India to the USA and UK with a confirmed production time and the latest sailing estimate on every quote. Contact us at [contact@whizzpack.in](mailto:contact@whizzpack.in) to discuss your requirements and get a timeline for your specific order.
+Whizzpack exports corrugated boxes and cotton bags for seeds from India to the USA and UK with a confirmed production time and the latest sailing estimate on every quote. Contact us at [contact@whizzpack.in](mailto:contact@whizzpack.in) to discuss your requirements and get a timeline for your specific order.

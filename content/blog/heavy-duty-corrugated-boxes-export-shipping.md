@@ -2,10 +2,10 @@
 title: "Heavy-Duty Corrugated Boxes: Double Wall and Triple Wall"
 excerpt: "Compare double wall and triple wall boxes for heavy export goods: flutes, burst strength, ECT, weight limits, stacking and an ordering checklist."
 date: "2026-07-28"
-updated: "2026-12-23"
+updated: "2026-12-24"
 tags: ["heavy duty corrugated boxes", "triple wall boxes", "export packaging", "industrial boxes", "corrugated boxes India"]
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 ---
 
 
@@ -13,7 +13,7 @@ If you are sourcing corrugated boxes from India for heavy industrial goods or lo
 
 Heavy-duty corrugated boxes - double-wall and triple-wall constructions - are engineered for exactly these applications. This guide explains how they are built, how to read the specifications, what to look for when sourcing from Indian manufacturers, and how to match box construction to your actual shipping requirements.
 
-![Industrial box production line at an Indian corrugated packaging manufacturing facility](https://images.unsplash.com/photo-1672552226380-486fe900b322?w=1200&q=80&auto=format&fit=crop)
+![Palletised heavy cartons on warehouse racking](https://images.unsplash.com/photo-1672552226380-486fe900b322?w=1200&q=80&auto=format&fit=crop)
 *Heavy-duty corrugated construction is essential for industrial goods and long-haul export shipments*
 
 ---
@@ -54,7 +54,7 @@ For most heavy-duty export applications, the most common constructions are:
 When specifying corrugated boxes, two key measurements tell you how strong the board is:
 
 
-![Corrugated export boxes stacked on pallets in a fulfilment and logistics warehouse](https://images.unsplash.com/photo-1542744095-291d1f67b221?w=1200&q=80&auto=format&fit=crop)
+![Edges of stacked corrugated boards showing several flute layers](https://images.pexels.com/photos/1555199/pexels-photo-1555199.jpeg?auto=compress&cs=tinysrgb&w=1200)
 ### Burst Strength (Mullen Test)
 
 Burst strength, measured in PSI (pounds per square inch) or kPa, indicates how much pressure the board can withstand before rupturing. It is tested by pushing a steel ball through the board until it fails.
@@ -149,13 +149,13 @@ India is a cost-effective source for heavy-duty corrugated boxes, with manufactu
 
 **Bursting strength certificate:** Request the BS test certificate for the specific board grade you are ordering. Legitimate manufacturers test every production batch.
 
-**MOQ:** Heavy-duty boxes (double and triple wall) typically have higher MOQs than standard boxes because the heavier board requires larger production runs for paper efficiency. Expect 1,000 to 5,000 units per size as a minimum.
+**MOQ:** 5,000 units per size at Whizzpack, the same as for standard boxes.
 
-**Lead time:** 25 to 35 days from order confirmation to port of loading. Sea freight is additional and depends on the destination port and the route.
+**Production time:** 15 to 20 working days from approved sample. Sea freight is additional and depends on the destination port and the route.
 
 **Pallet packing:** Specify how the boxes should be palletised for sea freight, including maximum pallet height and whether stretch wrap and corner boards are required.
 
-![Brown double-wall corrugated cardboard boxes ready for heavy-duty export shipping](https://images.unsplash.com/photo-1595246135406-803418233494?w=1200&q=80&auto=format&fit=crop)
+![Double wall corrugated box showing two flute layers at the corner](/blog-images/double-wall-box.webp)
 *Burst strength testing is a standard quality check for every production batch of heavy-duty corrugated board*
 
 ---
@@ -190,7 +190,7 @@ The BCT is the most useful strength specification for double wall boxes in sea f
 
 **How BCT is calculated:** BCT is determined by box dimensions, board grade (GSM), and flute configuration. A shorter, squarer box has a higher BCT than a tall, narrow box at the same board specification. When you request a quote for double wall boxes from India, provide your stacking requirement (boxes high on a pallet) along with product weight, and a capable manufacturer will specify the board grade needed to achieve the required BCT.
 
-![Stack of corrugated boxes against a clean white wall showing the structural integrity and export-ready finish of double wall corrugated boxes manufactured in India](https://images.pexels.com/photos/4816480/pexels-photo-4816480.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Stack of corrugated boxes against a white wall](https://images.pexels.com/photos/4816480/pexels-photo-4816480.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 ## Frequently Asked Questions
 
@@ -212,7 +212,7 @@ BC double wall (7mm, 5-ply) combines a B flute inner layer with a C flute outer 
 
 **What is the minimum order quantity for heavy-duty corrugated boxes from India?**
 
-Most Indian corrugated manufacturers require a minimum of 1,000 to 3,000 units for double wall RSC boxes in standard dimensions, rising to 5,000 units for custom die-cut or heavily printed formats. Triple wall boxes typically run at 1,000 to 2,000 units minimum due to the heavier paper usage per box. At these volumes, a 20ft FCL carries approximately 3,000 to 5,000 units depending on box dimensions, making container economics favourable from the first order.
+The minimum at Whizzpack is 5,000 units per size for double wall and triple wall boxes. As a guide to container space, a 20ft FCL carries approximately 3,000 to 5,000 units depending on box dimensions, making container economics favourable from the first order.
 
 ---
 

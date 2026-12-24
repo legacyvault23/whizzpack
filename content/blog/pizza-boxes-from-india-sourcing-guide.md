@@ -1,9 +1,9 @@
 ﻿---
 title: "Pizza Boxes from India: Guide for Pizzerias and Distributors"
 date: "2026-07-15"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["pizza boxes", "pizza packaging", "corrugated boxes India", "food packaging import", "wholesale pizza boxes", "USA import"]
 excerpt: "How US pizzerias and distributors import pizza boxes from India: specs, shipping, minimum order, supplier questions and what a first order looks like."
 ogImage: "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1200&auto=format&fit=crop&q=80"
@@ -69,7 +69,7 @@ For food contact packaging sold in the US market, buyers should ask suppliers fo
 
 A reputable manufacturer will have these declarations available without hesitation. If a supplier is vague about food safety documentation, treat that as a red flag.
 
-![Food packaging production facility showing corrugated pizza box manufacturing process](https://images.unsplash.com/photo-1605960224189-e0010ea15ca0?w=1200&q=80&auto=format&fit=crop)
+![Stacked white corrugated pizza boxes with the top box open](https://images.unsplash.com/photo-1605960224189-e0010ea15ca0?w=1200&q=80&auto=format&fit=crop)
 *Understanding flute type and board grade is the starting point for specifying the right pizza box. B-flute and E-flute are the most common for pizza packaging.*
 
 ## How Shipping Works from India to the USA
@@ -88,14 +88,14 @@ If you are distributing to the Midwest, Savannah is often preferred because it c
 
 **Incoterms to use:** For a first import, FOB (Free on Board) is the most common starting point. The Indian manufacturer loads your goods onto the vessel at Mundra, and your freight forwarder handles everything from there. Once you build a relationship and volume, you can move to CIF (Cost, Insurance, Freight) if you prefer the supplier to arrange freight.
 
-**Lead time:** Production typically takes 2 to 4 weeks from order confirmation. Vessel booking and the voyage come after that and vary through the year. Plan your inventory accordingly, especially around Indian holidays (Diwali in October/November can slow production).
+**Lead time:** Production takes 15 to 20 working days after artwork approval. Vessel booking and the voyage come after that and vary through the year. Plan your inventory accordingly, especially around Indian holidays (Diwali in October/November can slow production).
 
 ## Minimum Order Quantities
 
 Most Indian corrugated box factories work in full container loads (FCL). A 40-foot container holds roughly 15,000 to 25,000 pizza boxes depending on size and how the boxes are packed (flat-packed vs pre-assembled). A 20-foot container holds roughly half that.
 
 
-![Branded pizza boxes stacked at a restaurant counter showing food-safe corrugated packaging in use](https://images.unsplash.com/photo-1630466913899-31fb06c6110e?w=1200&q=80&auto=format&fit=crop)
+![Stack of printed kraft pizza boxes](/pizza-gallery/pizza-box-5.webp)
 Some factories will also do less-than-container-load (LCL) shipments for buyers testing a new specification, though the per-unit economics are less favourable.
 
 If you are a distributor buying for resale, an FCL order is typically the baseline. If you are an independent pizzeria testing the channel for the first time, look for a manufacturer willing to consolidate your order with others or offer a trial LCL shipment.
@@ -143,4 +143,4 @@ For broader box sourcing beyond pizza, see our guides on [cardboard shipping box
 
 ---
 
-*Whizzpack is a factory-direct packaging manufacturer in Rajkot, India, supplying corrugated boxes and Cotton Bags for Seeds to importers across the US and UK. We do not act as a broker or trading company. Every order is produced in our own facility, including our [custom pizza boxes from India](/pizza-boxes).*
+*Whizzpack is a factory-direct packaging manufacturer in Rajkot, India, supplying corrugated boxes and cotton bags for seeds to importers across the US and UK. We do not act as a broker or trading company. Every order is produced in our own facility, including our [custom pizza boxes from India](/pizza-boxes).*

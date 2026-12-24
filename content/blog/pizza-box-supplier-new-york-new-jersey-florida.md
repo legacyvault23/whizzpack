@@ -1,9 +1,9 @@
 ---
 title: "Pizza Box Supplier for New York, New Jersey and Florida"
 date: "2026-12-04"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["pizza box supplier New York", "pizza box supplier NYC", "pizza box supplier New Jersey", "pizza box supplier Miami", "pizza box supplier Florida", "wholesale pizza boxes Philadelphia"]
 excerpt: "Custom pizza boxes for NYC, New Jersey, Philadelphia, Miami and Orlando, including 18 inch slice boxes. See sizes, ports and New York PFAS rules."
 ogImage: "https://images.unsplash.com/photo-1634055789731-c73fbbe3e0dc?w=1200&auto=format&fit=crop&q=80"
@@ -77,7 +77,7 @@ All sizes are inside dimensions. Send a sample box or drawing for any custom siz
 | Miami, Fort Lauderdale, Palm Beach | PortMiami or Port Everglades |
 | Orlando, Tampa, Jacksonville | Port Everglades, JAXPORT or Savannah |
 
-Production takes 2 to 4 weeks. Vessel booking, the voyage, customs clearance and the truck leg follow. The voyage is the part that changes most, so we share the latest estimate with each quote rather than a fixed promise. Plan around Indian holiday periods, especially Diwali in October or November, when factory schedules tighten.
+Production takes 15 to 20 working days. Vessel booking, the voyage, customs clearance and the truck leg follow. The voyage is the part that changes most, so we share the latest estimate with each quote rather than a fixed promise. Plan around Indian holiday periods, especially Diwali in October or November, when factory schedules tighten.
 
 ---
 

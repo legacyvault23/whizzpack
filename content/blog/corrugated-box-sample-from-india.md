@@ -1,15 +1,15 @@
 ---
 title: "How to Get a Corrugated Box Sample from India"
 date: "2026-10-02"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["corrugated box sample India", "corrugated box sample from India", "packaging sample India", "corrugated box manufacturer sample", "India packaging sample request"]
 excerpt: "What to send the factory, how long a box sample takes, what to test when it arrives, and how to turn an approved sample into a production order."
 ogImage: "https://images.pexels.com/photos/4481258/pexels-photo-4481258.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 
-![Cardboard boxes being inspected at a manufacturing facility in India before export shipping](https://images.pexels.com/photos/4481258/pexels-photo-4481258.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Warehouse team checking boxes on a pallet](https://images.pexels.com/photos/4481258/pexels-photo-4481258.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 The sample stage is where most problems in corrugated box sourcing from India are caught - or should be. A buyer who skips samples to save time ends up testing their specification on a full production run. At 10,000 units per container, that is an expensive test.
 
@@ -84,7 +84,7 @@ When your corrugated box sample arrives from India, test it against the actual c
 
 **Moisture exposure (if relevant):** If your boxes will be stored in humid conditions or exported in summer monsoon season, leave a sealed, filled sample in a humid environment (50%+ relative humidity) for 48 hours and repeat the compression test. Corrugated board can lose 20 to 40% of its compression strength at high humidity.
 
-![A neat stack of brown corrugated boxes in a clean warehouse, representing the finished production quality that samples are designed to verify](https://images.pexels.com/photos/6169659/pexels-photo-6169659.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Worker checking labelled boxes against a list](https://images.pexels.com/photos/6169659/pexels-photo-6169659.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 ---
 
@@ -149,6 +149,6 @@ If a factory is slow to respond, cannot provide test data, or sends a sample tha
 
 ---
 
-Whizzpack produces corrugated box samples from our factory in Rajkot, Gujarat for importers in the US and UK. Samples are free and come with ECT and burst strength test certificates and a dimensioned flat-cut drawing. Production lead time is 18 to 25 working days from sample approval. To request a sample, visit our [corrugated boxes page](/corrugated-boxes) or contact us at [contact@whizzpack.in](mailto:contact@whizzpack.in) with your dimensions, board specification, and destination.
+Whizzpack produces corrugated box samples from our factory in Rajkot, Gujarat for importers in the US and UK. Samples are free and come with ECT and burst strength test certificates and a dimensioned flat-cut drawing. Production lead time is 15 to 20 working days from sample approval. To request a sample, visit our [corrugated boxes page](/corrugated-boxes) or contact us at [contact@whizzpack.in](mailto:contact@whizzpack.in) with your dimensions, board specification, and destination.
 
 For the complete import process from sample to container delivery, see our [guide to importing corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).

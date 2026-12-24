@@ -1,12 +1,12 @@
 ---
 title: "Corrugated Boxes for Home Goods and Housewares Brands"
 date: "2026-11-02"
-updated: "2026-12-23"
+updated: "2026-12-24"
 excerpt: "Boxes for ceramics, cookware, soft furnishings and small appliances: board grades, protection for fragile goods, sizing and Amazon FBA rules."
 tags: ["corrugated boxes India", "home goods packaging", "housewares packaging", "corrugated boxes for home goods", "fragile goods packaging", "Amazon FBA packaging India"]
 coverImage: "/cover-corrugated-boxes-home-goods-housewares-india.jpg"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 ---
 
 Home goods and housewares represent one of the highest-volume categories for UK and US brands importing from India. Ceramics, stoneware, cookware, soft furnishings, bamboo accessories, candles, and small kitchen appliances all move through Indian factories in significant quantities. And all of them have different packaging requirements - what protects a set of ceramic bowls from a long sea freight voyage is not the same as what protects a folded cotton throw.
@@ -28,7 +28,7 @@ Most corrugated box specifications start with one question: what is the weight o
 
 **Stacking load.** Home goods often ship in retail cases - 6 mugs, 12 bowls, 24 small candles. The total carton weight can be significantly higher than the individual product weight suggests. A case of 12 ceramic bowls at 400g each is a 4.8 kg carton, which still needs adequate ECT for stacking in a sea freight container.
 
-**Nested goods.** Bowls, plates, and saucepans often nest inside each other. The corrugated box must be sized accurately so the nested items do not shift in transit. Custom inner dimensions are standard in India with no price premium at volumes above 2,000 units.
+**Nested goods.** Bowls, plates, and saucepans often nest inside each other. The corrugated box must be sized accurately so the nested items do not shift in transit. Every order is made to your inner dimensions, so ask for a sample and test it with the real nested set inside.
 
 **Moisture sensitivity.** Soft furnishings - cotton throws, cushion covers, fabric placemats - absorb moisture in sea freight containers. The corrugated specification should include a moisture-resistant liner option for these categories, or goods should be polybag-wrapped before boxing.
 
@@ -121,7 +121,7 @@ Home goods brands in the UK and US are increasingly required to demonstrate sust
 
 ## Sizing Home Goods Corrugated Boxes
 
-Custom corrugated box dimensions are standard for Indian manufacturers with no tooling premium for most shapes at volumes above 2,000 units. For home goods, always specify:
+Boxes are made to your own dimensions from 5,000 units per size. For home goods, always specify:
 
 **Internal dimensions, not external.** State L x W x H in mm, measuring the usable space inside the closed box. The board thickness adds approximately 3 to 6mm per wall depending on flute profile.
 

@@ -2,9 +2,10 @@
 title: "Corrugated Box Sizes and Grades: A Buyer's Guide"
 excerpt: "Corrugated box grades, flute types and common export sizes in plain language, with what to tell your supplier when you ask for a quote."
 date: "2026-08-05"
+updated: "2026-12-24"
 tags: ["corrugated box sizes", "corrugated box grades", "corrugated box dimensions", "corrugated boxes India", "packaging buyer guide"]
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 ---
 
 
@@ -12,7 +13,7 @@ If you are sourcing corrugated boxes from India for import to the USA or UK, the
 
 This guide covers the key variables - grades, sizes, flute types, and standard dimensions - in practical terms for USA and UK importers ordering factory-direct from Indian manufacturers.
 
-![Stack of corrugated boxes of varying sizes in a warehouse ready for export](https://images.unsplash.com/photo-1640193698858-31565d448f90?w=1200&q=80&auto=format&fit=crop)
+![Corrugated boxes of different sizes stacked in a warehouse](https://images.pexels.com/photos/10834810/pexels-photo-10834810.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *Standard and custom corrugated box sizes for every application, manufactured in India for export*
 
 ---
@@ -44,7 +45,7 @@ For export shipments to the USA and UK, the most common grades are **150/120/150
 The flute  -  the wave-shaped corrugated layer  -  determines how the box handles compression, cushioning, and stacking load. The main flute profiles used in export packaging:
 
 
-![Corrugated board cross-section showing B, C and E flute profiles used in export packaging from India](https://images.unsplash.com/photo-1772920908589-d6264e5d987f?w=1200&q=80&auto=format&fit=crop)
+![Edges of stacked corrugated boards showing the flutes between the liners](https://images.unsplash.com/photo-1640193698858-31565d448f90?w=1200&q=80&auto=format&fit=crop)
 **B-flute (3mm thick):** Smaller, tighter flutes. Good flat crush resistance and puncture resistance. Common for retail packaging, printed boxes, and goods where the box walls need to be relatively thin. B-flute is the standard for most printed shipping boxes and for shelf-ready packaging in food categories such as pet food; we cover the specific board grades and food-safe liner requirements for that category in our [corrugated boxes for pet food brands guide](/blogs/corrugated-boxes-pet-food-brands-india).
 
 **C-flute (4mm thick):** The most widely used flute type globally. Balances cushioning, stacking strength, and printability. If you are ordering general-purpose corrugated boxes from India, you are most likely getting C-flute unless specified otherwise.
@@ -92,7 +93,7 @@ Common corrugated box sizes used for export from India (internal dimensions, len
 
 For pallet efficiency, choose box dimensions that divide evenly into your pallet footprint with minimal gaps. A 600 × 400 mm base fits neatly onto both international and Euro pallet sizes with no wasted space.
 
-**Custom sizes:** Indian manufacturers produce corrugated boxes in any custom dimension. There is no meaningful price premium for custom sizes in orders above approximately 2,000 units, as the box dimensions are determined by the die-cut and scoring tooling, which is inexpensive to produce. Do not limit yourself to the sizes above if a different dimension suits your product better. Apparel and fashion brands sourcing boxes for garment fulfilment almost always need custom dimensions to match folded garment sizes - our [corrugated boxes for apparel and fashion brands guide](/blogs/corrugated-boxes-apparel-fashion-brands-india) covers sizing, board grades, and print options specifically for clothing packaging.
+**Custom sizes:** Indian manufacturers produce corrugated boxes in any custom dimension. At our minimum of 5,000 units per size, a custom size costs about the same as a common one, because every order is cut and scored to its own dimensions. Do not limit yourself to the sizes above if a different dimension suits your product better. Apparel and fashion brands sourcing boxes for garment fulfilment almost always need custom dimensions to match folded garment sizes - our [corrugated boxes for apparel and fashion brands guide](/blogs/corrugated-boxes-apparel-fashion-brands-india) covers sizing, board grades, and print options specifically for clothing packaging.
 
 ---
 
@@ -101,7 +102,7 @@ For pallet efficiency, choose box dimensions that divide evenly into your pallet
 The vast majority of corrugated shipping boxes worldwide are **RSC (Regular Slotted Cartons)**  -  the familiar box where all four flaps on top and bottom meet at the centre when closed. RSC is the most cost-efficient style to manufacture and palletise.
 
 
-![Pallets of corrugated export boxes of various sizes stacked in a warehouse ready for sea freight](https://images.unsplash.com/photo-1783700697522-fb6c760dae82?w=1200&q=80&auto=format&fit=crop)
+![Regular slotted corrugated box with a two colour logo](/blog-images/rsc-box.webp)
 Other styles you may encounter:
 
 **HSC (Half Slotted Container):** An RSC with no top flaps, used with a separate lid. Common for heavier goods packed from above, or where frequent access to the box contents is required.

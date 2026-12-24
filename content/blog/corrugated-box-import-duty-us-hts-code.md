@@ -1,9 +1,9 @@
 ---
 title: "Box HTS Code 4819.10.0040 vs 4819.20.0040: US Duty 2026"
 date: "2026-10-02"
-updated: "2026-12-22"
+updated: "2026-12-24"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["corrugated box HTS code USA", "HTS 4819 corrugated boxes", "corrugated box import duty USA", "corrugated boxes from India US import", "Section 301 tariffs packaging India", "4819.10.0040", "4819.20.0040", "cardboard box hts code"]
 excerpt: "Corrugated boxes use HTS 4819.10.0040, not 4819.20.0040. Base duty is free, but Indian goods pay 10% Section 301 duty. See the codes, fees and paperwork."
 ogImage: "https://images.pexels.com/photos/1624694/pexels-photo-1624694.jpeg?auto=compress&cs=tinysrgb&w=1200"
@@ -133,6 +133,6 @@ For a combined shipment of corrugated boxes and cotton bags from the same Indian
 
 ---
 
-Whizzpack exports corrugated boxes and Cotton Bags for Seeds from our factory in Rajkot, Gujarat to US importers with a complete customs documentation package: commercial invoice, packing list, bill of lading, certificate of origin, and ECT/burst strength test certificates. To request a quote or discuss your specification, visit our [corrugated boxes page](/corrugated-boxes) or contact [contact@whizzpack.in](mailto:contact@whizzpack.in).
+Whizzpack exports corrugated boxes and cotton bags for seeds from our factory in Rajkot, Gujarat to US importers with a complete customs documentation package: commercial invoice, packing list, bill of lading, certificate of origin, and ECT/burst strength test certificates. To request a quote or discuss your specification, visit our [corrugated boxes page](/corrugated-boxes) or contact [contact@whizzpack.in](mailto:contact@whizzpack.in).
 
 For the complete India import process, see our [step-by-step guide to importing corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa).

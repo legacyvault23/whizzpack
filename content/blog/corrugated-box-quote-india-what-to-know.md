@@ -1,11 +1,11 @@
 ---
 title: "Corrugated Box Quote from India: What to Prepare"
 date: "2026-09-22"
-updated: "2026-12-23"
+updated: "2026-12-24"
 excerpt: "The seven details to send for an accurate box quote from India, what a good quote should include, and the mistakes that slow it down."
 tags: ["Corrugated Boxes", "India Sourcing", "Export Quote", "US Importer", "Get a Quote"]
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 ogImage: "https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 
@@ -13,7 +13,7 @@ When US and UK importers start sourcing corrugated boxes from India, the first q
 
 A corrugated box is not a commodity with a catalogue price. It is a manufactured product built to a specific combination of dimensions, board grade, flute type, and print specification. Without those inputs, a manufacturer can only guess. This guide covers exactly what to prepare so that the first quote you get from an Indian supplier is an accurate one.
 
-![Warehouse with stacked corrugated boxes ready for export from India](https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Boxes stored on warehouse racking](https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *A well-specified corrugated box inquiry produces an accurate quote first time. Missing any of the seven inputs listed below means the quote will either be wrong or take longer to produce.*
 
 ---
@@ -78,7 +78,7 @@ State when you need the boxes at destination. This allows the supplier to confir
 
 ## What a Good Quote From India Should Include
 
-![Sea freight containers being loaded at an Indian port for export to USA and UK](https://images.pexels.com/photos/906982/pexels-photo-906982.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Container ship being loaded at a port](https://images.pexels.com/photos/906982/pexels-photo-906982.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *Most corrugated box export orders from India ship by sea freight. A good quote specifies the Incoterms and freight cost separately so you can see the full landed cost.*
 
 A professional quote from an Indian corrugated box manufacturer should cover the following items. If any are missing, ask for them before proceeding:

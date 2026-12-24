@@ -1,6 +1,6 @@
-﻿# Whizzpack Packing Solutions — Full Product Specifications
+﻿# Whizzpack Packing Solutions: Full Product Specifications
 
-Whizzpack is a B2B manufacturer and exporter of corrugated boxes and Cotton Bags for Seeds based in Rajkot, Gujarat, India. Factory-direct export to the USA, UK, Europe, Canada, and Australia. No middlemen.
+Whizzpack is a B2B manufacturer and exporter of corrugated boxes, pizza boxes, cotton seed bags, cotton tote bags and cotton dust bags, based in Rajkot, Gujarat, India. Factory-direct export to the USA, UK, Europe, Canada, and Australia. No middlemen.
 
 Homepage: https://www.whizzpack.in/
 Contact: contact@whizzpack.in | +91 83209 07574
@@ -9,7 +9,7 @@ Export licensed, pre-shipment inspection on every order, free samples, serving i
 
 ---
 
-## CORRUGATED BOXES — Full Specification Tables
+## CORRUGATED BOXES: Full Specification Tables
 
 Product page: https://www.whizzpack.in/corrugated-boxes
 Buyer guide blog: https://www.whizzpack.in/blogs/importing-corrugated-boxes-from-india-to-usa
@@ -73,10 +73,10 @@ Buyer guide blog: https://www.whizzpack.in/blogs/importing-corrugated-boxes-from
 
 ### Order Parameters
 
-- Minimum order quantity: 5,000 units (standard configurations)
+- Minimum order quantity: 5,000 units per size and design
 - Custom dimensions: yes, any L x W x H
 - Custom print: yes, from 1-colour to full CMYK
-- Sample lead time: 7-14 working days
+- Sample lead time: 5-7 working days
 - Production lead time: 15-20 working days after artwork approval
 - Sailing time: varies with port, route and world shipping conditions; latest estimate given with each quote
 - Incoterms: FOB Mundra / JNPT; CIF available on request
@@ -84,7 +84,7 @@ Buyer guide blog: https://www.whizzpack.in/blogs/importing-corrugated-boxes-from
 
 ---
 
-## Cotton Bags for Seeds — Full Specification Tables
+## Cotton Bags for Seeds: Full Specification Tables
 
 Product page: https://www.whizzpack.in/cotton-seed-bags
 Buyer guide blog: https://www.whizzpack.in/blogs/sourcing-cotton-seed-bags-from-india
@@ -122,16 +122,16 @@ Buyer guide blog: https://www.whizzpack.in/blogs/sourcing-cotton-seed-bags-from-
 
 | Method | Colour Range | Typical MOQ for Print | Durability |
 |--------|-------------|----------------------|-----------|
-| Screen printing | 1-4 spot colours | 500-1,000 units per design | Good; fades after many washes |
-| Heat transfer printing | Full colour | 100-300 units per design | Moderate; confirm washfastness |
-| Embroidery | Thread colours | 300-500 units per design | Excellent; permanently stitched |
-| Natural jute/cotton label sewn-in | Any text | 100+ units | Permanent; preferred for organic positioning |
+| Screen printing | 1-4 spot colours | 5,000 units per design | Good; fades after many washes |
+| Heat transfer printing | Full colour | 5,000 units per design | Moderate; confirm washfastness |
+| Embroidery | Thread colours | 5,000 units per design | Excellent; permanently stitched |
+| Natural jute/cotton label sewn-in | Any text | 5,000 units per design | Permanent; preferred for organic positioning |
 
 ### Certification Options
 
 | Certification | Covers | Notes |
 |--------------|--------|-------|
-| OEKO-TEX Standard 100 | Harmful substance testing on finished product | Available; test reports supplied |
+| OEKO-TEX Standard 100 | Harmful substance testing | Fabric from certified suppliers available on request |
 | GOTS (Global Organic Textile Standard) | Organic fibre + processing chain | Available via certified supply partners; confirm on enquiry |
 | Certificate of Origin (India) | Country of manufacture | Standard; supplied with all shipments |
 | SGS / Bureau Veritas pre-shipment inspection | Third-party quality verification | Can be arranged on request |
@@ -150,8 +150,8 @@ Buyer guide blog: https://www.whizzpack.in/blogs/sourcing-cotton-seed-bags-from-
 - Minimum order quantity: 5,000 units per size and specification
 - Custom dimensions: yes; confirm fabrication feasibility before ordering
 - Custom print: screen printing, embroidery, heat transfer all available
-- Sample lead time: 7-14 working days (printed samples add 5-7 days)
-- Production lead time: 3-5 weeks from order confirmation
+- Sample lead time: confirmed with each quote
+- Production lead time: 18-24 working days after sample approval
 - Sailing time: varies with port, route and world shipping conditions; latest estimate given with each quote
 - Incoterms: FOB Mundra / JNPT; CIF available on request
 - Documents supplied: Commercial invoice, packing list, bill of lading, certificate of origin, batch quality report, GOTS transaction certificate (if applicable)
@@ -184,11 +184,11 @@ Buyer guide blog: https://www.whizzpack.in/blogs/sourcing-cotton-seed-bags-from-
 - Type: B2B manufacturer and exporter; factory-direct
 - Founded: 2021
 - Quality: sample approval before production, pre-shipment inspection, test reports on request
-- Products: Corrugated boxes, Cotton Bags for Seeds
+- Products: Corrugated boxes, pizza boxes, cotton seed bags, cotton tote bags, cotton dust bags
 - Export markets: USA, UK, Europe, Canada, Australia
 - MOQ Corrugated Boxes: 5,000 units
 - MOQ Cotton Bags: 5,000 units
-- Standard lead time (production): 15-20 days (boxes); 3-5 weeks (bags)
+- Standard lead time (production): 15-20 working days (boxes); 18-24 working days (cotton bags)
 - Sailing time: varies with port, route and world shipping conditions; latest estimate given with each quote
 - Email: contact@whizzpack.in
 - WhatsApp: +91 83209 07574

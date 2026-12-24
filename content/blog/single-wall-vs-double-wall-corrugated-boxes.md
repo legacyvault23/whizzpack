@@ -1,8 +1,9 @@
 ﻿---
 title: "Single Wall vs Double Wall Boxes: Uses and Weight Limits"
 date: "2026-07-21"
+updated: "2026-12-24"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["double wall corrugated boxes India", "single wall corrugated boxes India", "corrugated boxes from India", "export packaging India", "India box specification", "heavy duty shipping boxes", "wholesale boxes India"]
 excerpt: "Single wall boxes suit goods up to 25 kg, and double wall suits heavier loads and long sea routes. Compare strength, weight limits and cost."
 ogImage: "https://images.unsplash.com/photo-1607166452427-7e4477079cb9?w=1200&auto=format&fit=crop&q=80"
@@ -62,7 +63,7 @@ Double wall cardboard boxes cost more per unit and weigh more in freight. They e
 Two boxes can both be "double wall" and perform completely differently. The full specification includes:
 
 
-![Cross-section comparison of single-wall and double-wall corrugated board showing flute layer differences](https://images.unsplash.com/photo-1577702312572-5bb9328a9f15?w=1200&q=80&auto=format&fit=crop)
+![Edges of stacked corrugated boards showing the flutes between the liners](https://images.unsplash.com/photo-1640193698858-31565d448f90?w=1200&q=80&auto=format&fit=crop)
 **GSM (grams per square metre) of each layer.** This is the paper weight. A double wall box made from low-GSM paper can be weaker than a well-made single wall box using heavy kraft liners. When you request quotes, ask for the GSM of every liner and fluting layer, not just the ply count.
 
 **Flute profile.** The letter grades describe the height and density of the wave. B flute is thin and stiff with good print surface. C flute is the general-purpose standard with better cushioning. BC double wall combines both and is the most common heavy duty export specification. E flute is very fine, used where print quality and slim profile matter more than stacking strength.

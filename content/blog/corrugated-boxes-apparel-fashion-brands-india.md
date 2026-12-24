@@ -1,11 +1,11 @@
 ---
 title: "Packaging Boxes for Clothing and Fashion Brands from India"
 date: "2026-09-28"
-updated: "2026-12-23"
+updated: "2026-12-24"
 excerpt: "Packaging boxes for clothing brands: mailers, shipping cartons and garment boxes, with print options, sizes, board grades and lead times from India."
 tags: ["Corrugated Boxes", "Apparel Packaging", "Fashion Brands", "India Supplier", "Custom Printed Boxes"]
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 ogImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1200&auto=format&fit=crop&q=80"
 ---
 
@@ -55,7 +55,7 @@ Fashion brands have higher print quality expectations than most corrugated buyer
 
 **Flexographic printing** is the standard process for corrugated in India and globally. It handles logos, solid brand colours, and clean graphic layouts well at high volumes. Colour accuracy for brand-specific Pantone references is achievable with experienced suppliers; always verify with a printed sample before committing to a full production run.
 
-**Offset-litho laminated printing** produces the highest print quality on corrugated - comparable to premium retail packaging. A separate litho-printed sheet is laminated to the corrugated board. This process requires higher minimum quantities (typically 10,000 units per design) but the print quality is distinctly higher than flexo. Relevant for luxury fashion and premium retail boxes.
+**Offset-litho laminated printing** produces the highest print quality on corrugated - comparable to premium retail packaging. A separate litho-printed sheet is laminated to the corrugated board. It costs more per box than flexo, but the print quality is distinctly higher. Relevant for luxury fashion and premium retail boxes.
 
 **Surface coatings** - Gloss laminate, matt laminate, and soft-touch laminate are all available from Indian manufacturers. Soft-touch (velvet laminate) is a premium option increasingly specified by fashion brands for its distinctive tactile quality.
 
@@ -135,12 +135,11 @@ For a first corrugated box order from India, plan on the following:
 | Printed sample production | 5 to 8 working days |
 | Airfreight sample to US or UK | 4 to 6 days |
 | Sample approval (buyer) | 1 to 5 days |
-| Production, plain or single colour | 12 to 18 working days |
-| Production, multi-colour print | 15 to 25 working days |
+| Production | 15 to 20 working days |
 | Export documentation | 2 to 3 days |
 | Sea freight to US or UK | Current estimate given with the quote |
 
-Repeat orders on confirmed specifications move significantly faster. Production for a repeat run is 10 to 15 working days, with no sampling stage required. For seasonal buying cycles, place the order as soon as the specification is fixed, because sailing times change with world shipping conditions and a late collection cannot be recovered at sea.
+Repeat orders on confirmed specifications are quicker, because there is no quotation, sampling or approval stage. Only production and shipping remain. For seasonal buying cycles, place the order as soon as the specification is fixed, because sailing times change with world shipping conditions and a late collection cannot be recovered at sea.
 
 For a detailed breakdown of what to prepare before requesting a quote, see our [corrugated box quote guide for US and UK importers](/blogs/corrugated-box-quote-india-what-to-know).
 

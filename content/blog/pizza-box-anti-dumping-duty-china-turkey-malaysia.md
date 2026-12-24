@@ -3,7 +3,7 @@ title: "Pizza Box Anti-Dumping Case 2026: Guide for US Importers"
 date: "2026-12-22"
 updated: "2026-12-23"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["pizza box anti-dumping duty", "corrugated die-cut boxes investigation", "pizza boxes from Turkey", "pizza boxes from China", "pizza boxes from Malaysia", "pizza box import duty USA"]
 excerpt: "The US is investigating pizza boxes from China, Malaysia and Turkey. See the key dates, sizes covered, possible duties and what importers should do."
 ogImage: "https://www.whizzpack.in/pizza-hero-1.webp"

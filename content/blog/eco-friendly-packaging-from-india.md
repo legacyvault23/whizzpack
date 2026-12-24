@@ -1,9 +1,9 @@
 ﻿---
 title: "Eco-Friendly Packaging from India: Guide for US & UK Buyers"
 date: "2026-07-04"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["sustainable packaging", "eco-friendly boxes", "cotton bags", "green supply chain", "India export", "recycled corrugated"]
 excerpt: "What eco-friendly boxes and cotton bags are available from India, how to check a supplier's green claims, and what UK buyers need for EPR."
 ogImage: "https://images.unsplash.com/photo-1553413077-190dd305871c?w=1200&auto=format&fit=crop&q=80"
@@ -13,7 +13,7 @@ Sustainability is no longer a differentiator for most importers -- it is a basel
 
 This guide covers what eco-friendly packaging from India actually looks like, which certifications matter, and how to evaluate a supplier's sustainability claims before committing to an order. If you're still in the early stages of evaluating Indian suppliers, our [guide to sourcing packaging from India](/blogs/packaging-supplier-india-moq-lead-times) covers the broader vetting process first.
 
-![Stacked brown corrugated boxes in a bright warehouse ready for sustainable packaging dispatch](https://images.unsplash.com/photo-1553413077-190dd305871c?w=900&auto=format&fit=crop&q=80)
+![Boxed goods on pallet racking in a warehouse aisle](https://images.unsplash.com/photo-1553413077-190dd305871c?w=900&auto=format&fit=crop&q=80)
 *Corrugated cardboard is one of the most recycled materials in the world. The key is verifying the recycled content percentage and the source of the raw fibre.*
 
 ## Corrugated Boxes: What Makes Them Eco-Friendly
@@ -44,7 +44,7 @@ The environmental calculus does require context, though. Cotton is water-intensi
 
 **Recycled cotton**: Some manufacturers offer bags made from recycled cotton fibre, typically sourced from textile industry offcuts. Recycled cotton uses significantly less water than growing new fibre and diverts textile waste from landfill.
 
-![Natural Cotton Bags for Seeds displayed in a row showing biodegradable and reusable packaging made from organic cotton](https://images.pexels.com/photos/3850442/pexels-photo-3850442.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Open natural cotton drawstring bag](https://images.pexels.com/photos/3850442/pexels-photo-3850442.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *Natural cotton bags are biodegradable and built for reuse -- two qualities that matter to sustainability-conscious buyers in the US and UK.*
 
 ## How to Verify Eco Claims Before You Order
@@ -113,9 +113,9 @@ Eco-certified materials can add 5-10 days to sampling lead times versus standard
 
 Eco-certified materials do not change the shipping stage. Boxes and bags travel by sea once production is complete, and the sailing time depends on your port and world shipping conditions.
 
-For product-specific details, see our full guides on [importing corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa) and [sourcing Cotton Bags for Seeds from India](/blogs/sourcing-cotton-seed-bags-from-india).
+For product-specific details, see our full guides on [importing corrugated boxes from India](/blogs/importing-corrugated-boxes-from-india-to-usa) and [sourcing cotton bags for seeds from India](/blogs/sourcing-cotton-seed-bags-from-india).
 
 [Request samples or ask about certified material options](/cotton-seed-bags)
 
-![Aerial view of a large cargo ship at sea representing export shipping from India to US and UK markets](https://images.pexels.com/photos/7512806/pexels-photo-7512806.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Loaded container ship at sea](https://images.unsplash.com/photo-1605745341112-85968b19335b?w=900&auto=format&fit=crop&q=80)
 *Packaging orders from India travel by sea. Ask for the current sailing estimate with your quote.*

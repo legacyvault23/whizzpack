@@ -1,7 +1,7 @@
 ---
 title: "Wine Shipping Boxes and Spirits Packaging from India"
 date: "2026-09-10"
-updated: "2026-12-23"
+updated: "2026-12-24"
 excerpt: "Wine shipping boxes that protect glass: flute grades, bottle dividers, custom printing and lead times for wine and spirits brands buying from India."
 tags: ["corrugated boxes for wine", "wine packaging", "spirits packaging", "glass bottle packaging", "corrugated box suppliers India", "food packaging from India"]
 author: "Jash B."
@@ -102,17 +102,12 @@ Before confirming a production run for wine or spirits packaging, ask these ques
 
 After artwork approval, plan for these stages:
 
-- 7 to 10 days for plate making and pre-production approval
-- 10 to 15 days for the production run, including partition fabrication
+- 15 to 20 working days for production, including print plates and partitions
 - Sea freight from Mundra or JNPT, which varies with the destination port and the route
 
-Minimum order quantities for custom wine and spirits cases from India vary by complexity:
+The minimum order at Whizzpack is 5,000 units per size and design. This applies to plain wine cases with partitions, flexo-printed cases and litho-laminate gift boxes.
 
-- Plain RSC wine cases with slot-lock partitions: typically 2,000 units per SKU
-- Flexo-printed cases with partitions: typically 5,000 units per SKU
-- Litho-laminate gift boxes: typically 1,000 to 2,000 units depending on board grade and finish
-
-For brands with multiple SKUs, different varietals, a red and white range, or multiple spirits products, Indian factories will sometimes combine SKUs in a single production run to help buyers reach minimums more efficiently.
+If you sell several wines or spirits in the same bottle shape, use one printed case for all of them and add a label for each product. One order then covers the full range, and slow sellers do not leave you with unused boxes.
 
 ## Frequently Asked Questions
 
@@ -130,7 +125,7 @@ Cell partitions are interlocking corrugated strips that divide the inside of a w
 
 **What is the MOQ for custom corrugated wine cases from India?**
 
-Plain RSC wine cases with standard slot-lock partitions typically run at a minimum of 2,000 units per SKU from Indian manufacturers. Custom flexo-printed cases start at 5,000 units per design due to plate setup costs. Litho-laminate premium gift boxes typically run at 1,000 to 2,000 units per design at higher per-unit cost. For brands with multiple wine varietals, combining SKUs on a shared base print with a variety-specific overprint or label is the most cost-effective approach to reach minimums across the range.
+The minimum at Whizzpack is 5,000 units per size and design, for plain cases with partitions, flexo-printed cases and litho-laminate gift boxes. If you have several wines in the same bottle shape, print one shared case and identify each wine with a label.
 
 **How do I prevent wine bottle breakage during sea freight from India?**
 

@@ -1,9 +1,9 @@
 ---
 title: "Pizza Box Supplier for Chicago and the Midwest"
 date: "2026-12-04"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["pizza box supplier Chicago", "deep dish pizza boxes", "pizza box supplier Illinois", "Detroit style pizza boxes", "pizza box supplier Midwest", "wholesale pizza boxes Milwaukee St Louis"]
 excerpt: "Deep dish, tavern style and Detroit style pizza boxes for Chicago and the Midwest. See box formats, delivery routes, food contact and PFAS rules."
 ogImage: "https://images.pexels.com/photos/20581299/pexels-photo-20581299.jpeg?auto=compress&cs=tinysrgb&w=1200"
@@ -74,7 +74,7 @@ All dimensions are internal. Send us a sample box or a drawing with inside lengt
 | St. Louis | Rail from LA/Long Beach or via Chicago |
 | Minneapolis-St. Paul | Rail via Chicago or from the West Coast |
 
-Plan for 2 to 4 weeks of production, then vessel booking, the voyage, customs clearance, rail, and the final truck leg. Ask for the latest sailing estimate with your quote. Repeat orders on an approved specification skip the sampling stage and move faster.
+Plan for 15 to 20 working days of production, then vessel booking, the voyage, customs clearance, rail, and the final truck leg. Ask for the latest sailing estimate with your quote. Repeat orders on an approved specification skip the sampling stage and move faster.
 
 Corrugated pizza boxes enter the US under HS code 4819.10. See our [US import duty guide for corrugated boxes](/blogs/corrugated-box-import-duty-us-hts-code) for the current position.
 
@@ -96,7 +96,7 @@ Deep dish boxes need 2.5 to 3 inches of internal depth and a stiff board. Whizzp
 Yes. We make rectangular Detroit style boxes to your pan size, commonly 8 x 10 and 10 x 14 inches, with vent holes and custom print. Delivery to Detroit is by East Coast port and rail, or via Chicago.
 
 **How long does delivery to Chicago take from a factory in India?**
-Production takes 2 to 4 weeks. Ocean freight, customs and rail to Chicago come after that, and those times change with world shipping conditions. We give the latest estimate with your quote. Repeat orders are faster because there is no sample stage.
+Production takes 15 to 20 working days. Ocean freight, customs and rail to Chicago come after that, and those times change with world shipping conditions. We give the latest estimate with your quote. Repeat orders are faster because there is no sample stage.
 
 **What is the minimum order?**
 Factory-direct pricing is based on container loads. A 40 foot container holds roughly 15,000 to 25,000 pizza boxes depending on size and depth. Deep dish boxes take more space, so fewer fit per container. Smaller trial orders are possible by shared container at a higher unit cost.

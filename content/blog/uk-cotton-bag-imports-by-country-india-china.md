@@ -2,7 +2,7 @@
 title: "UK Cotton Bag Imports: India vs China, 2026 Trade Data"
 date: "2026-12-22"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["UK cotton bag imports", "cotton bags India vs China UK", "UK import data cotton bags", "6305 20 cotton bags UK", "cotton seed bags UK supplier", "UK India trade agreement cotton bags"]
 excerpt: "Which countries supply the UK with cotton bags? See the official data to October 2026 for India and China, with price per kilo and duty rates."
 ogImage: "https://www.whizzpack.in/cotton-bags/bulk-sack-wide.webp"

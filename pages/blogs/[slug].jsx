@@ -108,7 +108,8 @@ function formatDate(dateStr) {
 
 function extractFirstImage(html) {
   const match = html.match(/<img[^>]+src="([^"]+)"/);
-  return match ? match[1].split('?')[0] + '?w=1200&auto=format&fit=crop&q=80' : null;
+  if (!match || match[1].startsWith('/')) return null;
+  return match[1].split('?')[0] + '?w=1200&auto=format&fit=crop&q=80';
 }
 
 export default function BlogPost({ frontmatter, contentHtml, navHtml, footerHtml, slug, relatedPosts }) {

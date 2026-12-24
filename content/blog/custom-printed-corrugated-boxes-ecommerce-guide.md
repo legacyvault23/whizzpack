@@ -2,10 +2,10 @@
 title: "Custom Printed Boxes from India for E-Commerce Brands"
 excerpt: "Order custom printed boxes from India for your online store. Compare print methods, artwork needs, eco options, MOQ, testing and lead times."
 date: "2026-08-13"
-updated: "2026-12-23"
+updated: "2026-12-24"
 tags: ["corrugated boxes", "custom packaging", "e-commerce packaging", "India sourcing", "sustainable packaging"]
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 image: "https://images.pexels.com/photos/31438304/pexels-photo-31438304.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 
@@ -15,7 +15,7 @@ This guide walks you through everything you need to know before placing your fir
 
 ---
 
-![Shelves full of corrugated boxes in a warehouse ready for e-commerce fulfilment](https://images.pexels.com/photos/31438304/pexels-photo-31438304.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Stack of kraft boxes with a printed lid](https://images.pexels.com/photos/31438304/pexels-photo-31438304.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 ## Why Source Custom Corrugated Boxes from India?
 
@@ -37,7 +37,7 @@ Understanding the printing options helps you make the right choice for your bran
 
 Flexo is the most common method used for corrugated boxes in India. It uses flexible rubber or polymer plates that transfer ink directly to the corrugated surface. Flexo is ideal for:
 
-- Large print runs (typically 500+ units)
+- Medium and large print runs
 - Bold, graphic designs with flat colour areas
 - Brand logos, handling instructions, and product identification text
 - One to four colour printing at lower cost per unit
@@ -59,14 +59,14 @@ The additional lamination layer adds a degree of moisture resistance, extending 
 
 Digital printing on corrugated is a newer option gaining traction for short runs and personalised packaging. It requires no plate setup, making it cost-effective for:
 
-- Small order quantities (50 to 300 units)
+- Samples and short test runs
 - Seasonal or limited-edition packaging
 - Personalisation and variable data printing
 - Rapid prototyping before a full production run
 
 ---
 
-![A production line printing custom corrugated boxes at a modern Indian manufacturing facility](https://images.pexels.com/photos/6169055/pexels-photo-6169055.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Corrugated box printed with a two colour logo](/blog-images/custom-printed-box.webp)
 
 ## Key Specifications to Define Before Requesting a Quote
 
@@ -126,7 +126,7 @@ At Whizzpack, all corrugated box exports use FSC-certified board and water-based
 
 ---
 
-![A corrugated shipping box with FSC recycling certification mark representing eco-friendly packaging sourced from India](https://images.pexels.com/photos/4841374/pexels-photo-4841374.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Open mailer box with a printed card and natural filling](https://images.pexels.com/photos/4841374/pexels-photo-4841374.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 ## Quality Standards and Testing
 
@@ -144,9 +144,9 @@ Ask your Indian supplier for test reports from an accredited third-party lab. Re
 
 Typical production lead times for custom printed corrugated boxes from India:
 
-- **Standard orders (1,000 to 10,000 units):** 15 to 25 working days from artwork approval.
-- **Large orders (10,000+ units):** 25 to 40 working days depending on complexity.
-- **Rush orders:** Some manufacturers accommodate 10 to 15 day production on simple designs for a premium.
+- **Production:** 15 to 20 working days from artwork approval at Whizzpack.
+- **Very large orders:** these may be made and shipped in parts, so agree the dates for each part before you confirm.
+- **Minimum order:** 5,000 units per size and design.
 
 Sea freight time from major Indian ports (JNPT Mumbai, Mundra, Chennai) depends on the route and current shipping conditions. Air freight is 3 to 5 days but economically viable only for small, high-value orders.
 
@@ -178,7 +178,7 @@ Here is a quick checklist for vetting a potential supplier:
 Getting your logo onto a box requires artwork in the right format. Prepare these before you approach a manufacturer:
 
 
-![Custom-printed corrugated shipping box with brand logo showing flexographic print quality](https://images.pexels.com/photos/28316095/pexels-photo-28316095.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Corrugated mailer box with the logo printed on the lid](/blog-images/mailer-box.webp)
 **Vector artwork.** Your logo should be supplied as a vector file (AI, EPS, SVG, or vector PDF). Vector art scales to any size without losing sharpness. A photo or screenshot of your logo cannot be used directly for plate making.
 
 **Pantone (PMS) colour references.** Flexo printing works with specific ink colours. If brand colour accuracy matters to you, provide Pantone codes rather than approximate descriptions. If you only have RGB or HEX values, the factory can convert them, but confirm the match on a physical sample.

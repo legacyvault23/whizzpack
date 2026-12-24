@@ -1,15 +1,15 @@
 ---
 title: "How to Check Box Quality: Burst Strength, ECT, Certificates"
 date: "2026-10-02"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["corrugated box quality India", "burst strength corrugated boxes India", "ECT certificate India corrugated", "corrugated box test certificate", "India corrugated box quality verification"]
 excerpt: "How to read burst strength, ECT and GSM certificates from an Indian box supplier, what to request, and what to do if boxes arrive out of spec."
 ogImage: "https://images.pexels.com/photos/4481259/pexels-photo-4481259.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 
-![Quality control team inspecting finished goods in an Indian corrugated box manufacturing warehouse before export to USA and UK buyers](https://images.pexels.com/photos/4481259/pexels-photo-4481259.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Warehouse team moving pallets of corrugated boxes](https://images.pexels.com/photos/4481259/pexels-photo-4481259.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 One of the most common concerns US and UK buyers have about sourcing corrugated boxes from India is quality verification. How do you know the box you receive matches what you specified? How do you confirm the board grade is what the factory claims? And what do you do if boxes arrive and they are not right?
 
@@ -135,7 +135,7 @@ Despite best efforts, quality issues do occur. When boxes arrive from India and 
 
 ---
 
-![A pallet of neatly stacked, sealed corrugated boxes in a clean factory warehouse ready for export, representing the quality standard that Indian manufacturers achieve for US and UK buyers](https://images.pexels.com/photos/6169678/pexels-photo-6169678.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Worker checking boxes in a van against a delivery list](https://images.pexels.com/photos/6169678/pexels-photo-6169678.jpeg?auto=compress&cs=tinysrgb&w=1200)
 
 Whizzpack provides burst strength, ECT, and GSM test certificates with every production order, tested at our Rajkot factory using BIS-standard methods. Physical samples are available by air freight before production. To discuss specifications or request a quote, visit our [corrugated boxes page](/corrugated-boxes) or contact [contact@whizzpack.in](mailto:contact@whizzpack.in).
 

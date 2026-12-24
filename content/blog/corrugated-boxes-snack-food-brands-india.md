@@ -1,11 +1,11 @@
 ---
 title: "Corrugated Boxes for Snack Brands: Shippers and Shelf-Ready"
 date: "2026-10-12"
-updated: "2026-12-23"
+updated: "2026-12-24"
 excerpt: "Shipping outers or shelf-ready boxes for snacks? Compare board grades, food safety, print options, MOQ and lead times for UK and US snack brands."
 tags: ["corrugated boxes snack food", "shelf ready packaging India", "food packaging secondary packaging", "SRP corrugated boxes", "FMCG packaging India", "snack brand corrugated boxes"]
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 ogImage: "https://images.pexels.com/photos/3338681/pexels-photo-3338681.jpeg?auto=compress&cs=tinysrgb&w=1200"
 ---
 
@@ -114,12 +114,11 @@ For guidance on custom print specifications including artwork requirements and t
 
 ### Minimum Order Quantities
 
-At Whizzpack, the minimum order quantity for corrugated boxes is 5,000 units per SKU (per size, flute type, and print specification). This MOQ applies to both plain and custom-printed boxes. Multi-SKU orders can be combined to reach the minimum: a brand with three shipping outer sizes can order 1,500 to 2,000 units of each as part of a combined order.
+At Whizzpack, the minimum order quantity for corrugated boxes is 5,000 units per SKU (per size, flute type, and print specification). This MOQ applies to both plain and custom-printed boxes. If you sell several flavours, use one box size for all of them and change only the label or a small print panel. That keeps every order above the minimum without extra stock of slow flavours.
 
 ### Lead Times from India
 
-- Production (plain or one-colour): 20 to 25 working days after order confirmation and approved artwork
-- Production (custom-printed, 2 to 4 colours): 25 to 35 working days
+- Production: 15 to 20 working days after order confirmation and approved artwork
 - Sea freight to UK or US ports: varies with the route and world shipping conditions, so the current estimate comes with your quote
 
 Reorders on a confirmed specification are quicker because there is no sample stage.

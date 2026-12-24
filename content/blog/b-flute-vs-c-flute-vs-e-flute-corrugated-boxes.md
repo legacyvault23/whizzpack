@@ -1,11 +1,11 @@
 ﻿---
 title: "B Flute vs C Flute vs E Flute: Which Box Do You Need?"
 date: "2026-08-07"
-updated: "2026-12-23"
+updated: "2026-12-24"
 excerpt: "B flute is 3 mm, C flute 4 mm and E flute 1.5 mm. Compare thickness, strength and print quality, and choose the right box for retail or sea freight."
 tags: ["corrugated boxes from India", "flute types corrugated boxes", "sourcing corrugated boxes India UK US", "corrugated box specification UK buyers", "India packaging sourcing guide"]
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 ---
 
 UK and US buyers sourcing corrugated boxes from India frequently receive a quote request form asking for "flute type" - and many are unsure what to write. Getting this wrong means boxes that crush in a 40ft container on a long ocean voyage, fail a retailer's vendor compliance audit, or cost more than the application requires. Indian manufacturers produce all four main flute types (B, C, E, and BC double wall) at equivalent quality - the choice is entirely down to the buyer's application.
@@ -14,7 +14,7 @@ When you are specifying a corrugated box from a manufacturer in India, one of th
 
 This guide covers the four flute types most commonly used in export packaging - B, C, E, and BC double wall - with clear guidance on when to use each for a UK or US import order.
 
-![Close-up of corrugated cardboard showing the fluted medium layer inside the board](https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=900&auto=format&fit=crop&q=80)
+![Edges of stacked corrugated boards showing the fluted layer inside](https://images.unsplash.com/photo-1640193698858-31565d448f90?w=1200&q=80&auto=format&fit=crop)
 *The fluted medium is the defining structural element of corrugated board. Its profile determines almost everything about the box's performance.*
 
 ---
@@ -69,8 +69,8 @@ C flute is the most widely used corrugated profile in global shipping. Its talle
 
 If you are specifying your first corrugated box from India and are unsure where to start, C flute is the safe, proven starting point. It handles the widest range of products and transit conditions without modification.
 
-![Workers operating production machinery in a corrugated box manufacturing facility in India for export orders](https://images.unsplash.com/photo-1639117722494-a309098ee3bf?w=900&auto=format&fit=crop&q=80)
-*A corrugated box manufacturing facility in India. Most export orders to the USA and UK use C or BC flute board.*
+![Corrugated box factory with converting machines and stacked board](https://images.unsplash.com/photo-1734357310900-4b513a3a5ae0?w=900&auto=format&fit=crop&q=80)
+*Corrugated box production. Most export orders to the USA and UK use C or BC flute board.*
 
 ---
 

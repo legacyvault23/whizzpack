@@ -1,9 +1,9 @@
 ﻿---
 title: "Mailer Boxes for Subscription Brands from India"
 date: "2026-08-14"
-updated: "2026-12-23"
+updated: "2026-12-24"
 author: "Jash B."
-authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and Cotton Bags for Seeds specialising in factory-direct B2B export."
+authorBio: "Jash B. has over a decade of experience in packaging export from India, working with importers across the US and UK. He oversees production and client operations at Whizzpack, a Rajkot-based manufacturer of corrugated boxes and cotton bags for seeds specialising in factory-direct B2B export."
 tags: ["mailer boxes", "subscription box packaging", "custom printed boxes", "DTC packaging", "India export", "corrugated boxes"]
 excerpt: "Order mailer boxes for your subscription brand from India. See board and print options, sizing, lead times and the questions to ask a supplier."
 ogImage: "https://images.pexels.com/photos/7801874/pexels-photo-7801874.jpeg?auto=compress&cs=tinysrgb&w=1200"
@@ -33,7 +33,7 @@ For subscription brands, the key specification parameters are:
 
 **Closure type:** The two main options are tuck-end (the top flap tucks into the front panel) and magnetic closure. Magnetic closures use embedded magnets in the lid and base - they are more premium, more expensive, and require a longer lead time. Tuck-end is adequate for most subscription box applications.
 
-![Custom printed corrugated packaging for direct-to-consumer brands showing premium unboxing presentation](https://images.pexels.com/photos/7801874/pexels-photo-7801874.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Customer opening a subscription parcel](https://images.pexels.com/photos/7801874/pexels-photo-7801874.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *E-flute corrugated mailer boxes with CMYK print give subscription brands control over brand presentation at scale.*
 
 ## Why India for Mailer Boxes
@@ -65,14 +65,14 @@ A mailer box programme from India typically works on this cycle:
 - Die-line and artwork approval: 3-5 working days
 - Physical sample production and shipping: 8-12 working days
 - Sample approval: your internal review time
-- Production of full run: 20-28 working days (litho-laminated takes longer than flexo)
+- Production of full run: 15 to 20 working days
 - Sea freight from Mundra Port: ask for the current estimate to your port
 
 For quarterly subscription box programmes, order at least one full box cycle ahead of your dispatch date. For monthly programmes, you will need a rolling inventory of at least two production runs in stock.
 
 The key discipline is decoupling your artwork/design calendar from your production calendar. Lock artwork 4 weeks before production begins. Production runs concurrently with your design finalisation for the following cycle.
 
-![Sea freight container ship crossing the ocean transporting export goods from India to US and UK markets](https://images.pexels.com/photos/6958448/pexels-photo-6958448.jpeg?auto=compress&cs=tinysrgb&w=1200)
+![Hand taking a product from an open mailer box with paper filling](https://images.pexels.com/photos/6958448/pexels-photo-6958448.jpeg?auto=compress&cs=tinysrgb&w=1200)
 *Subscription dates are fixed but sailing times are not. Hold enough stock to cover a late vessel.*
 
 ## What to Ask a Supplier
@@ -96,11 +96,11 @@ Corrugated mailer box manufacturers in Gujarat (Rajkot, Ahmedabad, Surat) and Ma
 
 **What is the minimum order quantity for custom mailer boxes from India?**
 
-Most established Indian manufacturers work to an MOQ of 5,000 units per size and print configuration for E-flute custom mailer boxes. At this volume, a single production run covers die setup, plate making, and the corrugating pass efficiently. Litho-laminated boxes typically run higher - 5,000 to 10,000 units - due to the additional lamination setup. For subscription brands ordering monthly, the economics favour building a 2 to 3 month buffer stock rather than ordering smaller batches more frequently.
+The minimum at Whizzpack is 5,000 units per size and design for E-flute custom mailer boxes. At this volume, a single production run covers die setup, plate making, and the corrugating pass efficiently. For subscription brands ordering monthly, the economics favour building a 2 to 3 month buffer stock rather than ordering smaller batches more frequently.
 
 **How long does it take to produce custom mailer boxes in India?**
 
-Production lead time from approved artwork and die-line to port loading is typically 20 to 30 working days for E-flute flexo-printed mailer boxes, and 25 to 35 working days for litho-laminated boxes. Sea freight comes after that and depends on your port and current shipping conditions. A first order also needs time for die-line approval and a physical prototype, so begin well before your launch box.
+Production lead time from approved artwork and die-line is 15 to 20 working days at Whizzpack. Sea freight comes after that and depends on your port and current shipping conditions. A first order also needs time for die-line approval and a physical prototype, so begin well before your launch box.
 
 **What print methods are available for subscription mailer boxes from India?**
 
@@ -122,4 +122,4 @@ To see our custom print capabilities, visit our [custom printed corrugated boxes
 
 ---
 
-*Whizzpack is a factory-direct packaging manufacturer in Rajkot, India, specialising in corrugated boxes and Cotton Bags for Seeds for B2B export to the US, UK, and worldwide.*
+*Whizzpack is a factory-direct packaging manufacturer in Rajkot, India, specialising in corrugated boxes and cotton seed bags for B2B export to the US, UK, and worldwide.*
