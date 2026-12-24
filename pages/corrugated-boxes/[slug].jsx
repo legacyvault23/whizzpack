@@ -340,11 +340,13 @@ export default function CorrugatedBoxVariant({ navHtml, footerHtml, page, slug }
     },
     {
       "@context": "https://schema.org",
-      "@type": "Product",
+      "@type": "Service",
+      "serviceType": "Corrugated box manufacturing",
       "name": page.h1,
       "description": page.description,
       "brand": { "@type": "Brand", "name": "Whizzpack" },
-      "manufacturer": {
+      "areaServed": ["United States", "United Kingdom", "European Union", "Australia"],
+      "provider": {
         "@type": "Organization",
         "name": "Whizzpack Packing Solutions",
         "url": "https://www.whizzpack.in",

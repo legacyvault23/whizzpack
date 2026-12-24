@@ -33,6 +33,14 @@ export async function middleware(request) {
     return NextResponse.redirect(url, { status: 301 });
   }
 
+  // Old WordPress-style search URLs (/?s=...): drop only the s parameter and keep ad
+  // tracking such as gclid. A config redirect cannot do this, it loops forever.
+  if (pathname === '/' && request.nextUrl.searchParams.has('s')) {
+    const clean = new URL(request.url);
+    clean.searchParams.delete('s');
+    return NextResponse.redirect(clean, { status: 301 });
+  }
+
   if (pathname.startsWith('/portal')) {
     if (!isPublicPortal(pathname)) {
       const token = request.cookies.get('wp_crm_session')?.value;

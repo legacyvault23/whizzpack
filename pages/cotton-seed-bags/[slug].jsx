@@ -290,11 +290,13 @@ export default function CottonSeedBagVariant({ navHtml, footerHtml, page, slug }
     },
     {
       "@context": "https://schema.org",
-      "@type": "Product",
+      "@type": "Service",
+      "serviceType": "Cotton bag manufacturing",
       "name": page.h1,
       "description": page.description,
       "brand": { "@type": "Brand", "name": "Whizzpack" },
-      "manufacturer": {
+      "areaServed": ["United States", "United Kingdom", "European Union", "Australia"],
+      "provider": {
         "@type": "Organization",
         "name": "Whizzpack Packing Solutions",
         "url": "https://www.whizzpack.in",
@@ -305,8 +307,7 @@ export default function CottonSeedBagVariant({ navHtml, footerHtml, page, slug }
           "addressCountry": "IN"
         }
       },
-      "image": `https://www.whizzpack.in${page.image}`,
-      "material": "Cotton"
+      "image": `https://www.whizzpack.in${page.image}`
     },
     {
       "@context": "https://schema.org",

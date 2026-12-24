@@ -540,8 +540,11 @@ nav .logo-img{height:46px}
 .blog-related-card-cta{font-size:.82rem;font-weight:600;color:#F05A28;letter-spacing:.02em}
 
 /* Pagination */
-.blog-pagination{display:flex;align-items:center;justify-content:center;gap:20px;padding:48px 20px 20px}
-.blog-pg-btn{background:#0F1F4B;color:#fff;border:none;border-radius:8px;padding:12px 28px;font-size:.95rem;font-weight:600;cursor:pointer;transition:background .2s,opacity .2s}
+.blog-pagination{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:20px;padding:48px 20px 20px}
+.blog-pg-btn{background:#0F1F4B;color:#fff;border:none;border-radius:8px;padding:12px 28px;font-size:.95rem;font-weight:600;cursor:pointer;text-decoration:none;transition:background .2s,opacity .2s}
 .blog-pg-btn:hover:not(:disabled){background:#F05A28}
 .blog-pg-btn:disabled{opacity:.35;cursor:default}
-.blog-pg-info{font-size:.9rem;color:#555;font-weight:500}
+.blog-pg-nums{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.blog-pg-num{min-width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border:1.5px solid #e4e9f0;border-radius:8px;background:#fff;color:#0F1F4B;font-size:.92rem;font-weight:600;text-decoration:none}
+.blog-pg-num:hover{border-color:#F05A28;color:#F05A28}
+.blog-pg-num.active{background:#0F1F4B;border-color:#0F1F4B;color:#fff}

@@ -50,13 +50,6 @@ const nextConfig = {
       { source: '/blogs/how-to-import-corrugated-boxes-from-india', destination: '/blogs/importing-corrugated-boxes-from-india-to-usa', permanent: true },
       { source: '/blogs/corrugated-boxes-uk-import-guide', destination: '/blogs/corrugated-boxes-india-for-uk-businesses', permanent: true },
       { source: '/blogs/double-wall-corrugated-boxes-india-supplier', destination: '/blogs/heavy-duty-corrugated-boxes-export-shipping', permanent: true },
-      // Redirect WordPress-style search URLs (e.g. from Google Ads ValueTrack templates)
-      {
-        source: '/',
-        has: [{ type: 'query', key: 's' }],
-        destination: '/',
-        permanent: true,
-      },
     ];
   },
   async rewrites() {

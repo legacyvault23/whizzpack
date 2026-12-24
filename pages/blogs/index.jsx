@@ -3,6 +3,7 @@ import { getAllPosts } from '../../lib/posts';
 import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
+import BlogPagination from '../../components/BlogPagination';
 import { useState, useMemo } from 'react';
 
 const POSTS_PER_PAGE = 9;
@@ -15,7 +16,6 @@ function formatDate(dateStr) {
 
 export default function BlogIndex({ allPosts, navHtml, footerHtml }) {
   const [activeTag, setActiveTag] = useState(null);
-  const [page, setPage] = useState(1);
 
   const allTags = useMemo(() => {
     const counts = {};
@@ -28,19 +28,14 @@ export default function BlogIndex({ allPosts, navHtml, footerHtml }) {
     return allPosts.filter(p => (p.tags || []).includes(activeTag));
   }, [allPosts, activeTag]);
 
-  const showPagination = !activeTag;
   const totalPages = Math.max(1, Math.ceil(filteredPosts.length / POSTS_PER_PAGE));
-  const displayedPosts = showPagination
-    ? filteredPosts.slice((page - 1) * POSTS_PER_PAGE, page * POSTS_PER_PAGE)
-    : filteredPosts;
+  const displayedPosts = activeTag ? filteredPosts : filteredPosts.slice(0, POSTS_PER_PAGE);
 
   function handleTagClick(tag) {
     if (activeTag === tag) {
       setActiveTag(null);
-      setPage(1);
     } else {
       setActiveTag(tag);
-      setPage(1);
     }
   }
 
@@ -106,7 +101,7 @@ export default function BlogIndex({ allPosts, navHtml, footerHtml }) {
             </button>
           ))}
           {activeTag && (
-            <button className="bi-clear-btn" onClick={() => { setActiveTag(null); setPage(1); }}>
+            <button className="bi-clear-btn" onClick={() => { setActiveTag(null); }}>
               Clear filter
             </button>
           )}
@@ -151,25 +146,7 @@ export default function BlogIndex({ allPosts, navHtml, footerHtml }) {
           ))}
         </div>
 
-        {showPagination && totalPages > 1 && (
-          <div className="blog-pagination">
-            <button
-              className="blog-pg-btn"
-              onClick={() => setPage(p => Math.max(1, p - 1))}
-              disabled={page === 1}
-            >
-              &#8592; Previous
-            </button>
-            <span className="blog-pg-info">Page {page} of {totalPages}</span>
-            <button
-              className="blog-pg-btn"
-              onClick={() => setPage(p => Math.min(totalPages, p + 1))}
-              disabled={page === totalPages}
-            >
-              Next &#8594;
-            </button>
-          </div>
-        )}
+        {!activeTag && <BlogPagination currentPage={1} totalPages={totalPages} />}
       </div>
     </Layout>
   );

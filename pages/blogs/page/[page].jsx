@@ -5,7 +5,7 @@ import { getAllPosts } from '../../../lib/posts';
 import fs from 'fs';
 import path from 'path';
 import Link from 'next/link';
-import { useRouter } from 'next/router';
+import BlogPagination from '../../../components/BlogPagination';
 
 const POSTS_PER_PAGE = 9;
 
@@ -16,13 +16,6 @@ function formatDate(dateStr) {
 }
 
 export default function BlogPage({ posts, navHtml, footerHtml, totalPages, currentPage }) {
-  const router = useRouter();
-
-  function goToPage(page) {
-    if (page === 1) router.push('/blogs');
-    else router.push(`/blogs/page/${page}`);
-  }
-
   const itemListSchema = JSON.stringify({
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -77,25 +70,7 @@ export default function BlogPage({ posts, navHtml, footerHtml, totalPages, curre
         </div>
 
         {/* Pagination */}
-        {totalPages > 1 && (
-          <div className="blog-pagination">
-            <button
-              className="blog-pg-btn"
-              onClick={() => goToPage(currentPage - 1)}
-              disabled={currentPage === 1}
-            >
-              &#8592; Previous
-            </button>
-            <span className="blog-pg-info">Page {currentPage} of {totalPages}</span>
-            <button
-              className="blog-pg-btn"
-              onClick={() => goToPage(currentPage + 1)}
-              disabled={currentPage === totalPages}
-            >
-              Next &#8594;
-            </button>
-          </div>
-        )}
+        <BlogPagination currentPage={currentPage} totalPages={totalPages} />
       </div>
     </Layout>
   );

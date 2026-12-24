@@ -250,8 +250,11 @@ export async function getServerSideProps({ params }) {
     const footerHtml = fs.readFileSync(path.join(process.cwd(), 'page-content/footer.html'), 'utf8');
     const allPosts = getAllPosts();
     const currentTags = frontmatter.tags || [];
+    const sharedTags = p => (p.tags || []).filter(t => currentTags.includes(t)).length;
+    // Closest topic first, not just the newest posts, so older posts get links too
     const relatedPosts = allPosts
-      .filter(p => p.slug !== slug && (p.tags || []).some(t => currentTags.includes(t)))
+      .filter(p => p.slug !== slug && sharedTags(p) > 0)
+      .sort((a, b) => sharedTags(b) - sharedTags(a))
       .slice(0, 3)
       .map(p => ({ slug: p.slug, title: p.title, excerpt: p.excerpt || '', date: p.date || '' }));
     return { props: { frontmatter, contentHtml, navHtml, footerHtml, slug, relatedPosts } };
